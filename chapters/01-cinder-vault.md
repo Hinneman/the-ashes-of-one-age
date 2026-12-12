@@ -152,7 +152,7 @@ She laid her palm flat on the top stone.
 
 For a moment, nothing. Cold stone, the grit of lichen. Then the heat under her ribs moved. Not much: the way a cat shifts on a lap, settling its weight from one side to the other. It went down her arm like warm water poured slowly, through the wrist, into the palm, and out.
 
-The stone took it. A glow came up in the middle of the ring with no wood to burn on, low and steady and the colour of the seams on the shell, and it did not flicker the way fire flickers. It burned as if it had always been burning, and she had only now been allowed to see it.
+The stone took it. A glow came up in the middle of the ring with no wood to burn on, low and steady and the colour of the seams on the shell, and it did not flicker the way fire flickers. It glowed as if it had always been glowing, and she had only now been allowed to see it.
 
 And something went out of her with it. She could not have said what. Not strength; her legs were as steady as ever. More like the feeling of setting down a full bucket and finding the arm still braced for the weight.
 

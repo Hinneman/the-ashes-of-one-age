@@ -48,7 +48,7 @@ Her hands were shaking. The branch was not. She kept it.
 
 With the wolves gone there was time to feel it. It was like walking into cold water, except that the water was in the chest.
 
-The first breath was fine. The second tasted of copper. By the tenth the copper had a sweetness underneath it, the fruit-gone-soft smell from the gully, and the cold had settled in her chest right next to the heat, the two of them pressed together like a hand on a stove lid. The heat pushed. The cold leaned back. Neither gave.
+The breaths she had taken while fighting had gone unnoticed. Now they tasted of copper, and under the copper was a sweetness, the fruit-gone-soft smell from the gully, and the cold had settled in her chest right next to the heat, the two of them pressed together like a hand on a stove lid. The heat pushed. The cold leaned back. Neither gave.
 
 Sound went strange. Her boots on the old road made almost no noise, as if the blue were soaking it up. Somewhere off to the left, water dripped, slow and regular, and every drip seemed to come from a slightly different place.
 
@@ -104,7 +104,7 @@ Smoke stopped her on the ridge.
 
 Real smoke, grey-brown, from a cookfire. It rose from a hollow a quarter mile off, where a ring of carts had been dragged together and roofed with hides and planks to make a camp. There were people moving in it.
 
-People. Living ones, this time, moving the way the living move, cooking, talking: voices came faint on the wind. After the soldiers in the blue, her heart did something it had not known it could do, a sort of leap and stumble at once.
+People. Living ones, this time, moving the way the living move, cooking, talking: voices came faint on the wind. After the things in the blue, her heart did something it had not known it could do, a sort of leap and stumble at once.
 
 She was halfway to her feet when one of them laughed.
 
@@ -260,7 +260,7 @@ Oswald slept beside it. Twice in the night she heard him get up and walk round i
 
 On the third morning he broke it open and raked out what was inside: black, light as nothing, ringing faintly when the pieces knocked together. He picked one up and snapped it and looked at the broken face, and for the first time since the vault, he smiled.
 
-The forge took more. Stone again, a hearth of it at waist height under the lean-to, with a pit in the top for the coals. But the pit wanted an iron grate, and the hearth wanted iron straps to hold it together in the heat, and those came out of the scrap pile, which Oswald watched go down with the face of a man paying a debt. Then timber, from the fallen beams: a frame for the bellows to hang from, their leaky nozzle run in through a gap at the side, and a bench for the tools he did not have yet. Last of all, the charcoal. By dusk the charcoal was in it, and she was working the bellows, and the coals went from black to red to a yellow that hurt to look at. Then he put the plough-share into the fire, and the old metal went red, then orange, then a clean bright yellow, and he forgot about her entirely.
+The forge took more. Stone again, a hearth of it at waist height under the lean-to, with a pit in the top for the coals. But the pit wanted an iron grate, and the hearth wanted iron straps to hold it together in the heat, and those came out of the scrap pile, which Oswald watched go down with the face of a man paying a debt. Then timber, from the fallen beams: a frame for the bellows to hang from, their leaky nozzle run in through a gap at the side, and a bench for the tools he did not have yet. Last of all, the charcoal. By dusk it was lit, and the coals went from black to red to a yellow that hurt to look at. Then he put the plough-share into the fire, and the old metal went red, then orange, then a clean bright yellow, and he forgot about her entirely.
 
 She worked the bellows. He worked the scrap. The hammer went up and came down, up and down, a sound like a heartbeat that had decided to be heard, and the yellow metal moved under it as if it had always wanted to be the shape he was giving it. Sparks went up past the edge of the roof into the dark and did not come down.
 
@@ -312,7 +312,7 @@ Then she looked at the root.
 
 It filled the floor of the pit, wall to wall: a great twisted knot of something that was not wood and not flesh, grey-white and glistening, thick as a man's body where it came up out of the stone and splitting into a hundred smaller roots that crawled up the walls and away into the dark. It glowed from inside, the same blue as the valley. And it was moving. Slowly. A long, swelling pulse that ran up through it from below, and then a long ebb, and then the pulse again, and with each pulse, the breath went up the shaft above her head.
 
-Below the root, deep in the rock, something was listening. Not to her. Not to anything. Just listening, the way the ground listens. She knew it the way she had known the cot and the snare and the wall, from somewhere below knowing.
+Below the root, deep in the rock, something was listening. Not to her. Not to anything. Just listening, the way the ground listens. She knew it the way she had known the winch handle and the snare and the wall, from somewhere below knowing.
 
 *Strike,* said the Flame. *Now, while it sleeps.*
 
@@ -362,7 +362,7 @@ Now he looked up. For a long moment he looked at her over the anvil, and the for
 
 She ate. Then she went across the square to the house with the notches and, with the point of the sword, cut one short mark into the doorframe, low down, below the child's. She could not have said why. Counting things twice was a habit. Counting them at all was a beginning.
 
-The rain came, the way the sky had been promising, and drummed on the new roof, and the forge hissed and grumbled under it, and Oswald worked, and talked to the metal, and sometimes to her, and sometimes to nobody in particular. About charcoal. About the capital. About the right way to quench a blade and the wrong way and the ways in between.
+The rain came at last, the way the sky had been promising for the best part of a week, and drummed on the new roof, and the forge hissed and grumbled under it, and Oswald worked, and talked to the metal, and sometimes to her, and sometimes to nobody in particular. About charcoal. About the capital. About the right way to quench a blade and the wrong way and the ways in between.
 
 Her back against the dry wall under the roof, the sword across her knees, she listened.
 

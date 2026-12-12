@@ -221,6 +221,7 @@ The Ancients' land: basalt spikes, sky islands half risen and frozen in place, s
 **Balthazar** (Alchemist)
 - [C] A scholar before he was an alchemist. Tower at Lone Thistle. Watched the wells dug (498), named the Shroud (501), wrote the Ferndale notices (503, 505). Midyear 505: *Never Enough*, his only visitors rats; he resolves to find "a better way". Ran the vessel tests (506–508). Envies birds and resolved to build a glider in 503: "one way or another I will land among the bluejays." Friend of Loraine Crim. Kind to cats ("little tigers"). Blames the Wanderer.
 - [C] Awake at the base: warm, talkative, a little theatrical, calls everyone "my friend". Fierce about the Elixir. He explains the Mother Flame and the vaults.
+- [N] **The base's alchemist.** He brews Ada's healing potions (§11, "Wounds and healing"): bitter, never enough, from ingredients that have to be gathered. Before the fall people chose the Elixir over his potions (*Never Enough*, *Ointments*); now his medicine is what keeps the Flameborn alive, and he knows the irony. He records what each flask did in his observation notes.
 - **Arc in the past:** a witness who can't stop it, becomes a doctor no one listens to, becomes the maker of the vessels. His guilt: he built a cage for a hope and put a blacksmith in it.
 - **Voice:** long sentences, footnotes in his head, self-mockery, sudden plain grief.
 
@@ -384,6 +385,26 @@ The novel should feel like playing an RPG without ever showing the interface. Ad
 - **Gear tiers mark the acts:** scrap (Ch. 2), then iron once Oswald has a smelter, then better metals; Oswald or Rochelle forges each step. [Unverified: which tiers come when; check the wiki chapter by chapter.]
 - **At least one combat set piece per part** (see the ledger).
 
+### What makes it into the book
+
+Not every game system belongs on the page. A mechanic earns a scene only if it does at least one of these: drives the plot, shows character or theme, marks a step in Ada's progression, or is the reader's first look at how this world works. Everything else happens offstage or in a clause.
+
+- **On the page, as scenes:** the Flame Altar; the Shroud and its count; waking a survivor; Elixir Wells and Shroud Roots; the first time each new kind of station is built (the kiln and forge in Ch. 2); new gear tiers; the Spires; the grappling hook and glider the first time; big fights.
+- **In a sentence or a summary, once:** gathering, repeat crafting, cooking and food (unless it is a character moment, such as Emily's cooking or hophare again), torches, water flasks, repairs, storage chests, farming, building out the base room by room. Show a routine once if it helps the texture, then let it be assumed.
+- **Never:** inventory, menus, loot piles, durability, carrying limits, crafting recipes as lists, respawning.
+- **Rule of thumb:** if a reader who has never played would skip the paragraph, cut it to a clause. If a player would miss it, give it one good image.
+
+### Wounds and healing
+
+**Death is real in this world, and Ada never dies.** The game's respawn has no place in the book (see "Never" above): if the reader knew she would come back, no fight would be tense. Danger comes from what surviving costs her.
+
+- **Hurt, but not for long** [game]. As in the game, injuries don't linger: health comes back with food, rest, potions and, later, the Flame. Ada can come out of a fight cut, bruised and shaking, and the danger is real in the moment, but by the next chapter she is whole. No lasting injuries and no collection of new scars (the eyebrow scar is from before the vault). That she heals faster than a person should is itself worth a line, and Balthazar notices.
+- **Potions** are Balthazar's (see his entry in §6): the game's red healing flasks, bitter, never enough. Gathering their ingredients can be a short scene. A potion that saves her works best if the reader has seen how few she carries. [Check names and ingredients on the wiki before the first brewing scene.] Before Balthazar wakes (Ch. 1–3) there are none.
+- **The Flame heals her, unsettlingly.** From Ch. 12 (Battle Heal in the ledger) a clean killing blow closes her wounds: she heals best by killing. It bothers her, and it bothers Balthazar more.
+- **Rest heals.** The game's "Rested" bonus becomes nights by the altar, a bed under a roof, a meal someone else cooked.
+- **Other ways out.** Retreat counts as winning (Ch. 2, up the bank). Companions get her out: Athalan's bow from cover, Oswald hauling her up a shaft.
+- **Near misses, not deaths.** Each big fight should cost something, without lasting injury: the last potion, a retreat and ground given up, a companion hurt, a day she can't account for (the red).
+
 ### Ledger
 
 Planned gains per present-day chapter. Skill names and effects are from the wiki's Skills page; when drafting a chapter, check its entries against the wiki again.
@@ -412,7 +433,7 @@ Open: what raising the Flame's level gives in the game (the wiki page did not lo
 
 ### Balthazar's observation notes
 
-Four one-page notes, one at the end of each part, in the scholar's hand from Ch. 1's rat notes: slanted, crossed out, dated by Ada's day count or season, measured with his glass and his scales. They are the only place numbers appear, and they give the reader a power curve from inside the story. He begins measuring after he wakes in Ch. 4.
+Four one-page notes, one at the end of each part, in the scholar's hand from Ch. 1's rat notes: slanted, crossed out, dated by Ada's day count or season, measured with his glass and his scales. They are the only place numbers appear, and they give the reader a power curve from inside the story. He begins measuring after he wakes in Ch. 4. Each note also keeps his potion record: flasks brewed, flasks used, and what each one did ("closed the cut on her forearm by evening; she slept eleven hours").
 
 1. **After Ch. 7 (Day 34).** "Subject: the Flameborn." Breath held in the Shroud by his glass (Day 15 against Day 34); the beam she now lifts alone that she and Oswald carried together on Day 6; roots counted off her tally. [Base Shroud time unverified; screenshot 08 shows 4:35 left on the counter, consistent with five minutes.]
 2. **After Ch. 13 (about Day 90).** Her speed; kills that give back breath; wounds that close after a killing blow: "I do not like this. I have not told her."
