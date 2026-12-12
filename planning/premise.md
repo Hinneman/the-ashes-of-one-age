@@ -71,7 +71,7 @@ Five past voices. Everyone else (Emily, Oswald, Ramone, Loraine, Valory, Helên 
 Present and past chapters mostly alternate. A present-day discovery (a note, an object, a sleeper's memory) opens the past chapter that follows it. The past runs in chronological order, so a reader can follow it as one story.
 
 ### Part One: Ash (Springlands)
-*Present:* Ada wakes. The Flame. Oswald, the first Elixir Well, the Spire. Balthazar, Athalan, Emily and Cade come to the base, which starts to feel like a home. Ada finds Arkwright's journal at Longkeep and knows the handwriting before she knows why.
+*Present:* Ada wakes. The Flame. Oswald, the first Elixir Well, the Spire. Balthazar, Athalan, Emily and Cade come to the base, which starts to feel like a home. In a shut house on the base's own square, Ada finds Arkwright's journal, knows the handwriting before she knows why, and learns that the village she has been living in is Longkeep.
 *Past:* Vorgoth and the flask (492, prologue). Jezmina at the family ball where her brother strikes her (492). Balthazar watches the wells dug near Lone Thistle (498) and names the Shroud (501).
 *Ends on:* the blown Braelyn Bridge, now and twenty years earlier.
 
@@ -100,7 +100,7 @@ Present and past chapters mostly alternate. A present-day discovery (a note, an 
    - **Jezmina's fate.** Her last chapter ends with her walking on alone. Emily never learns what happened, and neither does the reader.
    - **Pikemead's heirs.** Three are named, and the fourth part of the riddle is left unexplained.
    - **The Flame's true voice.** We never learn whether it is Ada's Ancient half, the Mother Flame, or both.
-4. **Game mechanics become story.** Skill points, Shroud timers, building and glider upgrades are not named as such. They show up as felt experience: the Shroud's countdown in the lungs, the Flame growing stronger.
+4. **Game mechanics become story.** Skill points, Shroud timers, building and glider upgrades are not named as such. They show up as felt experience: the Shroud's countdown in the lungs, the Flame growing stronger. Ada still levels like a game character (a melee build, Warrior then Barbarian), so the book reads like playing an RPG without the interface; numbers appear only in Balthazar's observation notes at the end of each part. Ledger: bible §11.
 
 ## Next steps
 

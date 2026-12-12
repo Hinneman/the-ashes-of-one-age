@@ -134,7 +134,7 @@ So she went. Not because the voice had said to, or not only that. It was the nex
 - **The guard at the door,** with his signet ring and his face to the door, stays ambiguous (outline, open items). Ada buries him in Ch. 29. "Held, then" is Arkwright's order coming back to her without her knowing it.
 - **The tallies.** Nineteen neat marks are the nights Ada's group spent in the chamber before the joining (Day One to Day Twenty). The 212 shaky ones were made by someone who stayed after. This is never explained outright; the reader can work it out after Ch. 26.
 - **The crooked bluejay** is the first appearance of the motif that ends the book with a straight flight.
-- **The farmstead** with its well, visible from the vault door, becomes the base.
+- **The farmstead** with its well, visible from the vault door, becomes the base. *(Superseded: the base is now Longkeep, the village below the vault, with a working well; see bible §9.)*
 
 **Ada's look and family (proposed)**
 The sample shows only her clothes; her face comes in Ch. 2, when she sees it in a water butt at Oswald's vault. Proposal:
