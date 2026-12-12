@@ -10,7 +10,7 @@ Her neck had set stiff from sleeping against the wall. The fire in the yard burn
 
 The broken road ran along the river for a mile and then went down into it, or the river came up over it; somewhere in the years between, the two had stopped agreeing on where they belonged. On the far side the land dipped into a long, shallow valley, and the valley was full of blue.
 
-Not a tongue of it, like the gully by the farmstead. A lake. It lay from one side of the valley to the other, flat and still and faintly glowing, and the tops of trees stood up out of it like the masts of drowned ships. The path she wanted went straight through.
+Not a tongue of it, like the gully by the farmstead. A whole valley's worth. It filled the low ground from one slope to the other, a fog lying thick and still and faintly glowing, and the tops of dead trees stood up out of it, grey and bare. The path she wanted went straight through.
 
 "Is there a way round?"
 
@@ -38,7 +38,7 @@ Each time round, the circle was a little smaller. Each time she turned to keep t
 
 Then there was no road behind her at all. Her heel came down in cold.
 
-One more step back, into the blue up to her knees, and then to her waist, and the wolves came to the edge of it and stopped.
+One more step back, and another, and the blue closed around her, and the wolves came to the edge of it and stopped.
 
 They did not follow. The lead wolf put its nose to the blue and drew it back as if it had touched a hot stone. It whined. The others paced the edge, back and forth, back and forth, heads low, and would not put a paw over the line. Animals knew. Whatever this was, they had learned it, and they would rather go hungry.
 
@@ -50,7 +50,7 @@ She turned her back on them and went in.
 
 It was like walking into cold water, except that the water was in the chest.
 
-The first breath was fine. The second tasted of copper. By the tenth the copper had a sweetness underneath it, the fruit-gone-soft smell from the gully, and the cold had settled behind the breastbone right next to the heat, the two of them pressed together like a hand on a stove lid. The heat pushed. The cold leaned back. Neither gave.
+The first breath was fine. The second tasted of copper. By the tenth the copper had a sweetness underneath it, the fruit-gone-soft smell from the gully, and the cold had settled in her chest right next to the heat, the two of them pressed together like a hand on a stove lid. The heat pushed. The cold leaned back. Neither gave.
 
 Sound went strange. Her boots on the old road made almost no noise, as if the blue were soaking it up. Somewhere off to the left, water dripped, slow and regular, and every drip seemed to come from a slightly different place.
 
@@ -58,15 +58,15 @@ The trees were the worst. Nothing grew on them any more: trunks grey and split, 
 
 *Onward,* said the Flame. *Do not stop.*
 
-Posts stood along the old road at intervals, leaning every which way, and from each one hung a lantern of dark metal, cold and empty. Coming level with the first, she felt something leave her: a spark, small and bright, jumping from her chest across the gap like the spark off a struck flint. The lantern caught. A warm orange glow, the colour of the altar. The next caught as she reached it, and the next. Looking back, there was a line of them lit along the drowned road behind her, the only warm things in the whole blue valley.
+Posts stood along the old road at intervals, leaning every which way, and from each one hung a lantern of dark metal, cold and empty. Coming level with the first, she felt something leave her: a spark, small and bright, jumping from her chest across the gap like the spark off a struck flint. The lantern caught. A warm orange glow, the colour of the altar. The next caught as she reached it, and the next. Looking back, there was a line of them lit along the old road behind her, the only warm things in the whole blue valley.
 
 She had not asked them to. Nobody had asked her.
 
-The cold had moved. It was not behind the breastbone now but around it, wrapping it, the way frost creeps in from the edges of a window. Breathing took thought. Each breath was a little smaller than the last, and each time the heat pushed back a little less far. There was no clock to watch and no need of one. The body kept its own count.
+The cold had moved. It was not beside the heat now but around it, wrapping it, the way frost creeps in from the edges of a window. Breathing took thought. Each breath was a little smaller than the last, and each time the heat pushed back a little less far. There was no clock to watch and no need of one. The body kept its own count.
 
 Ahead, among the dead trees, people were standing.
 
-Five, six of them, spaced out between the trunks, still as the trees themselves. For a heartbeat her chest lifted, the way it would lift at any human shape in an empty land, and then the heartbeat passed. They were soldiers, or had been. Armour, rusted and grown over with the pale threads, plates swollen out of true, as if something underneath had kept growing after the man inside had stopped. Long blades hung from their hands, and the edges glowed a faint blue. Where faces should have been there was only more of that blue, a dull light behind the visor slits, steady and cold.
+Five, six of them, spaced out between the trunks, still as the trees themselves. For a heartbeat her chest lifted, the way it would lift at any human shape in an empty land, and then the heartbeat passed. They were soldiers, or had been. Armour, rusted and grown over with the pale threads, plates swollen out of true, as if something underneath had kept growing after the man inside had stopped. Long blades hung from their hands, and the edges glowed a faint blue. Where faces should have been there was only more of that blue, a dull light, steady and cold.
 
 The armour was northern. The cut of it, the high collars. There was no telling how that was known, any more than the calendar or the scholar's hand; but the body knew it before the mind did, and the body went cold under the jacket, a cold that had nothing to do with the Shroud. Old cold. Something to do with a gate, and a long wait, and a smell of smoke. It was gone before it could be caught.
 
@@ -76,19 +76,19 @@ Then, behind her, the last lantern she had passed swung on its post in some brea
 
 The nearest of the soldiers turned its head.
 
-Not quickly. The way a sunflower turns. The blue behind its visor found the line of lanterns burning along the road, warm and orange, one after another, a trail as clear as footprints in snow, and followed it, lantern by lantern, toward where she stood. A second head turned. A third.
+Not quickly. The way a sunflower turns. The blue in its face found the line of lanterns burning along the road, warm and orange, one after another, a trail as clear as footprints in snow, and followed it, lantern by lantern, toward where she stood. A second head turned. A third.
 
 The lights she could not help lighting had been telling them where she was all along.
 
 *Turn,* said the Flame, sharp, all the old words gone out of it. *Left. Up. Now.*
 
-Left was a bank, and up was a scramble through roots and wet stones, lungs burning, the cold squeezing her ribs like a fist, and behind her a sound like a lot of metal remembering how to walk. Near the top her hand closed on a dead trunk for purchase, right over a cluster of the glowing caps that grew there, and they went dark under her palm, all at once, like a candle pinched out. Then the blue thinned and broke apart around her like a wave going back from a beach, and she was out, on her knees on a grassy shelf above the valley, coughing up something that tasted of old pennies.
+Left was a bank, and up was a scramble through roots and wet stones, lungs burning, the cold squeezing her ribs like a fist, and behind her a sound like a lot of metal remembering how to walk. Near the top her hand closed on a dead trunk for purchase, right over a cluster of the glowing caps that grew there, and they went dark under her palm, all at once, like a candle pinched out. Then the blue thinned and broke apart around her like mist lifting off a field, and she was out, on her knees on a grassy shelf above the valley, coughing up something that tasted of old pennies.
 
-The heat behind her breastbone surged back into the space the cold had left, the way water fills a footprint. It hurt. It was the best thing she had ever felt, which was a phrase she was going to have to stop using.
+The heat surged back into the space the cold had left, the way water fills a footprint. It hurt. It was the best thing she had ever felt, which was a phrase she was going to have to stop using.
 
 *Well done,* said the Flame, gentler. *We are past it.*
 
-On her knees, she waited until breathing no longer took thought. Then she got up and looked back. The lake of blue lay in its valley exactly as before, glowing and peaceful, the drowned trees standing up out of it, and through it, faint and warm, ran a dotted line of orange lights, from the far shore to the foot of the bank below her. Nothing came up out of the blue after her. The soldiers did not leave it, any more than the wolves had entered it.
+On her knees, she waited until breathing no longer took thought. Then she got up and looked back. The blue fog lay in its valley exactly as before, glowing and peaceful, the dead trees standing up out of it, and through it, faint and warm, ran a dotted line of orange lights, from the far slope to the foot of the bank below her. Nothing came up out of the blue after her. The soldiers did not leave it, any more than the wolves had entered it.
 
 From up here, it was lovely again.
 
@@ -164,13 +164,13 @@ Oswald looked at her a moment longer. Then he nodded once, as if she had told hi
 
 ---
 
-He stood in the doorway for a long time, looking at the valley of blue, and the drowned trees, and the empty land beyond.
+He stood in the doorway for a long time, looking at the valley of blue, and the dead trees, and the empty land beyond.
 
 He didn't say anything. She had expected him to: to swear, or ask questions, or name a place that ought to have been there and wasn't. But he only stood with one hand on the door frame, and the burned knuckles of that hand went white, and stayed white, and then slowly went back to their own colour.
 
 "Right," he said at last. "Right. Well. The coals won't wait."
 
-They went home the long way, by the high ground, around the valley and the Scavenger hollow both. It took the rest of the day, and he talked most of it, which was a mercy. About the road, which had been better. About the weather, which had been better. About the price of charcoal in the capital, which had been a disgrace, but at least there had been charcoal. About Pikemead's Reach, where he'd grown up, with the harbour lights at night and the noise of the forges in the Smithy Row, and how you'd never believe a city could go quiet.
+They went home the long way, by the high ground, around the valley and the Scavenger hollow both. It took three days, as the Flame had said it would, with two cold nights under hedges and nothing to eat but what she could snare, and he talked for most of them, which was a mercy. About the road, which had been better. About the weather, which had been better. About the price of charcoal in the capital, which had been a disgrace, but at least there had been charcoal. About Pikemead's Reach, where he'd grown up, with the harbour lights at night and the noise of the forges in the Smithy Row, and how you'd never believe a city could go quiet.
 
 "You've been there?"
 
@@ -180,7 +180,7 @@ He gave her a sideways look, and didn't ask anything else about it. She was grat
 
 He mentioned a daughter, once. Only once, and only in passing, in the middle of a complaint about tempering. "Taught my girl that trick," he said, "she was eight, she —" and then stopped, and walked on, and talked about something else. She didn't ask about that either. There seemed to be a lot of not asking, between the two of them. It was restful.
 
-When they came up the rise at dusk and he saw the farmstead, and the yard, and the steady fire burning in its ring of stone, he stopped.
+When they came up the rise at dusk on the third day and he saw the farmstead, and the yard, and the steady fire burning in its ring of stone, he stopped.
 
 "That's it?"
 
@@ -194,7 +194,7 @@ When they came up the rise at dusk and he saw the farmstead, and the yard, and t
 
 The roof took two days.
 
-The farmhouse's own beams had fallen in, but most of them had fallen whole, and the oak was sound under the rot. She dragged them out one by one, and Oswald told her she was doing it wrong, and she did it his way, and then did it her way when he wasn't watching, which was faster. They raised a lean-to against the north wall of the yard, where the old cowshed had stood, roofed it with slates from the house and turves from the slope, and by the evening of the second day there was a dry corner, three walls and a roof, with the altar's glow reaching in through the open side.
+The farmhouse's own beams had fallen in, but most of them had fallen whole, and the oak was sound under the rot. They dragged them out one by one, Oswald taking the heavy end of each because, he said, she would only do her back in, and telling her the whole time that she was doing it wrong. She did it his way. Then, whenever he stopped to get his breath, she did it her way, which was faster. They raised a lean-to against the north wall of the yard, where the old cowshed had stood, roofed it with slates from the house and turves from the slope, and by the evening of the second day there was a dry corner, three walls and a roof, with the altar's glow reaching in through the open side.
 
 There had been a forge on the farm, it turned out, of a sort: a farmer's anvil, small and pitted, set into an oak stump behind the cowshed, half buried in nettles.
 
@@ -202,7 +202,7 @@ Oswald looked at it for a long time.
 
 "A farmer's anvil," he said. "Ancients help me."
 
-But he dug it out, and cleaned it with sand and a great deal of swearing, and set it up under the new roof. The bellows were long gone, so she cut a pair from hophare hide and old planks, under his direction, and they leaked, and he said so, at length. For iron there was the windlass from the dry well, and the hinges off the house door, and the share of a broken plough she found rusting in the field. For fire there was the altar.
+But he dug it out, and cleaned it with sand and a great deal of swearing, and set it up under the new roof. The bellows were long gone, so she cut a pair from hophare hide and old planks, under his direction, and they leaked, and he said so, at length. There was no iron to be had, not new iron, not bar or bloom. There was scrap: the windlass from the dry well, the hinges off the house door, nails pulled from the fallen beams, and the share of a broken plough she found rusting in the field. Oswald turned it all over on the ground in front of him, piece by piece, like a man reading a bad hand of cards. "Scrap's what we've got," he said, "so scrap's what you'll get." For fire there was the altar.
 
 He was wary about that. He took a coal from the ring of stone with his tongs, holding it at arm's length, and carried it to the forge like a man carrying a wasp in a cup. The forge caught.
 
@@ -220,9 +220,9 @@ Then he stood very still and watched it.
 
 "It's true a lot."
 
-He grunted, and something in the grunt was almost a laugh. Then he put the plough-share into the fire, and the iron went red, then orange, then a clean bright yellow faster than she would have thought iron could, and he forgot about her entirely.
+He grunted, and something in the grunt was almost a laugh. Then he put the plough-share into the fire, and the old metal went red, then orange, then a clean bright yellow faster than she would have thought old metal could, and he forgot about her entirely.
 
-She worked the bellows. He worked the iron. The hammer went up and came down, up and down, a sound like a heartbeat that had decided to be heard, and the yellow metal moved under it as if it had always wanted to be the shape he was giving it. Sparks went up past the edge of the roof into the dark and did not come down.
+She worked the bellows. He worked the scrap. The hammer went up and came down, up and down, a sound like a heartbeat that had decided to be heard, and the yellow metal moved under it as if it had always wanted to be the shape he was giving it. Sparks went up past the edge of the roof into the dark and did not come down.
 
 By midnight there was an axe: a felling axe, long in the haft, the head heavy and plain and very sharp. By dawn there was something else.
 
@@ -306,10 +306,10 @@ Now he looked up. For a long moment he looked at her over the anvil, and the for
 
 "Yeah," he said finally. "Thought it might." He went back to his work. "Go eat something. You look like death warmed up, and not much warmed."
 
-She ate. The rain came, the way the sky had been promising, and drummed on the new roof, and the forge hissed and grumbled under it, and Oswald worked, and talked to the iron, and sometimes to her, and sometimes to nobody in particular. About charcoal. About the capital. About the right way to quench a blade and the wrong way and the ways in between.
+She ate. The rain came, the way the sky had been promising, and drummed on the new roof, and the forge hissed and grumbled under it, and Oswald worked, and talked to the metal, and sometimes to her, and sometimes to nobody in particular. About charcoal. About the capital. About the right way to quench a blade and the wrong way and the ways in between.
 
 Her back against the dry wall under the roof, the sword across her knees, she listened.
 
-It was a long time before she noticed that the Flame had not said anything in hours. It hadn't needed to. There was another voice now, an outside one, with gravel in it, complaining about the bellows. The heat behind her breastbone was still there, steady as ever. But it had company.
+It was a long time before she noticed that the Flame had not said anything in hours. It hadn't needed to. There was another voice now, an outside one, with gravel in it, complaining about the bellows. The warmth in her chest was still there, steady as ever. But it had company.
 
 She fell asleep to the sound of the hammer, and for the first time, did not face the door.

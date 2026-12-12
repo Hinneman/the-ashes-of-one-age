@@ -86,7 +86,7 @@ The vault opened onto a slope. Below, the land went down in long folds toward a 
 
 For a long time she stood on the threshold, counting the walls.
 
-It was quiet. That came last, the way a clock is only heard when it stops. No cart on any road, no dog, no smoke, no bell. In the low places along the river lay fog, and it was the wrong colour: not white, but a faint and beautiful blue, lying in the hollows like water that had forgotten how to be water. Looking at it made the heat behind her breastbone draw in on itself, the way a hand closes.
+It was quiet. That came last, the way a clock is only heard when it stops. No cart on any road, no dog, no smoke, no bell. In the low places along the river lay fog, and it was the wrong colour: not white, but a faint and beautiful blue, lying thick and still in the hollows, like smoke that had forgotten how to rise. Looking at it made the heat in her draw in on itself, the way a hand closes.
 
 A bird went over, blue-backed, flying in a crooked line, as if it had forgotten something and kept turning back for it.
 
@@ -116,7 +116,7 @@ So she went. Not because the voice had said to, or not only that. It was the nex
 
 The farmstead was farther than it looked. Most things would turn out to be.
 
-The path down from the vault had gone to grass, but the grass grew shorter where feet had once worn it, and her feet found the line without being told. Halfway down, the slope dipped toward the river, and there the blue lay close: a long tongue of it in a gully, still as a held breath. Near its edge the air turned cold in the mouth and tasted of copper and something under the copper, sweetish, like fruit left too long in a bowl. The heat behind her breastbone pulled in tight.
+The path down from the vault had gone to grass, but the grass grew shorter where feet had once worn it, and her feet found the line without being told. Halfway down, the slope dipped toward the river, and there the blue lay close: a long tongue of it in a gully, still as a held breath. Near its edge the air turned cold in the mouth and tasted of copper and something under the copper, sweetish, like fruit left too long in a bowl. The heat pulled in tight, a fist closing.
 
 *Not yet,* said the Flame. *Go round.*
 
@@ -150,7 +150,7 @@ From a step back it looked like nothing much. A child could have kicked it over.
 
 She laid her palm flat on the top stone.
 
-For a moment, nothing. Cold stone, the grit of lichen. Then the heat behind her breastbone moved. Not much: the way a cat shifts on a lap, settling its weight from one side to the other. It went down her arm like warm water poured slowly, through the wrist, into the palm, and out.
+For a moment, nothing. Cold stone, the grit of lichen. Then the heat under her ribs moved. Not much: the way a cat shifts on a lap, settling its weight from one side to the other. It went down her arm like warm water poured slowly, through the wrist, into the palm, and out.
 
 The stone took it. A glow came up in the middle of the ring with no wood to burn on, low and steady and the colour of the seams on the shell, and it did not flicker the way fire flickers. It burned as if it had always been burning, and she had only now been allowed to see it.
 

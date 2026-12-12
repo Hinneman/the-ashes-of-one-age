@@ -23,7 +23,7 @@ Each fact is tagged with where it comes from:
 - [C] Flame Altars are where a Flame burns and speaks. Ancient Spires are towers whose top-plates speak to the Flame, reveal the land around them and link to one another. Balthazar stood on a plate and nothing happened. The Flame speaks only to "those born from the Flame".
 - [C] Near the end the Flame's link to the Mother Flame fades. It can no longer see its own past or future, and it fears "an empire of ash".
 - **Lanterns [game]:** lanterns light as the Flameborn comes near, a spark leaping from her to each one; the first ones stand along the road in the first Shroud she enters. In prose this is the Flame acting through her on the world without her deciding to, first seen in Ch. 2. It cuts both ways: the warm trail also shows the Fell where she is. It is the mirror of the Shroud's glowing fungus, which goes dark when she strikes it: around her the Shroud's lights die and the Flame's lights wake. Keep the word "lantern" for these only.
-- **In prose:** the Flame is heat behind Ada's breastbone, and its voice is heard inside, not with the ears. The game's skill points become a widening sense of what her body can do. Fast travel through the Spires is a dizzying step through light: Ada stands on a plate and arrives at another. It costs her something each time, a moment of not knowing which of "us" arrived. [N]
+- **In prose:** the Flame is heat behind Ada's breastbone (the location is named once, in Ch. 1's opening; after that it is just "the heat", or varied: her chest, under her ribs), and its voice is heard inside, not with the ears. The game's skill points become a widening sense of what her body can do. Fast travel through the Spires is a dizzying step through light: Ada stands on a plate and arrives at another. It costs her something each time, a moment of not knowing which of "us" arrived. [N]
 
 ### The Flameborn and the Cinder Vessels
 - [C] The young Ancients proposed Cinder Vaults that would guide an Ancient Flame into a human shell (*Metamorphism*, 506). Balthazar ran the tests: a rat burnt to ash, then **Igni**, who survived in 507. A sleeper neither ages nor decays.
@@ -43,6 +43,7 @@ Each fact is tagged with where it comes from:
 - [C] The wanderer's sales pitch, through Vorgoth: in the Shroud "everything is whole and all is one".
 - [C] The Shroud colours things violet and blue. Shroud Liquid is brown with a violet vapour.
 - **What it looks like [game]:** trees inside the Shroud are bare and dead: grey trunks, no leaves, not even fallen ones. What grows there is fungal: fine pale threads like mould (mycelium) over the ground and the dead, and clusters of glowing mushroom caps on walls and creatures. Never call these "lanterns" or "bulbs" (see "Lanterns" under the Flame).
+- **From a distance [game]:** the Shroud is fog lying in valleys and low ground, blue and faintly glowing, with the tops of dead trees standing out of it. Where it is deadly, the fog is **red**. Never a sea or a lake: no shores, no waves, no "drowned" trees or roads.
 - **In prose:** for Ada, the Shroud is a countdown in the lungs. The Flame holds the cold breath out, then holds it out less well. Keep it physical: a taste of copper and rot, and air that resists like water. Its blue light is beautiful, and that is the danger: Eryn's "like morning dew" and Walker's "like morning dew" are the same image. [N]
 
 ### The Elixir
@@ -59,7 +60,7 @@ Each fact is tagged with where it comes from:
 
 ### The Fell
 - [C] Vorgoth's army became the Fell: Shroud-corrupted soldiers in Rimgard gear with blue-lined blades. The Fell and the Scavengers are enemies. A fell commander carries **Talion's Bow**.
-- [game] The Fell stand inside the Shroud from the very first crossing. In prose (Ch. 2): motionless among the dead trees until something draws them; armour swollen out of true and grown over with threads, blue light behind the visor slits; they do not leave the Shroud. Ada's body recognises the northern armour before her mind does: a soldier's reflex from the war years she cannot place.
+- [game] The Fell stand inside the Shroud from the very first crossing. In prose (Ch. 2): motionless among the dead trees until something draws them; armour swollen out of true and grown over with threads, no visors or closed helms, blue light where the faces should be; they do not leave the Shroud. Ada's body recognises the northern armour before her mind does: a soldier's reflex from the war years she cannot place.
 - [C] Fell beasts are Shroud-corrupted animals, among them the Fell Wispwyvern, whose brood were "Pikemead's Wisps" and once a good omen. The trophies are elegiac: lonely souls set free.
 
 ### The Wanderer (seen only from outside)
@@ -315,7 +316,7 @@ Settled:
 - **Ada's appearance and family** are settled (§6).
 - **The Flame's register:** archaic, with "thou", "hath" and "we/our", spoken in italics without quotation marks. It softens over the book, and in Part Four it slips into plain speech when the Flame is afraid.
 - **Ada is never named in Ch. 1–5.** Her name arrives in Ch. 6.
-- **The first weapon comes from Oswald,** not from a cave as in the game (see the note on deviations at the top).
+- **The first weapon comes from Oswald,** not from a cave as in the game (see the note on deviations at the top). Like the game's first gear, it is forged from **scrap metal** (windlass, hinges, nails, a plough-share), not iron. Real iron comes later, once there is ore to smelt.
 
 Ideas parked:
 - **The Fell Critter** (Elio's plush, "before the storm"; "petrified critter legs"). Check where it appears in the game before using it. If it fits: Ada recognises its shape from a child's toy without knowing why, a seed for Pip and the hunger memory in Ch. 18.
