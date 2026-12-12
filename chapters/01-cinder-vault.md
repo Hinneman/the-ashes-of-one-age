@@ -1,0 +1,203 @@
+# 1. Cinder Vault
+
+*The Springlands. The first day.*
+
+The first thing was heat.
+
+Not the heat of a fire on the skin, which comes from outside and can be turned away from. This was inside, behind the breastbone, steady as a banked hearth, and it had been there a long time before anyone was awake to feel it. Then there was someone awake. Then there was the dark, and a body lying in it.
+
+Things arrived in that order, one at a time, like sacks handed down from a cart.
+
+A back, on something hard and curved. Arms at the sides. Fingers. They moved when asked, ten of them, and she counted them twice, because something said to count things twice. What, she could not have said.
+
+A hand's breadth above her face, a lid.
+
+No panic came. Later that would puzzle her: whether it had been courage, or only that panic needs something to remember, and there was nothing. No before. Only the heat, the dark, the lid, ten fingers, and breath going in and out as if it had never stopped. Perhaps it hadn't.
+
+*Wake.*
+
+The word did not come through the ears. It came from where the heat was, and it sounded less like a voice than a hearth deciding to speak.
+
+*Wake, child of the Flame. Thou hast slept too long.*
+
+"Who's there?" The words came out cracked, a dry-hinge sound. Dust in the mouth, and something metallic, like a coin held on the tongue.
+
+*We are here.*
+
+That was not an answer. But the heat swelled when the voice spoke, and some part of her with no name leaned toward it, the way a cold hand leans toward a stove before the mind has an opinion.
+
+Thin lines of light had come up around the lid, a dull orange, the colour of coals seen through a grate. Both palms flat against the stone, and push. For a moment nothing. Then something gave with a sound like a long sigh, the lid rose on hinges she couldn't see, and the cold came in.
+
+---
+
+Sitting up was a mistake. The room tilted and settled.
+
+It was round, built of a dark stone that drank the light, and she was sitting in a shell of the same stone, shaped to the length of a body. A man's body, or a tall woman's: her feet didn't reach the end. Along its edge the seams still glowed, fading even as she watched, as if whatever had burned in them had finished its work and was going out.
+
+Only the one shell. Some part of her had expected others. There was only hers, set in the middle of the floor like a stone on a grave.
+
+Legs over the side. Feet on the floor. The weakness of someone who has lain a long time should have come now, the trembling, and it didn't. The legs were ready. She stood.
+
+A padded jacket, quilted and stained at the cuffs, too broad in the shoulders. Under it, a shirt and leggings of rough wool. Boots that fit. A belt with an empty knife sheath. Over the heart, a patch of darker cloth where a badge had been sewn on and then cut away. Her thumb found it. It meant nothing.
+
+On the wall beside the shell, papers.
+
+They were pinned to a board with iron tacks gone brown, and the paper had yellowed to the colour of old teeth, but the ink held. Quick, slanted writing, full of crossings-out. A scholar's hand. How she knew what a scholar's hand looked like was another thing with no answer.
+
+*506 D.A.*, said the first. *The vessel has failed. Subject reduced to ash. I will not pretend I am unaffected. It was only a rat.*
+
+She read it twice.
+
+The next was from later the same year: a new subject, a rat named Igni. The writer seemed to have liked him. The third, dated 507, was almost cheerful. Igni had woken, neither aged nor decayed. *A Flame's essence may live in a mortal body.* The line was underlined so hard that the nib had gone through the paper.
+
+The calendar meant something. D.A.; Yearwake, Midyear, Yearfall: those were as familiar as her own fingers. But reaching for the year it was *now* found nothing. Not darkness, exactly. Something smooth, like a wall where a door had been bricked up and plastered over.
+
+"How long?"
+
+*Too long,* said the voice, and that was all.
+
+---
+
+Across the room stood the door, a slab of the same dark stone, half open. Grey daylight lay in a wedge across the floor.
+
+The guard was sitting beside it.
+
+He had been sitting there a long time. Propped against the wall, legs out in front of him, in a breastplate gone green at the rivets, and what was left inside the armour was bone and leather and little else. His sword lay across his knees. One gauntlet had fallen away, and the hand inside was only bones, with a heavy signet still on one finger, dark with tarnish.
+
+He was facing the door. Not the room, not the shell. The door.
+
+For a while she only looked at him. Fear didn't come, and sadness didn't either, not exactly. It was more like walking into a barn and finding the work already done.
+
+On the wall beside him, at the height of a seated man's reach, someone had scratched marks into the stone: tallies in groups of five, four strokes and a stroke across. The first ones were neat and deep. Nineteen. Then a gap the width of a hand, and the marks began again, but different, shallow and shaky, the work of a tired hand or a dull blade. They went on along the wall and down toward the floor, row after row, until they stopped in the middle of a group. Three strokes. No fourth.
+
+Two hundred and twelve, counted twice.
+
+What the numbers meant, there was no telling. Asking the voice was possible. Not wanting to was a surprise.
+
+Before going out, she bent and closed her hand on the hilt. It came up an inch, and stopped there, and went back down. Her hands had decided without asking, the way they had stood her up. She straightened the sword across his knees where it had slipped. It was his. He was still using it.
+
+"Held, then," she said, and didn't know why.
+
+---
+
+Outside, the light was very bright, and the air smelled of wet grass.
+
+The vault opened onto a slope. Below, the land went down in long folds toward a river, and the folds were green, a soft, unhurried green, crossed by stone walls that no longer enclosed anything. There were trees. Old trees, she thought, and then corrected it: *big* trees. Old would mean knowing what had stood there before.
+
+For a long time she stood on the threshold, counting the walls.
+
+It was quiet. That came last, the way a clock is only heard when it stops. No cart on any road, no dog, no smoke, no bell. In the low places along the river lay fog, and it was the wrong colour: not white, but a faint and beautiful blue, lying in the hollows like water that had forgotten how to be water. Looking at it made the heat behind her breastbone draw in on itself, the way a hand closes.
+
+A bird went over, blue-backed, flying in a crooked line, as if it had forgotten something and kept turning back for it.
+
+*Hear us, Flameborn.*
+
+The voice was clearer out here, or she was more awake to it. Solemn and old-fashioned, like a priest reading from a book too heavy for one person to lift.
+
+*Embervale has fallen. The Shroud hath swallowed it, valley and town and king. Yet the Flame endureth, and the Flame hath called thee. Find a place in this broken land and raise us an altar. Where our fire burns, the dark shall not come.*
+
+"Flameborn." The word sat wrong in the mouth, like the jacket on the shoulders. "Is that my name?"
+
+A pause. The first one. It was worth keeping.
+
+*It is what thou art.*
+
+The answer to a different question. That much was clear.
+
+Off to the left, on a low rise above the river, stood the shape of a farmstead, or what had been one: a house with its roof gone, a yard wall half standing, a well. Close. Above the blue. From there, the vault door would be in sight, and why that mattered was not a question she asked.
+
+Her stomach was empty, and said so plainly. That at least made sense.
+
+*Go,* said the Flame. *We are with thee.*
+
+So she went. Not because the voice had said to, or not only that. It was the next thing, and the next thing was all she had.
+
+---
+
+The farmstead was farther than it looked. Most things would turn out to be.
+
+The path down from the vault had gone to grass, but the grass grew shorter where feet had once worn it, and her feet found the line without being told. Halfway down, the slope dipped toward the river, and there the blue lay close: a long tongue of it in a gully, still as a held breath. Near its edge the air turned cold in the mouth and tasted of copper and something under the copper, sweetish, like fruit left too long in a bowl. The heat behind her breastbone pulled in tight.
+
+*Not yet,* said the Flame. *Go round.*
+
+Going round cost a quarter of an hour and wet boots. She didn't argue. That came later.
+
+Up close the house was smaller than it had looked from the vault, and older. Fieldstone walls, a chimney still standing, the roof timbers fallen in and grown over with something pale and creeping. The yard wall had held on three sides. The fourth had been pulled down, not fallen, the stones carried off for some other wall somewhere, by someone who had needed them more.
+
+Inside, under the sky where the roof had been: a hearth full of leaves, a table with one leg gone, a dented iron pot, a cot frame with no cot on it. Nothing worth taking had been left, and nothing had been smashed. Whoever went had packed and closed the door behind them. The door was still closed. It was the wall beside it that had fallen.
+
+On the frame of the inner doorway someone had cut notches at different heights, with letters beside them too worn to read. Four notches. The last was well above the others, as if a child had shot up in a single year, or as if a long time had passed between one mark and the next.
+
+The well in the yard was dry, the rope rotted to a stub on the windlass. A stone dropped into it took a long time to answer, and answered with a click, not a splash.
+
+*Here,* said the Flame.
+
+"Here what?"
+
+*Here we shall burn.*
+
+The yard, it meant: the flat ground inside the three good walls, where a farmer had once stacked wood and turned out chickens. It was above the blue and close to the vault, and the walls would break the wind. A good place. That was her own opinion, and it arrived on its own, and agreed with the voice. Agreeing felt different from obeying, and she noticed the difference and put it away for later.
+
+*Raise us a hearth of stone, and lay thy hand upon it.*
+
+The fallen wall gave up its stones easily. They came away in the hands with a rasp of old lichen, and the hands knew what to do with them before she did: which face to turn outward, how to set one stone across the joint of the two below it, where to tuck a small one to stop a big one rocking. Two on one, one on two. A dry-stone wall doesn't need mortar if it is built by someone who knows walls, and someone, apparently, did. By the time the sun had moved a hand's width, there was a low ring of stone in the middle of the yard, waist high, its top course flat enough to set a pot on.
+
+From a step back it looked like nothing much. A child could have kicked it over. It would not fall in a hundred years.
+
+"Now what?"
+
+*Thy hand.*
+
+She laid her palm flat on the top stone.
+
+For a moment, nothing. Cold stone, the grit of lichen. Then the heat behind her breastbone moved. Not much: the way a cat shifts on a lap, settling its weight from one side to the other. It went down her arm like warm water poured slowly, through the wrist, into the palm, and out.
+
+The stone took it. A glow came up in the middle of the ring with no wood to burn on, low and steady and the colour of the seams on the shell, and it did not flicker the way fire flickers. It burned as if it had always been burning, and she had only now been allowed to see it.
+
+And something went out of her with it. She could not have said what. Not strength; her legs were as steady as ever. More like the feeling of setting down a full bucket and finding the arm still braced for the weight.
+
+*It is well,* said the Flame, and its voice came from the stone now as well as from her chest, both at once, the same voice in two places. *Here is our first fire in a fallen land. Where it burns, the dark shall not come.*
+
+The blue in the gully below lay exactly where it had lain before. It hadn't moved closer. Whether it had moved away was hard to tell. She chose to think so.
+
+---
+
+Hunger made the rest of the afternoon simple.
+
+There was sorrel along the yard wall, sour enough to make the eyes water, and she ate it in handfuls. There were hophares on the slope below, brown and quick and not in the least afraid, which meant nothing had hunted them in a long time. The empty knife sheath at her belt was no help. A bootlace was. Her fingers tied the running loop the way they had built the wall, with no say from her, and set it in a gap in the yard wall where the grass was worn flat by small feet. Then she went to find water, which meant going down to the river along the one stretch where the bank was clear of blue, with the dented pot, while the Flame said *not yet* in her chest at every step and was never once wrong about where the cold began.
+
+When she came back up with the pot full, the snare had a hophare in it.
+
+For a moment she stood over it, the pot heavy in one hand. Then she did what was needed, quickly, and was glad of the quickness, and did not know where she had learned it.
+
+The cookfire she lit from the altar, holding a bundle of dry grass to the steady glow until it caught. The Flame did not seem to mind sharing. The meat was tough and tasted of grass and smoke, and was the best thing she had ever eaten, which was true and also meant nothing, since she remembered eating nothing else.
+
+---
+
+Night came on slowly, then all at once.
+
+There were more stars than seemed reasonable. With no lamp lit for miles in any direction, they came down almost to the hills. She lay on her back on the packed earth of the yard with the jacket buttoned to the chin and tried to count them, and gave up at a few hundred, and felt foolish, and started again.
+
+*Thou art not alone,* said the Flame.
+
+Her head turned toward the altar. Its glow had not changed.
+
+*Others sleep, as thou didst sleep, in vaults of the old makers. One lies near, just beyond the reach of the dark. At first light thou shalt go to him and wake him.*
+
+"Who is he?"
+
+*One who was promised.*
+
+Another answer to a different question. She was starting to keep a list.
+
+"And then?"
+
+*Then there will be two.*
+
+That seemed, on the whole, a better number than one. She did not say so.
+
+The cold came up out of the ground as the night went on. The altar kept the worst of it off, and she found herself shifting closer to it, then sitting up, then settling with her back against the inside of the yard wall where the stones still held a little of the day's warmth. From there she could see the gap where the fourth wall had been, and the dark slope beyond, and, a long way up it, the black shape of the vault door, standing half open the way she had left it.
+
+Knees drawn up. Forearms laid across them, where a sword would rest if she'd had one.
+
+Sleep came without her noticing, the way the guard's had, sitting up with her face to the way in.
