@@ -26,7 +26,7 @@ For fire, her eyes went to the altar.
 
 "Not that," Oswald said, before she had finished turning.
 
-He had been watching it on and off for two days, she realised, the way a man watches a dog he hasn't been introduced to. Now he went over and held his scarred hand out to it, close, closer than she would have dared, and kept it there.
+He had been watching it on and off for two days, she realised, the way a man watches a dog he hasn't been introduced to. Now he went over, pulled off one long glove, and held his bare hand out to it, the back of it scarred white and shiny from a lifetime close to fire. He held it close, closer than she would have dared, and kept it there.
 
 "That's not right," he said.
 
@@ -42,7 +42,7 @@ He had been watching it on and off for two days, she realised, the way a man wat
 
 He grunted, and something in the grunt was almost a laugh. "Well, whatever it is, it won't move metal. And wood won't do either, not for a forge. Burns too cool and too dirty. Charcoal, kid. We want charcoal, and plenty of it."
 
-So before the forge there was a kiln. They built it at the edge of the square, out of the wind: a dome of fieldstone as high as her chest, laid dry, every gap stopped with smaller stones as her hands had done with the altar, with a low door at the bottom and a hole at the top. Into it went the wreck of the village, stood on end as Oswald showed her: roof laths too rotten to build with, broken shutters, the one-legged table from the house with the notches. It filled a third of the dome.
+So before the forge there was a kiln. They built it at the edge of the square, out of the wind: a dome of fieldstone as tall as she was, daubed over thick and smooth with clay from the slope until no stone showed, with an arched door at the bottom, a slab to close it, and a few small holes pierced near the crown. Into it went the wreck of the village, stood on end as Oswald showed her: roof laths too rotten to build with, broken shutters, the one-legged table from the house with the notches. It filled a third of the dome.
 
 "More," Oswald said, looking in. "Twice that again. Dead wood, mind, and dry. Green wood just sulks."
 
@@ -84,13 +84,13 @@ Oswald looked at the altar for a long moment, as he had the first day, and grunt
 
 "Kid," he said, when he had the breath for it, "the morning that kiln opens, you get a sword. If I have to forge it out of my own teeth."
 
-He lit the kiln that night from the cookfire, and when it was drawing well he walled up the door and stopped the top down to a finger's width, and after that, to look at, the kiln did nothing at all except smoke, thin and blue-white, for the rest of that night and two days more. Nobody kept watch. There was no need, and neither of them slept much anyway. Oswald lay down beside the kiln, one hand flat on its stones as if it might wander off in the dark, and twice in the night she saw him get up and walk round it and lay his palm on the stones again, the way you would feel a sick child's forehead.
+He lit the kiln that night from the cookfire, and when it was drawing well he set the slab across the door and stopped all the holes near the crown but one, and after that, to look at, the kiln did nothing at all except smoke, thin and blue-white, for the rest of that night and two days more. Nobody kept watch. There was no need, and neither of them slept much anyway. Oswald lay down beside the kiln, one hand flat on its clay as if it might wander off in the dark, and twice in the night she saw him get up and walk round it and lay his palm on it again, the way you would feel a sick child's forehead.
 
-On the third morning he broke it open and raked out what was inside: black, light as nothing, ringing faintly when the pieces knocked together. He picked one up and snapped it and looked at the broken face, and for the first time since the vault, he smiled.
+On the third morning he pulled the slab away and raked out what was inside: black, light as nothing, ringing faintly when the pieces knocked together. He picked one up and snapped it and looked at the broken face, and for the first time since the vault, he smiled.
 
 ---
 
-The forge took more. Stone again, a hearth of it at waist height under the lean-to, with a pit in the top for the coals. But the pit wanted an iron grate, and the hearth wanted iron straps to hold it together in the heat, and those came out of the scrap pile, which Oswald watched go down with the face of a man paying a debt. Then timber from the fallen beams, for a frame to hang the bellows from, and last of all the charcoal. By dusk it was lit, and the coals went from black to red to a yellow that hurt to look at. Then he put the metal scraps into the fire, and the old metal went red, then orange, then a clean bright yellow, and he forgot about her entirely.
+The forge took more. Stone again: a hearth of fieldstone at waist height under the lean-to, with one broad flat slab on top and a hollow in the slab for the coals. But the hollow wanted an iron grate, and Oswald wanted tongs, and those came out of the scrap pile, which he watched go down with the face of a man paying a debt. Then timber from the fallen beams, for a trestle to set the bellows on beside the hearth, and last of all the charcoal. By dusk it was lit, and the coals went from black to red to a yellow that hurt to look at. Then he put the metal scraps into the fire, and the old metal went red, then orange, then a clean bright yellow, and he forgot about her entirely.
 
 She worked the bellows. He worked the scrap. The hammer went up and came down, up and down, a sound like a heartbeat that had decided to be heard, and the yellow metal moved under it as if it had always wanted to be the shape he was giving it. Sparks went up past the edge of the roof into the dark and did not come down.
 

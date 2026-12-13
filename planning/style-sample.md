@@ -138,7 +138,7 @@ So she went. Not because the voice had said to, or not only that. It was the nex
 - **The stone shell with a lid, the boots and wool clothes** in the sample above. *(Superseded: an upright bronze vessel with a door; barefoot, sleeveless shirt, torn trousers; the jacket lies folded at the vessel's foot. See bible §1 and §6, screenshot 10.)*
 
 **Ada's look and family (proposed)**
-The sample shows only her clothes; her face comes in Ch. 2, when she sees it in a water butt at Oswald's vault. Proposal:
+The sample shows only her clothes; her face comes in Ch. 2, when she sees it in rainwater outside Oswald's vault. Proposal:
 - **Appearance:** nineteen, middling height, broad farm hands with a soldier's calluses over them. Red hair hacked off at the jaw, as if with a knife (changed from brown to match the game; see bible §6). A chipped front tooth. A pale old scar through her left eyebrow. Grey eyes, with something warmer behind them in poor light: the Flame, which others notice before she does.
 - **Family:** mother **Wenna Hale**, a widow on a smallholding outside Longkeep, the voice behind "count it twice". A younger brother, **Pip**, who died in the hungry years after the capital fell. He is the reason Ada counts rations, and the reason the hunger memory in Ch. 19 hurts. Her father died before the fall; leave how unspoken.
 - None of this is in the bible yet. Once approved, it goes into §6.

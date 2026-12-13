@@ -116,13 +116,13 @@ Flat in the wet grass, she waited until the laughter stopped. Then she went the 
 
 ---
 
-The vault was set into a hillside, the same dark stone as hers, half hidden behind a curtain of ivy. The door stood shut. Beside it, under a broken gutter, was a water butt, still full of rain.
+The vault was built into the foot of a cliff: a high front of the same dark stone as hers, worked all over with rings of bronze, one top corner broken away to the sky. Great bronze-capped pillars stood on either side, and between them was a doorway with no door, tall and dark, a lantern hanging in it on a chain. Fallen blocks lay heaped on the steps below, and among them a broken cart with its shafts in the dirt. Ivy had got a hold on the stones to the right. In a hollow of one fallen block the rain had gathered, clear and still.
 
 She stopped to drink and saw a face.
 
 It looked up at her from the water, dark against the grey sky: a young woman's face, thin, the bones showing. Red hair, the dark copper red of a kettle, hacked off at the jaw as if somebody had done it in a hurry with a knife and no mirror. A pale old scar cutting through the left eyebrow, so that the brow had healed in two pieces. When the mouth opened in surprise, one of the front teeth was chipped at the corner.
 
-Grey eyes. And in the shadow of the barrel's rim, where the light was poor, something behind the grey. A warmth. Like a lamp in the window of a house you are not allowed into.
+Grey eyes. And in the shadow of the stone's edge, where the light was poor, something behind the grey. A warmth. Like a lamp in the window of a house you are not allowed into.
 
 A finger went to the scar. The face in the water touched it too. Neither of them knew where it had come from.
 
@@ -132,15 +132,23 @@ It was a stranger's face, and not a bad one, and she drank through it and went i
 
 ---
 
-The vault inside was smaller than hers. One vessel against the far wall, the same dark bronze gourd as hers, its door shut and its rings dull. Dust on everything. No guard, no tallies, no papers on the wall. Whoever had closed this door had closed it and gone.
+A passage ran in under the cliff between carved walls to a second doorway, set between two great round discs of bronze. Beyond it, lanterns hung from the roof along a second passage. They lit as she came, one after another, and each took its small spark out of her, as the ones on the road had.
+
+It ended in a square room, smaller than her own vault and in worse repair. The roof had come down in places, and fallen stone lay heaped against the walls between the pillars, over the same bronze loops and curves as in hers. No row of vessels here. One, the same dark bronze gourd as hers, stood at the top of a flight of broad steps, its door shut and its rings dull, and a violet glow hung about it, faint and steady, like a held breath. A second lay toppled on its side in the rubble below the steps. She looked in at its door. Empty. Beside the steps, round bronze bins with domed lids stood stacked against the wall. Dust on everything. No guard, no tallies. Whoever had left him here had left him and gone.
+
+One paper, though. The same quick, slanted hand as the notes in her own vault, and dated a year after the last of them: *508 D.A.* The vessel was finished, the writer said, still volatile, still delicate, but finished, and someone had to go in first. *The Blacksmith volunteered.* He would sleep until someone woke him, or he would slip away into forever.
+
+At the bottom, on its own line: *May the ashes of one age sustain the seeds of the next.*
+
+She read it twice, as she had read the others, and looked up the steps at the shut door.
 
 *Lay thy hand upon him,* said the Flame.
 
-The door was cold. She laid her palm flat on it, as she had on the altar stone, and felt the heat in her chest shift its weight and go down her arm and out, a smaller pour this time, a cupful. The lines round the door woke, dull orange, then brighter. Somewhere inside the vessel something drew a long, rough breath, like a bellows that had not been worked in years.
+She climbed the steps. The door was cold. She laid her palm flat on it, as she had on the altar stone, and felt the heat in her chest shift its weight and go down her arm and out, a smaller pour this time, a cupful. The lines round the door woke, dull orange, then brighter, and the violet thinned around them and was gone. Somewhere inside the vessel something drew a long, rough breath, like a bellows that had not been worked in years.
 
 The door swung open.
 
-The man folded inside it was big. Not tall so much as wide, built like a door, with forearms like hams and a grey-shot beard that came halfway down his chest. His hands were covered in old burn scars, white and shiny, the marks of a lifetime spent close to fire. His eyes opened, and blinked, and fixed on the curve of metal above his head.
+The man folded inside it was big. Not tall so much as wide, built like a door, bare to the waist, with a chest like a barrel and arms to match. Under heavy brows and a great moustache his beard came halfway down his chest in two forked braids, grey-shot, each one ending in a ring of metal. A leather band round his brow held back long dark hair, with a disc of metal set in it over the forehead, and his arms were sheathed to above the elbow in long black gloves, a smith's. His eyes opened, and blinked, and fixed on the curve of metal above his head.
 
 "Hah," he said. His voice was like gravel going down a chute. "Back. At last."
 
@@ -168,17 +176,17 @@ He stood, tested his weight, and made a face like a man finding a stone in his b
 
 "Your chest?"
 
-"My chest. Big one, oak, iron corners, all my tools in it. It was here when I went to sleep." He turned a full circle, scowling at the empty vault. "Somebody's had it. Somebody walked in here while I was lying in that damn pod and walked out with my tools, and when I find out who —" He stopped. Something had changed in his face. "How long?" he said, quieter.
+"My chest. Big one, oak, iron corners, all my tools in it. It was here when I went to sleep." He turned a full circle, scowling at the vault, and at the round bins by the steps, as if they had been set to guard it and had let him down. "Somebody's had it. Somebody walked in here while I was lying in that damn pod and walked out with my tools, and when I find out who —" He stopped. Something had changed in his face. "How long?" he said, quieter.
 
 "Too long," she said, and heard as she said it that it was the Flame's answer and not her own. She didn't have a better one.
 
-Oswald looked at her a moment longer. Then he nodded once, as if she had told him something she hadn't, and went to the door.
+Oswald looked at her a moment longer. Then he nodded once, as if she had told him something she hadn't, and went out.
 
 ---
 
 He stood in the doorway for a long time, looking at the valley of blue, and the dead trees, and the empty land beyond.
 
-He didn't say anything. She had expected him to: to swear, or ask questions, or name a place that ought to have been there and wasn't. But he only stood with one hand on the door frame, and the burned knuckles of that hand went white, and stayed white, and then slowly went back to their own colour.
+He didn't say anything. She had expected him to: to swear, or ask questions, or name a place that ought to have been there and wasn't. But he only stood with one gloved hand on the door frame, and the hand closed on the stone, and stayed closed, and then slowly let go.
 
 "Right," he said at last. "Right. Well. The coals won't wait."
 

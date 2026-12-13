@@ -34,15 +34,17 @@ Moving was a mistake. The room tilted and settled.
 
 She was crouched in the mouth of something that stood upright against the wall: a vessel of dark bronze, taller than a man, swelling and narrowing like a gourd, worked all over with rings and circles that caught the light. Two curved spurs at its base held it off the floor like the feet of some great bird. Heavy rings hung from its shoulders. Above her head, inside, a pale glow still burned in the curve of the metal, fading even as she watched, as if whatever had burned there had finished its work and was going out.
 
-The room beyond was round, built of a dark stone that drank the light, and banded with bronze: pillars framed in it, its edges beaten into long curves and loops, glowing faintly where the last of the vessel's light reached them.
+Beyond it was a long hall, built of a dark stone that drank the light, and banded with bronze: pillars framed in it, their edges beaten into long curves and loops. Fire burned in it. Broad bronze bowls stood down the middle with flames standing up out of them, and grates set into the floor glowed red from underneath, as if the whole vault had been built over a banked hearth. Nobody tended any of it. It burned anyway.
 
-Only the one vessel. Some part of her had expected others. There was only hers, standing alone against the wall like a stone on a grave.
+Along the far wall, each in an alcove of its own, stood more vessels like hers, a row of them going away into the dimness. Some part of her had expected that.
 
 One foot out, onto the floor. The other. The weakness of someone who has lain a long time should have come now, the trembling, and it didn't. The legs were ready. She stood.
 
 A sleeveless shirt of grey cloth. Dark trousers, the right leg torn away below the knee, and under the tear, a strip of old linen bound round her shin. She unwound a turn of it. The skin beneath was whole. She wound it back, and could not have said why. A belt with an empty knife sheath. No boots. The floor was cold under her bare feet, and that was the first thing in the world she minded.
 
-At the foot of the vessel lay a jacket, folded small and square by someone who had taken the time to do it carefully. Padded, quilted, stained at the cuffs. It was too broad in the shoulders, and it was the only warm thing in the room, so she put it on. Over the heart there was a patch of darker cloth where a badge had been sewn on and then cut away. Her thumb found it. It meant nothing.
+The row, then. Some of the vessels stood open, and she looked into each of those: empty, and not even dust in them. The rest were shut. No light showed round their doors, as it had shown round hers. She laid a hand on one, and the metal was only cold, and the heat in her chest did not stir toward it. She took the hand away and did not try another.
+
+At the foot of the vessel lay a jacket, folded small and square by someone who had taken the time to do it carefully. Padded, quilted, stained at the cuffs. It was too broad in the shoulders, and there was nothing else to wear, so she put it on. Over the heart there was a patch of darker cloth where a badge had been sewn on and then cut away. Her thumb found it. It meant nothing.
 
 On the wall beside the vessel, papers.
 
@@ -62,13 +64,13 @@ The calendar meant something. D.A.; Yearwake, Midyear, Yearfall: those were as f
 
 ---
 
-Across the room stood the door, a slab of the same dark stone, half open. Grey daylight lay in a wedge across the floor.
+At the end of the hall a passage led out between two great round discs of bronze, into a smaller chamber where more fire burned in bowls, and at the far end of that, through a doorway with no door, there was grey daylight.
 
-The guard was sitting beside it.
+The guard was sitting beside the doorway.
 
 He had been sitting there a long time. Propped against the wall, legs out in front of him, in a breastplate gone green at the rivets, and what was left inside the armour was bone and leather and little else. His sword lay across his knees. One gauntlet had fallen away, and the hand inside was only bones, with a heavy signet still on one finger, dark with tarnish.
 
-He was facing the door. Not the room, not the vessel. The door.
+He was facing the doorway. Not the hall, not the vessels. The way in.
 
 For a while she only looked at him. Fear didn't come, and sadness didn't either, not exactly. It was more like walking into a barn and finding the work already done.
 
@@ -108,7 +110,7 @@ A pause. The first one. It was worth keeping.
 
 The answer to a different question. That much was clear.
 
-Straight down, at the foot of the cliff, lay a village, or what had been one: stone houses with their roofs gone, set along two crooked lanes, and where the lanes met, an open square with a well in it, still wearing its little peaked roof. Close. Above the blue. From there, the vault door would be in sight, and why that mattered was not a question she asked.
+Straight down, at the foot of the cliff, lay a village, or what had been one: stone houses with their roofs gone, set along two crooked lanes, and where the lanes met, an open square with a well in it, still wearing its little peaked roof. Close. Above the blue. From there, the vault's doorway would be in sight, and why that mattered was not a question she asked.
 
 Her stomach was empty, and said so plainly. That at least made sense.
 

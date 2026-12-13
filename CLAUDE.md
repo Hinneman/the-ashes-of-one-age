@@ -17,7 +17,7 @@ An unofficial fan-fiction novel based on the game Enshrouded (Keen Games), writt
 
 ## Working rules
 
-- **Game facts:** search the extracted game text in `reference/` first, then the wiki (enshrouded.wiki.gg), instead of guessing. When a guess is unavoidable, list it for the user, who checks in the game. The user's screenshots outrank both.
+- **Game facts:** search the extracted game text in `reference/` first, then the wiki (enshrouded.wiki.gg), instead of guessing. When neither says (colours, looks, how something moves or behaves), ask the user before writing it; don't invent it and flag it afterwards. The user checks in the game. Only what is clearly the novel's own ([N] in the bible) is invented. The user's screenshots outrank both.
 - **Never commit or quote at length anything from `reference/`:** it is Keen Games' copyrighted text, and the repository is public.
 - **Planning stays in step with the text:** when a chapter changes something the bible or outline describes, update them in the same round.
 - **After a round of fixes,** do a continuity read; patched prose drifts.
