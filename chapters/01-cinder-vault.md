@@ -8,11 +8,11 @@ Not the heat of a fire on the skin, which comes from outside and can be turned a
 
 Things arrived in that order, one at a time, like sacks handed down from a cart.
 
-A back, on something hard and curved. Arms at the sides. Fingers. They moved when asked, ten of them, and she counted them twice, because something said to count things twice. What, she could not have said.
+A back, against something hard and curved. Knees drawn up. Arms folded in close. Fingers. They moved when asked, ten of them, and she counted them twice, because something said to count things twice. What, she could not have said.
 
-A hand's breadth above her face, a lid.
+A hand's breadth in front of her face, a door.
 
-No panic came. Later that would puzzle her: whether it had been courage, or only that panic needs something to remember, and there was nothing. No before. Only the heat, the dark, the lid, ten fingers, and breath going in and out as if it had never stopped. Perhaps it hadn't.
+No panic came. Later that would puzzle her: whether it had been courage, or only that panic needs something to remember, and there was nothing. No before. Only the heat, the dark, the door, ten fingers, and breath going in and out as if it had never stopped. Perhaps it hadn't.
 
 *Wake.*
 
@@ -26,21 +26,25 @@ The word did not come through the ears. It came from where the heat was, and it 
 
 That was not an answer. But the heat swelled when the voice spoke, and some part of her with no name leaned toward it, the way a cold hand leans toward a stove before the mind has an opinion.
 
-Thin lines of light had come up around the lid, a dull orange, the colour of coals seen through a grate. Both palms flat against the stone, and push. For a moment nothing. Then something gave with a sound like a long sigh, the lid rose on hinges she couldn't see, and the cold came in.
+Thin lines of light had come up around the door, a dull orange, the colour of coals seen through a grate. Both palms flat against the metal, and push. For a moment nothing. Then something gave with a sound like a long sigh, the door swung outward on hinges she couldn't see, and the cold came in.
 
 ---
 
-Sitting up was a mistake. The room tilted and settled.
+Moving was a mistake. The room tilted and settled.
 
-It was round, built of a dark stone that drank the light, and she was sitting in a shell of the same stone, shaped to the length of a body. A man's body, or a tall woman's: her feet didn't reach the end. Along its edge the seams still glowed, fading even as she watched, as if whatever had burned in them had finished its work and was going out.
+She was crouched in the mouth of something that stood upright against the wall: a vessel of dark bronze, taller than a man, swelling and narrowing like a gourd, worked all over with rings and circles that caught the light. Two curved spurs at its base held it off the floor like the feet of some great bird. Heavy rings hung from its shoulders. Above her head, inside, a pale glow still burned in the curve of the metal, fading even as she watched, as if whatever had burned there had finished its work and was going out.
 
-Only the one shell. Some part of her had expected others. There was only hers, set in the middle of the floor like a stone on a grave.
+The room beyond was round, built of a dark stone that drank the light, and banded with bronze: pillars framed in it, its edges beaten into long curves and loops, glowing faintly where the last of the vessel's light reached them.
 
-Legs over the side. Feet on the floor. The weakness of someone who has lain a long time should have come now, the trembling, and it didn't. The legs were ready. She stood.
+Only the one vessel. Some part of her had expected others. There was only hers, standing alone against the wall like a stone on a grave.
 
-A padded jacket, quilted and stained at the cuffs, too broad in the shoulders. Under it, a shirt and leggings of rough wool. Boots that fit. A belt with an empty knife sheath. Over the heart, a patch of darker cloth where a badge had been sewn on and then cut away. Her thumb found it. It meant nothing.
+One foot out, onto the floor. The other. The weakness of someone who has lain a long time should have come now, the trembling, and it didn't. The legs were ready. She stood.
 
-On the wall beside the shell, papers.
+A sleeveless shirt of grey cloth. Dark trousers, the right leg torn away below the knee, and under the tear, a strip of old linen bound round her shin. She unwound a turn of it. The skin beneath was whole. She wound it back, and could not have said why. A belt with an empty knife sheath. No boots. The floor was cold under her bare feet, and that was the first thing in the world she minded.
+
+At the foot of the vessel lay a jacket, folded small and square by someone who had taken the time to do it carefully. Padded, quilted, stained at the cuffs. It was too broad in the shoulders, and it was the only warm thing in the room, so she put it on. Over the heart there was a patch of darker cloth where a badge had been sewn on and then cut away. Her thumb found it. It meant nothing.
+
+On the wall beside the vessel, papers.
 
 They were pinned to a board with iron tacks gone brown, and the paper had yellowed to the colour of old teeth, but the ink held. Quick, slanted writing, full of crossings-out. A scholar's hand. How she knew what a scholar's hand looked like was another thing with no answer.
 
@@ -64,7 +68,7 @@ The guard was sitting beside it.
 
 He had been sitting there a long time. Propped against the wall, legs out in front of him, in a breastplate gone green at the rivets, and what was left inside the armour was bone and leather and little else. His sword lay across his knees. One gauntlet had fallen away, and the hand inside was only bones, with a heavy signet still on one finger, dark with tarnish.
 
-He was facing the door. Not the room, not the shell. The door.
+He was facing the door. Not the room, not the vessel. The door.
 
 For a while she only looked at him. Fear didn't come, and sadness didn't either, not exactly. It was more like walking into a barn and finding the work already done.
 
@@ -74,7 +78,7 @@ Two hundred and twelve, counted twice.
 
 What the numbers meant, there was no telling. Asking the voice was possible. Not wanting to was a surprise.
 
-Before going out, she bent and closed her hand on the hilt. It came up an inch, and stopped there, and went back down. Her hands had decided without asking, the way they had stood her up. She straightened the sword across his knees where it had slipped. It was his. He was still using it.
+Before going out, she bent and closed her hand on the hilt. It came up an inch, and stopped there, and went back down. Her hands had decided without asking, as they had stood her up. She straightened the sword across his knees where it had slipped. It was his. He was still using it.
 
 "Held, then," she said, and didn't know why.
 
@@ -86,7 +90,7 @@ The vault opened onto a terrace high in a cliff, with a stone rail along its edg
 
 For a long time she stood on the threshold, counting the walls.
 
-It was quiet. That came last, the way a clock is only heard when it stops. No cart on any road, no dog, no smoke, no bell. In the low places along the river lay fog, and it was the wrong colour: not white, but a faint and beautiful blue, lying thick and still in the hollows, like smoke that had forgotten how to rise. Looking at it made the heat in her draw in on itself, the way a hand closes.
+It was quiet. That came last, the way a clock is only heard when it stops. No cart on any road, no dog, no smoke, no bell. In the low places along the river lay fog, and it was the wrong colour: not white, but a faint and beautiful blue, lying thick and still in the hollows, like smoke that had forgotten how to rise. Looking at it made the heat in her draw in on itself, like a closing hand.
 
 A bird went over, blue-backed, flying in a crooked line, as if it had forgotten something and kept turning back for it.
 
@@ -120,7 +124,7 @@ The path down from the vault went back and forth across the face of the cliff in
 
 *Not yet,* said the Flame. *Go round.*
 
-Going round cost a quarter of an hour and wet boots. She didn't argue. That came later.
+Going round cost a quarter of an hour and wet feet. She didn't argue. That came later.
 
 Up close the village was smaller than it had looked from the vault, and older. Fieldstone walls, chimneys still standing here and there, roof timbers fallen in and grown over with something pale and creeping. Ivy had the lanes. Some of the houses had been pulled half down, not fallen, the stones carried off for some other wall somewhere, by someone who had needed them more.
 
@@ -152,7 +156,7 @@ She laid her palm flat on the top stone.
 
 For a moment, nothing. Cold stone, the grit of lichen. Then the heat under her ribs moved. Not much: the way a cat shifts on a lap, settling its weight from one side to the other. It went down her arm like warm water poured slowly, through the wrist, into the palm, and out.
 
-The stone took it. A glow came up in the middle of the ring with no wood to burn on, low and steady and the colour of the seams on the shell, and it did not flicker the way fire flickers. It glowed as if it had always been glowing, and she had only now been allowed to see it.
+The stone took it. A glow came up in the middle of the ring with no wood to burn on, low and steady and the colour of the light in the vessel, and it did not flicker as fire does. It glowed as if it had always been glowing, and she had only now been allowed to see it.
 
 And something went out of her with it. She could not have said what. Not strength; her legs were as steady as ever. More like the feeling of setting down a full bucket and finding the arm still braced for the weight.
 
@@ -164,7 +168,7 @@ The blue in the gully below lay exactly where it had lain before. It hadn't move
 
 Hunger made the rest of the afternoon simple.
 
-There was sorrel along the house walls, sour enough to make the eyes water, and she ate it in handfuls. There were hophares on the slope below the village, brown and quick and not in the least afraid, which meant nothing had hunted them in a long time. The empty knife sheath at her belt was no help. A bootlace was. Her fingers tied the running loop the way they had built the altar, with no say from her, and set it in a gap in a garden wall at the edge of the village, where the grass was worn flat by small feet. Then she filled the dented pot at the well and walked the lanes while the light lasted, looking into doorways, and the Flame said *not yet* in her chest at every one where the pale threads had got in and was never once wrong about where the cold began. Some doors would not open at all, swollen shut or blocked behind with fallen roof. She left those.
+There was sorrel along the house walls, sour enough to make the eyes water, and she ate it in handfuls. There were hophares on the slope below the village, brown and quick and not in the least afraid, which meant nothing had hunted them in a long time. She had no knife. She had the linen on her shin, and a strip torn from the end of it was enough. Her fingers tied the running loop as they had built the altar, with no say from her, and set it in a gap in a garden wall at the edge of the village, where the grass was worn flat by small feet. Then she filled the dented pot at the well and walked the lanes while the light lasted, looking into doorways, and the Flame said *not yet* in her chest at every one where the pale threads had got in and was never once wrong about where the cold began. Some doors would not open at all, swollen shut or blocked behind with fallen roof. She left those.
 
 When she went back to the garden wall, the snare had a hophare in it.
 

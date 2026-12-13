@@ -1,6 +1,8 @@
 # Story bible: *The Ashes of One Age*
 
-*Reference for writing the novel. Unofficial fan fiction based on Enshrouded by Keen Games; not for sale. Source: [chronicle-of-embervale.md](../source/chronicle-of-embervale.md). Premise and structure: [premise.md](premise.md).*
+*Reference for writing the novel. Unofficial fan fiction based on Enshrouded by Keen Games; not for sale. Source: [chronicle-of-embervale.md](../source/chronicle-of-embervale.md). Premise and structure: [premise.md](premise.md). For drafting, the one-page [checklist.md](checklist.md) condenses the rules below.*
+
+**Sections:** 1 How the world works · 2 Calendar · 3 Master timeline · 4 Places · 5 Peoples · 6 Cast · 7 Motifs · 8 Open questions · 9 Decisions · 10 Style sheet · 11 Progression (ledger, wounds and healing, Balthazar's notes)
 
 Each fact is tagged with where it comes from:
 
@@ -20,15 +22,18 @@ Each fact is tagged with where it comes from:
 - [C] Ancients "aren't born. We are salvaged" (Manathor). The Mother Flame releases a spark, which is a soul, into a disposable shell made in a Proto Vessel. At death the spark returns to her and is wiped clean before its next life. An Ancient who dies far from her is lost until it is brought back.
 - [C] She once made a spark every solstice. By the end of the old age she made perhaps one a decade. The voices inside her "speak of fathers, brothers and sons": *we used to be born.*
 - [C] Sparks gathered from Flame Shrines and Sanctums feed a local Flame. As it grows, its warmth reaches further and pushes the Shroud back. Balthazar guessed that a dying Ancient leaves a Spark behind.
+- **Strengthening the Flame [game]** (screenshot 11): at the altar. Level 1 → 2 costs five each of resin, Penny Bun, bones, Shroud Liquid and animal fur, plus one **Spark** (from Flame Shrines and Sanctums). It raises: the number of altars that can be lit (2 → 4), the Shroud Passage Level (1 → 2: denser Shroud becomes passable), character attribute bonuses (0 → 1), and time in the Shroud (**5 → 6 minutes**; so the base time is five minutes). Water sources stay at one. In prose: the gathering is one sentence; fetching the Spark from a shrine is the scene; the gain is felt (a longer breath in the blue, a strength she can't account for, Shroud she could not enter before now giving way). First time: Ch. 7.
+- **Upgrading the altar [game]** (screenshot 12): a separate upgrade. Altar level 1 → 2 widens the building area from 40 to 80 metres a side, and needs a **Shroud Core** (from the Alchemist or from Fell bosses; the Thunderbrute drops one). In prose: the altar's glow doesn't brighten, it widens, and its warmth marks out how much land the Flame holds; Ada can feel where it stops. First time: Ch. 3, with the core from the Thunderbrute at the first well. [Unverified: what a Shroud Core looks like; written as a cold blue glow the size of a heart, taken from the Thunderbrute's chest.]
 - [C] Flame Altars are where a Flame burns and speaks. Ancient Spires are towers whose top-plates speak to the Flame, reveal the land around them and link to one another. Balthazar stood on a plate and nothing happened. The Flame speaks only to "those born from the Flame".
 - [C] Near the end the Flame's link to the Mother Flame fades. It can no longer see its own past or future, and it fears "an empire of ash".
-- **Lanterns [game]:** lanterns light as the Flameborn comes near; the first ones stand along the road in the first Shroud she enters. In prose this is the Flame acting through her on the world without her deciding to, first seen in Ch. 2. It cuts both ways: the warm trail also shows the Fell where she is. Keep the word "lantern" for these only. Confirmed by the user from the game: they light when the Flameborn is about twenty metres away, often before the lantern itself can be seen through the fog. In prose: a warm glow blooms ahead in the blue, then the lantern takes shape around it; Ada feels a small tug under the ribs each time.
-- **In prose:** the Flame is heat behind Ada's breastbone (the location is named once, in Ch. 1's opening; after that it is just "the heat", or varied: her chest, under her ribs), and its voice is heard inside, not with the ears. The game's skill points become a widening sense of what her body can do. **The altar is not a fire** [game]: its glow is warm enough to rest by (the wiki: "a heat source for resting buffs"), but it burns nothing. It won't light grass, cook meat or heat metal. Ordinary fire needs fuel and a tinderbox. Smithing follows the game's chain: the blacksmith needs a bed under a roof, then a charcoal kiln (a dome built of stone alone) to make charcoal, then a forge (stone, metal scraps, wood and charcoal) that burns it (Ch. 2). The first axe (the game's Scrappy Axe: metal scraps, string, Shroud Wood) gets its haft from the grey Shroud branch Ada fought the wolves with. Fast travel through the Spires is a dizzying step through light: Ada stands on a plate and arrives at another. It costs her something each time, a moment of not knowing which of "us" arrived. [N]
+- **Lanterns [game]:** lanterns light as the Flameborn comes near; the first ones stand along the road in the first Shroud she enters. In prose this is the Flame acting through her on the world without her deciding to, first seen in Ch. 2. It cuts both ways: the warm trail also shows the Fell where she is. Keep the word "lantern" for these only. Confirmed by the user from the game: they light when the Flameborn is about twenty metres away, often before the lantern itself can be seen through the fog. In prose: a warm glow blooms ahead in the blue, then the lantern takes shape around it; each time a spark, quick and bright, jumps from Ada's chest out into the fog, like the spark off a struck flint.
+- **In prose:** the Flame is heat behind Ada's breastbone (the location is named once, in Ch. 1's opening; after that it is just "the heat", or varied: her chest, under her ribs), and its voice is heard inside, not with the ears. The game's skill points become a widening sense of what her body can do. **The altar is not a fire** [game]: its glow is warm enough to rest by (the wiki: "a heat source for resting buffs"), but it burns nothing. It won't light grass, cook meat or heat metal. Ordinary fire needs fuel and a tinderbox. Smithing follows the game's chain: the blacksmith needs a bed under a roof, then a charcoal kiln (a dome built of stone alone) to make charcoal, then a forge (stone, metal scraps, wood and charcoal) that burns it (Ch. 3). The first axe (the game's Scrappy Axe: metal scraps, string, Shroud Wood) gets its haft from the grey Shroud branch Ada fought the wolves with. Fast travel through the Spires is a dizzying step through light: Ada stands on a plate and arrives at another. It costs her something each time, a moment of not knowing which of "us" arrived. [N]
 
 ### The Flameborn and the Cinder Vessels
 - [C] The young Ancients proposed Cinder Vaults that would guide an Ancient Flame into a human shell (*Metamorphism*, 506). Balthazar ran the tests: a rat burnt to ash, then **Igni**, who survived in 507. A sleeper neither ages nor decays.
 - [C] Balthazar calls the Flameborn "a sacrificial union between Ancients and humans". The Ancient spark lets them walk the Shroud unharmed, but only for so long.
 - [C] The ordinary sleepers (Oswald, Athalan, Balthazar, Emily, Cade, Elio, Valory) are human and stay human: they are preserved, not fused. Only the Flameborn carries an Ancient Flame.
+- **The vessel's look [game]** (screenshot 10): an upright pod of dark bronze, taller than a man and shaped like a gourd, worked with rings and circles, with heavy rings at its shoulders and two curved spurs for feet; the sleeper crouches inside, and a door opens in its front. A pale light glows inside at the top. The vault room: dark stone banded with bronze, pillars framed in beaten bronze curves and loops, warm orange light. Never "shell" or "lid" in prose; it is the vessel and its door.
 - [C] 508: Oswald is the first human volunteer. 509: Jezmina and the Ancients place vessels in the Blackmire and send a "signal to the worthy" through the stars. Valory follows it.
 - [C] 512: Arkwright's journal records an Ancient entering "the chamber" with a handful of his best warriors. His order: "Hold the chamber to your last breath."
 - [N] **Ada's sealing.** Ada was one of those warriors. Inside, the Ancient laid itself down beside her vessel. What happened next she cannot remember, and the novel shows it only once, in the Arkwright chapter, from outside the door: light under the door, then silence.
@@ -51,7 +56,8 @@ Each fact is tagged with where it comes from:
 - [C] It grants power: Vorgoth rose into the air after his first flask. Balthazar: it strengthens the body first and rots the mind later. It is volatile and addictive, "a weapon, never a cure".
 - [C] It is made from tiny fungi deep underground. The Elixir Wells were dug from "otherworldly" plans the wanderer supplied. Every blow of the pick released fumes that caused headaches and stinging eyes.
 - [C] Scavenger Matrons inject it and become Gorgers. Sameth's crew was held together by "Elixir for all". The Elixir Wars were fought over it.
-- [game] **Getting to the root** (user, from the game): an Elixir Well is a pit you climb down into; Fell wait at the bottom and must be defeated before the root can be cut. The wiki adds that the Fell Thunderbrute ("the first miniboss") "is commonly found guarding Elixir Wells", and lists the first Springlands well, east of Braelyn Bridge in the Shroud just north of Longkeep. Clearing that well's quest rewards a Fell Thunderbrute Head. [Unverified: whether a Thunderbrute guards this first well, and what one looks like.]
+- [game] **Getting to the root** (user, from the game): an Elixir Well is a pit you climb down into; Fell wait at the bottom and must be defeated before the root can be cut. The wiki adds that the Fell Thunderbrute ("the first miniboss") "is commonly found guarding Elixir Wells", and lists the first Springlands well, east of Braelyn Bridge in the Shroud just north of Longkeep. Clearing that well's quest rewards a Fell Thunderbrute Head. **A Thunderbrute guards this first well** (user, from the game): Ada's first big fight is at the bottom of it, in Ch. 3.
+- [game]/[I] **The Fell Thunderbrute.** Wiki: "the first miniboss"; immune to the Shroud, weak to fire; drops a Fell Thunderbrute Greatsword among others; its head: "Its brain has been replaced by fungi and slush, but it's still tremendously heavy. The face is permanently petrified with a bitter expression." The wiki gives no look and no moveset. In prose (Ch. 3): crouched like a heap of stone until it stands; twice Ada's height, as heavy as the footsoldiers are gaunt, same blue-grey fungal hide and blue eyes; a face set in bitter disappointment; a great notched slab of a blade (inferred from the greatsword drop); slow overhead slams that crack the floor, a low sweep. Ada wins by being where it has been, cutting the backs of its knees. [Unverified: size, weapon, attacks. Check in the game.]
 - [C] Each Well has a **Shroud Root** at the bottom, which must be cut. Cutting the roots is the Flameborn's first task, and Oswald's idea.
 
 ### The Hollow
@@ -138,7 +144,7 @@ Each entry gives the place, what it looks like, and what the novel uses it for.
 ### Springlands (Part One)
 Mild southwestern plains: hophares, wolves, salt and flint. The Ancients' museum called it "a still frame of a perfectly balanced habitat".
 - **The Cinder Vault** [C]: where Ada wakes. Balthazar's vessel notes and the Igni notes lie here. [N] It is also Arkwright's "chamber".
-- **Longkeep** [C]: the place whose name means "home, long kept". It holds Arkwright's first entry, a worker's note about rations hidden behind a bed, and Emily's love letter begging Jezmina not to stay awake. It is the caravan's destination. [game] A village at the foot of the cliff below the Cinder Vault, the first one the Flameborn reaches. Its square holds the first Flame Altar beside a roofed well with a winch, and the well has water. [N] Ada grew up nearby, and the unsigned ration note is **hers** (see §6). **Longkeep is the base** from Ch. 1, but nobody knows its name until Ch. 6. The ration note and Arkwright's journal lie in a house on the square that stays shut until then (door swollen and blocked by fallen roof, Shroud threads inside).
+- **Longkeep** [C]: the place whose name means "home, long kept". It holds Arkwright's first entry, a worker's note about rations hidden behind a bed, and Emily's love letter begging Jezmina not to stay awake. It is the caravan's destination. [game] A village at the foot of the cliff below the Cinder Vault, the first one the Flameborn reaches. Its square holds the first Flame Altar beside a roofed well with a winch, and the well has water. [N] Ada grew up nearby, and the unsigned ration note is **hers** (see §6). **Longkeep is the base** from Ch. 1, but nobody knows its name until Ch. 7. The ration note and Arkwright's journal lie in a house on the square that stays shut until then (door swollen and blocked by fallen roof, Shroud threads inside).
 - **Braelyn Bridge** [C]: Cade's 490 bridge, blown by Arkwright's men in 512. Cade hid a chest in its middle pillar.
 - **Lone Thistle** [C]: Balthazar's tower: a hidden button, a basement lab, rats, then cats.
 - **Westcott** [C]: Martha's inn and the deer in the square.
@@ -205,16 +211,17 @@ The Ancients' land: basalt spikes, sky islands half risen and frozen in place, s
 
 ### Ada Hale: protagonist [N]
 - **Then:** born about 493 on a smallholding near Longkeep. She was ten when the capital fell, and old enough to remember the refugees, the ash and the hunger. She took work at Longkeep as a labourer, then joined Arkwright's company, the last guard of the Cinder Vault, at about 17.
-- [N] **The ration note.** The unsigned Longkeep note *To Sleep, Eat, And Rest* (a tired worker on an old cot, food short, an expedition planned, a few rations hidden behind the bed) is Ada's. She finds it in Ch. 6, in the shut house on her own square. She does not remember writing it, but she knows where the rations would be, and they are there. This is the first proof that she was someone.
+- [N] **The ration note.** The unsigned Longkeep note *To Sleep, Eat, And Rest* (a tired worker on an old cot, food short, an expedition planned, a few rations hidden behind the bed) is Ada's. She finds it in Ch. 7, in the shut house on her own square. She does not remember writing it, but she knows where the rations would be, and they are there. This is the first proof that she was someone.
 - **In 512:** nineteen. On Day One of Midyear she is among the handful who go into the chamber with the Ancient, under the order "to your last breath". [N] The joining is not instant: they wait inside for weeks while the Ancient prepares. The last thing Ada hears as a human is the Braelyn Bridge going up on Day Twenty, a dull boom through the stone.
 - **Now:** she wakes with almost no memories. Her body is strong and her hands know work. She is practical and dry, distrusts grand words, and is better with tasks than feelings. She keeps count of things.
 - **Voice:** plain, short sentences, a farm vocabulary. She thinks in weights, distances and how many days the food will last. Humour like Oswald's, but quieter.
 - **What she wants:** at first, to do the next thing the Flame asks. Then to belong to someone in the base, since everyone else there has a past. Then to know who she was. In the end, to be someone in her own right.
 - **Wound:** she may have walked into the chamber to escape starving, not out of courage, and she does not know which.
 - **Relationship to the Flame:** it calls her "Flameborn" and says "we". She first hears her own name from a page in Arkwright's hand. A turning point is the first time she says "no" to it. The climax is the first time she says "we" and means it.
-- **Physical [N]:** nineteen, middling height, broad farm hands with a soldier's calluses over them. Brown hair cut short and uneven, as if with a knife. A chipped front tooth. A pale old scar through her left eyebrow. Grey eyes with something warmer behind them in poor light: the Flame, which others notice before she does. She first sees her face in Ch. 2, in a water butt at Oswald's vault.
-- **Family [N]:** her mother **Wenna Hale**, a widow on a smallholding outside Longkeep, is the voice behind "count it twice". Her younger brother **Pip** died in the hungry years after the capital fell; he is why Ada counts rations, and why the hunger memory in Ch. 18 hurts. Her father died before the fall, and how is left unspoken. Wenna's fate after 512 is unknown and stays that way.
-- **Clothes on waking [N]:** a quilted padded jacket too broad in the shoulders, with a darker patch over the heart where the Elder Guard badge was cut away; a wool shirt and leggings; boots that fit; an empty knife sheath.
+- **Physical [N]:** nineteen, middling height, broad farm hands with a soldier's calluses over them. Red hair, dark copper, hacked off at the jaw as if with a knife (screenshot 10). A chipped front tooth. A pale old scar through her left eyebrow. Grey eyes with something warmer behind them in poor light: the Flame, which others notice before she does. She first sees her face in Ch. 2, in a water butt at Oswald's vault.
+- **Family [N]:** her mother **Wenna Hale**, a widow on a smallholding outside Longkeep, is the voice behind "count it twice". Her younger brother **Pip** died in the hungry years after the capital fell; he is why Ada counts rations, and why the hunger memory in Ch. 19 hurts. Her father died before the fall, and how is left unspoken. Wenna's fate after 512 is unknown and stays that way.
+- **Clothes on waking [game]** (screenshot 10): a sleeveless grey shirt; dark trousers with the right leg torn off below the knee and the shin bound in old linen (the skin under it is whole; she strips a piece off it for her first snare); a belt with an empty knife sheath; **barefoot**. She goes barefoot until she gets footwear. [Open: where her first footwear comes from in the game; check the wiki before writing it.]
+- **The jacket [N]:** found folded at the foot of her vessel, put there by someone who took care over it: a quilted padded jacket too broad in the shoulders, with a darker patch over the heart where the Elder Guard badge was cut away (by Arkwright, before she went into the chamber: whatever came out would take no one's orders; revealed in Ch. 27). The badge is her own thread in Part One: she asks every sleeper about it (Oswald first, Ch. 2), and Athalan knows the sigil from the stitch-holes in Ch. 5. The ring on the dead guard's hand at the vault door bears the same sigil, and stays on his hand.
 
 ### Past POV characters
 
@@ -314,15 +321,15 @@ The Ancients' land: basalt spikes, sky islands half risen and frozen in place, s
 
 Settled:
 - **The Ancient in Ada's chamber stays unnamed.** Late in the book Ada finds *Ezramin's Courage* (the sword) and feels something she cannot explain. Nothing confirms a link.
-- **The base is Longkeep** [game]: the ruined village directly below the vault's cliff, with the altar in its square beside a working well. In Ch. 1–5 it is only "the village" or "the square"; nobody knows its name. Emily gives it a name of her own in Ch. 4 (chosen while drafting). In Ch. 6 Ada learns its old one, and that she has spent a month living in the place she worked in before the chamber. Which name the base keeps afterwards is decided while drafting. Her body knows the village before she does (the path down, the well's winch handle); never more than that before Ch. 6.
+- **The base is Longkeep** [game]: the ruined village directly below the vault's cliff, with the altar in its square beside a working well. In Ch. 1–6 it is only "the village" or "the square"; nobody knows its name. Emily gives it a name of her own in Ch. 5 (chosen while drafting). In Ch. 7 Ada learns its old one, and that she has spent a month living in the place she worked in before the chamber. Which name the base keeps afterwards is decided while drafting. Her body knows the village before she does (the path down, the well's winch handle); never more than that before Ch. 7.
 - **The ration note is Ada's** (§6).
 - **Ada's appearance and family** are settled (§6).
-- **The Flame's register:** archaic, with "thou", "hath" and "we/our", spoken in italics without quotation marks. It softens over the book, and in Part Four it slips into plain speech when the Flame is afraid.
-- **Ada is never named in Ch. 1–5.** Her name arrives in Ch. 6.
+- **The Flame's register:** archaic, with "thou", "hath" and "we/our", spoken in italics without quotation marks. It softens over the book, and in Part Four it slips into plain speech when the Flame is afraid. In danger it is short and plain from the start ("Turn. Left. Up. Now.", Ch. 2), which prepares that slide; keep long archaic speeches for calm moments.
+- **Ada is never named in Ch. 1–6.** Her name arrives in Ch. 7.
 - **The first weapon comes from Oswald,** not from a cave as in the game (see the note on deviations at the top). Like the game's first gear, it is forged from **scrap metal** (a cartwheel tyre, hinges, nails, a plough-share), not iron. Real iron comes later, once there is ore to smelt.
 
 Ideas parked:
-- **The Fell Critter** (Elio's plush, "before the storm"; "petrified critter legs"). Check where it appears in the game before using it. If it fits: Ada recognises its shape from a child's toy without knowing why, a seed for Pip and the hunger memory in Ch. 18.
+- **The Fell Critter** (Elio's plush, "before the storm"; "petrified critter legs"). Check where it appears in the game before using it. If it fits: Ada recognises its shape from a child's toy without knowing why, a seed for Pip and the hunger memory in Ch. 19.
 
 ## 10. Style sheet
 
@@ -333,7 +340,12 @@ Ideas parked:
 - **Never in prose:** game words such as quest, skill point, level, XP, spawn, loot (as a verb for the protagonist), fast travel, "Shroud timer".
 - **Quotes from game texts:** short ones only, as in the chronicle. Retell everything else in new words.
 - **Tense and person:** past tense, third person close. Vorgoth's interludes are first person.
-- **Humour in the dialogue.** The book needs regular light moments, mostly in conversation: dry, quick exchanges between Ada and the people around her, as in Ch. 2 ("I don't know." / "You say that a lot." / "It's true a lot."). Rules:
+- **Fight scenes.** The book has many fights, so their shape must not repeat.
+  - Never tally enemies off one by one ("the first… the second… the third…"). Ada counts things in peace, not in a fight.
+  - Give each fight one or two sharp images and compress the rest. Short on the page.
+  - Vary the shape from fight to fight: told through the opponent's movement, a single exchange, the aftermath only, a companion's view, a fight interrupted, a retreat.
+  - The soldier's body takes over ("very little of her in it", Ch. 3); later the red. Don't reuse the same phrasing for it twice.
+- **Humour in the dialogue.** The book needs regular light moments, mostly in conversation: dry, quick exchanges between Ada and the people around her, as in Ch. 3 ("I don't know." / "You say that a lot." / "It's true a lot."). Rules:
   - It comes from character, not from jokes: Oswald's grumbling and complaints, Ada's flat literal answers, the Flame answering a different question, Cade's jokes about his hand and eye, Emily's tales.
   - Running gags are welcome and should come back: Ada's "I don't know", Oswald's "kid" and his low opinion of every tool he's handed, hophare for dinner again.
   - Short lines, the punchline last, no explaining it afterwards.
@@ -342,11 +354,11 @@ Ideas parked:
 
 ### Pronouns and sentence openings
 
-Close third person routes every action through the viewpoint character, and with an unnamed Ada in Ch. 1–5 that means "she" wears thin fast. The same discipline applies to every viewpoint.
+Close third person routes every action through the viewpoint character, and with an unnamed Ada in Ch. 1–6 that means "she" wears thin fast. The same discipline applies to every viewpoint.
 
 - **No two sentences in a row start with the viewpoint pronoun**, and at most about one paragraph in three opens with it.
-- **Cut filter verbs.** Not "she noticed it was quiet", but "It was quiet." Not "she saw the lid", but "A lid." Close narration already tells the reader whose perception it is. Keep a filter verb only when the act of noticing is the point ("A pause. The first one. It was worth keeping.").
-- **Let the world and the body act.** "The lid gave with a long sigh." "The legs were ready." "Her thumb found it."
+- **Cut filter verbs.** Not "she noticed it was quiet", but "It was quiet." Not "she saw the door", but "A door." Close narration already tells the reader whose perception it is. Keep a filter verb only when the act of noticing is the point ("A pause. The first one. It was worth keeping.").
+- **Let the world and the body act.** "The door gave with a long sigh." "The legs were ready." "Her thumb found it."
 - **Vary openings:** a place, a time, an object, a sound. Fragments are allowed for moments of sensation and shock, sparingly.
 - **No substitute labels** such as "the girl", "the sleeper" or "the young woman" to dodge the pronoun. "Flameborn" is used only by the Flame and by others who address her.
 - Mid-sentence "she" and "her" are fine; the rule is about openings and stacking.
@@ -357,11 +369,11 @@ Every chapter opens with a dateline in italics under its title. The rule differs
 
 - **Past chapters** carry place and the in-world date, as precise as the sources allow: *Lone Thistle, Midyear 498 D.A.* A chapter that spans months or years gets a new dateline at each section break.
 - **Present chapters never carry a year.** Nobody knows it (§1, "How long they slept").
-  - **Place names follow Ada's knowledge.** Her memory loss is personal, not general: she keeps what everyone knows (the calendar, the regions) and loses who she was. Region names are always fine (*The Springlands*, *The Revelwood*). A specific place goes in a dateline only if Ada already knows its name or learns it in that chapter (*Longkeep* in Ch. 6, *The Braelyn Bridge* in Ch. 7). A dateline must never name a place she only learns about later.
+  - **Place names follow Ada's knowledge.** Her memory loss is personal, not general: she keeps what everyone knows (the calendar, the regions) and loses who she was. Region names are always fine (*The Springlands*, *The Revelwood*). A specific place goes in a dateline only if Ada already knows its name or learns it in that chapter (*Longkeep* in Ch. 7, *The Braelyn Bridge* in Ch. 8). A dateline must never name a place she only learns about later.
   - **Parts One and Two:** Ada's day count. *The Springlands. The first day.* / *Pikemead's Reach. Seventy days since waking.* By the Blackmire the count starts to slip ("ninety days, or near it").
   - **Parts Three and Four:** once the days stop being countable, seasons measured from her waking: *Her first Yearfall*, *Her second Yearwake*. [N] She wakes late in Yearwake, without knowing it at first.
-  - **Ch. 27–28:** the time marker thins out, then disappears. The Citadel has a place only.
-  - **Ch. 29:** *The Springlands. Day One of Midyear.* The first present dateline with a real calendar date, the same day Arkwright's journal begins (512). Ada has rejoined time. There is still no year.
+  - **Ch. 28–29:** the time marker thins out, then disappears. The Citadel has a place only.
+  - **Ch. 30:** *The Springlands. Day One of Midyear.* The first present dateline with a real calendar date, the same day Arkwright's journal begins (512). Ada has rejoined time. There is still no year.
 - **Vorgoth's interludes** lose their dates as he comes apart: I is exact (*49th Day of Midyear, 492 D.A.*), II has season and year, III only *After the Reach*, and IV has no dateline at all.
 - **Arkwright's chapter** dates each section like his journal: Day One, Day Six, Day Twenty of Midyear, 512 D.A.
 - **The dateline is never the only clue.** The first lines of every chapter must also place it in time through a name, a detail or the weather, because readers skip datelines.
@@ -382,25 +394,26 @@ The novel should feel like playing an RPG without ever showing the interface. Ad
   - *A gift of the Flame:* warmth settling somewhere new in the body.
   - *Blood Rage:* red at the edges of sight, and afterwards a gap in her memory.
 - **Every gain has a shadow.** Each is tied to a story beat, and its cost or strangeness shows along with its use. Not every chapter levels her up.
-- **Gear tiers mark the acts:** scrap (Ch. 2), then iron once Oswald has a smelter, then better metals; Oswald or Rochelle forges each step. [Unverified: which tiers come when; check the wiki chapter by chapter.]
+- **Gear tiers mark the acts:** scrap (Ch. 3), then iron once Oswald has a smelter, then better metals; Oswald or Rochelle forges each step. [Unverified: which tiers come when; check the wiki chapter by chapter.]
 - **At least one combat set piece per part** (see the ledger).
 
 ### What makes it into the book
 
 Not every game system belongs on the page. A mechanic earns a scene only if it does at least one of these: drives the plot, shows character or theme, marks a step in Ada's progression, or is the reader's first look at how this world works. Everything else happens offstage or in a clause.
 
-- **On the page, as scenes:** the Flame Altar; the Shroud and its count; waking a survivor; Elixir Wells and Shroud Roots; the first time each new kind of station is built (the kiln and forge in Ch. 2); new gear tiers; the Spires; the grappling hook and glider the first time; big fights.
+- **On the page, as scenes:** the Flame Altar; the Shroud and its count; waking a survivor; Elixir Wells and Shroud Roots; the first time each new kind of station is built (the kiln and forge in Ch. 3); new gear tiers; the Spires; the grappling hook and glider the first time; big fights.
 - **In a sentence or a summary, once:** gathering, repeat crafting, cooking and food (unless it is a character moment, such as Emily's cooking or hophare again), torches, water flasks, repairs, storage chests, farming, building out the base room by room. Show a routine once if it helps the texture, then let it be assumed.
 - **Never:** inventory, menus, loot piles, durability, carrying limits, crafting recipes as lists, respawning.
 - **Rule of thumb:** if a reader who has never played would skip the paragraph, cut it to a clause. If a player would miss it, give it one good image.
+- **Pacing:** process scenes (building, crafting, travel) take at most about a quarter of a chapter, and never two in a row without danger. Put a threat across a long piece of work rather than letting it run quiet (Ch. 3: the Fell come at night while the kiln burns).
 
 ### Wounds and healing
 
 **Death is real in this world, and Ada never dies.** The game's respawn has no place in the book (see "Never" above): if the reader knew she would come back, no fight would be tense. Danger comes from what surviving costs her.
 
 - **Hurt, but not for long** [game]. As in the game, injuries don't linger: health comes back with food, rest, potions and, later, the Flame. Ada can come out of a fight cut, bruised and shaking, and the danger is real in the moment, but by the next chapter she is whole. No lasting injuries and no collection of new scars (the eyebrow scar is from before the vault). That she heals faster than a person should is itself worth a line, and Balthazar notices.
-- **Potions** are Balthazar's (see his entry in §6): the game's red healing flasks, bitter, never enough. Gathering their ingredients can be a short scene. A potion that saves her works best if the reader has seen how few she carries. [Check names and ingredients on the wiki before the first brewing scene.] Before Balthazar wakes (Ch. 1–3) there are none.
-- **The Flame heals her, unsettlingly.** From Ch. 12 (Battle Heal in the ledger) a clean killing blow closes her wounds: she heals best by killing. It bothers her, and it bothers Balthazar more.
+- **Potions** are Balthazar's (see his entry in §6): the game's red healing flasks, bitter, never enough. Gathering their ingredients can be a short scene. A potion that saves her works best if the reader has seen how few she carries. [Check names and ingredients on the wiki before the first brewing scene.] Before Balthazar wakes (Ch. 1–4) there are none.
+- **The Flame heals her, unsettlingly.** From Ch. 13 (Battle Heal in the ledger) a clean killing blow closes her wounds: she heals best by killing. It bothers her, and it bothers Balthazar more.
 - **Rest heals.** The game's "Rested" bonus becomes nights by the altar, a bed under a roof, a meal someone else cooked.
 - **Other ways out.** Retreat counts as winning (Ch. 2, up the bank). Companions get her out: Athalan's bow from cover, Oswald hauling her up a shaft.
 - **Near misses, not deaths.** Each big fight should cost something, without lasting injury: the last potion, a retreat and ground given up, a companion hurt, a day she can't account for (the red).
@@ -412,30 +425,31 @@ Planned gains per present-day chapter. Skill names and effects are from the wiki
 | Ch. | Source of power | Gain (planning name: effect) | How it shows in prose | Fight / gear |
 | --- | --- | --- | --- | --- |
 | 1 | none | none | Only the soldier's body memory: hands that build, snare, sit facing the door. | none |
-| 2 | First Elixir Well | Strength, Constitution | Climbing and carrying come easier; the Flame chose, and she notices days later. First tally mark. | First fight: four Fell at the root. Scrap sword; axe with a Shroud-wood haft. |
-| 4 | Spire; grappling hook | Inner Fires: +2 min Shroud time | Breath lasts longer in the blue. Balthazar starts timing her. | The Spire climb. |
-| 6 | Roots; the Flame grows | Purification: each melee kill of a Fell gives back about 5 s of Shroud time | Each kill gives back a breath. She notices she is glad of kills. | She clears the shut house. |
-| 7 | A well near Braelyn | The Warrior's Path (+10% melee damage), Veteran (+10% crit chance) | She sees openings before they happen. Glider from Balthazar's design (Ch. 5). | **First big fight: a Fell Thunderbrute** at the well. [Unverified: its look and fighting style.] |
-| 8 | Three Revelwood wells | Swift Blades: faster one-handed swords and axes | The sword gets quicker than her thinking. | Fell at the wells. |
-| 10 | none | none | The spiral; her growth stalls while the Shroud tempts her. | none |
-| 12 | Roots in the capital | Battle Heal: a critical melee hit heals 5% of health | Wounds close after a clean hit. It frightens her. | **Fell Wispwyvern.** Iron gear. |
-| 14 | Highland roots | Blood Rage: after a melee kill, +20% melee damage for 10 s | The first red: ten seconds she cannot account for. Rochelle saw it, and won't say what. | A fight in the Highlands. [Choose while drafting.] |
-| 16 | none | none (her first "no" is about the cauldron, not a skill) | none | Ikora's cauldron. |
-| 18 | Kindlewastes roots | Heavy Specialization: faster two-handed attacks | A two-handed weapon, forged by Rochelle; the move from soldier to something heavier. | The Sun Temple. |
-| 20 | Shrine roots | Whirlwind Crescendo: a whirl at the end of a two-handed chain | The red and the whirl come together; afterwards she counts the dead to know what she did. | None planned. |
-| 22 | Cold weakens the Flame | Barbarian: +1 Strength per two Flame levels | Her own strength carries her when the Flame flickers. | The Coldest Well. |
-| 23 | none | Crash Down Attack (Athlete): a jump attack on the way down | Leaping down onto the youngling from a ruin. | **The dragon youngling.** |
-| 25 | Veilwater roots | Shockwave: on a parry or overpower, a shockwave pushes enemies back | A parry that throws men off the causeway. | **The fell commander**; Talion's bow. |
-| 27 | none | *Ezramin's Courage* (the sword, not a skill) | Something in her chest leans toward it. | The beacon dungeons. |
-| 28 | none | none: she uses everything she has | The red comes against Vorgoth, and for the first time she stays herself inside it and remembers all of it. That is the payoff of the berserker thread: he let his second voice take him, and she doesn't. | **Vorgoth.** |
+| 2 | none | none | The count in the lungs, first felt in the Shroud. | Wolves beaten off with a Shroud branch; the chase from the Fell. |
+| 3 | First Elixir Well | Strength, Constitution | Warmth settles into her arms when the root parts; the Flame chose, and she notices later. First tally mark. | Night attack at the kiln (branch and stones); first fight with the sword: the **Fell Thunderbrute** at the root. Scrap sword; axe with a Shroud-wood haft. Its Shroud Core upgrades the altar: the glow widens over the whole village. |
+| 5 | Spire; grappling hook | Inner Fires: +2 min Shroud time | Breath lasts longer in the blue. Balthazar starts timing her. | The Spire climb. |
+| 7 | Roots; **Flame level 2** (a Spark from a Flame Shrine, plus resin, Penny Bun, bones, Shroud Liquid, fur) | Purification: each melee kill of a Fell gives back about 5 s of Shroud time. From the Flame: Shroud time 5 → 6 min, +1 attribute, denser Shroud passable | Each kill gives back a breath. She notices she is glad of kills. The Flame's growth is felt as a longer breath and a strength she can't account for. | She clears the shut house. |
+| 8 | A well near Braelyn | The Warrior's Path (+10% melee damage), Veteran (+10% crit chance) | She sees openings before they happen. Glider from Balthazar's design (Ch. 6). | The Part's big fight: [open; the Thunderbrute moved to Ch. 3. Candidate: Scavengers at the bridge stumps, the "raiders with mad eyes" of the journal.] |
+| 9 | Three Revelwood wells | Swift Blades: faster one-handed swords and axes | The sword gets quicker than her thinking. | Fell at the wells. |
+| 11 | none | none | The spiral; her growth stalls while the Shroud tempts her. | none |
+| 13 | Roots in the capital | Battle Heal: a critical melee hit heals 5% of health | Wounds close after a clean hit. It frightens her. | **Fell Wispwyvern.** Iron gear. |
+| 15 | Highland roots | Blood Rage: after a melee kill, +20% melee damage for 10 s | The first red: ten seconds she cannot account for. Rochelle saw it, and won't say what. | A fight in the Highlands. [Choose while drafting.] |
+| 17 | none | none (her first "no" is about the cauldron, not a skill) | none | Ikora's cauldron. |
+| 19 | Kindlewastes roots | Heavy Specialization: faster two-handed attacks | A two-handed weapon, forged by Rochelle; the move from soldier to something heavier. | The Sun Temple. |
+| 21 | Shrine roots | Whirlwind Crescendo: a whirl at the end of a two-handed chain | The red and the whirl come together; afterwards she counts the dead to know what she did. | None planned. |
+| 23 | Cold weakens the Flame | Barbarian: +1 Strength per two Flame levels | Her own strength carries her when the Flame flickers. | The Coldest Well. |
+| 24 | none | Crash Down Attack (Athlete): a jump attack on the way down | Leaping down onto the youngling from a ruin. | **The dragon youngling.** |
+| 26 | Veilwater roots | Shockwave: on a parry or overpower, a shockwave pushes enemies back | A parry that throws men off the causeway. | **The fell commander**; Talion's bow. |
+| 28 | none | *Ezramin's Courage* (the sword, not a skill) | Something in her chest leans toward it. | The beacon dungeons. |
+| 29 | none | none: she uses everything she has | The red comes against Vorgoth, and for the first time she stays herself inside it and remembers all of it. That is the payoff of the berserker thread: he let his second voice take him, and she doesn't. | **Vorgoth.** |
 
-Open: what raising the Flame's level gives in the game (the wiki page did not load). Ask the user before planning Flame upgrades (Ch. 6, 22).
+Flame levels and altar levels: see §1, "Strengthening the Flame" and "Upgrading the altar" (screenshots 11, 12). Only the step to Flame level 2 is known; later levels need the user's screenshots before they are planned (Ch. 23).
 
 ### Balthazar's observation notes
 
-Four one-page notes, one at the end of each part, in the scholar's hand from Ch. 1's rat notes: slanted, crossed out, dated by Ada's day count or season, measured with his glass and his scales. They are the only place numbers appear, and they give the reader a power curve from inside the story. He begins measuring after he wakes in Ch. 4. Each note also keeps his potion record: flasks brewed, flasks used, and what each one did ("closed the cut on her forearm by evening; she slept eleven hours").
+Four one-page notes, one at the end of each part, in the scholar's hand from Ch. 1's rat notes: slanted, crossed out, dated by Ada's day count or season, measured with his glass and his scales. They are the only place numbers appear, and they give the reader a power curve from inside the story. He begins measuring after he wakes in Ch. 5. Each note also keeps his potion record: flasks brewed, flasks used, and what each one did ("closed the cut on her forearm by evening; she slept eleven hours").
 
-1. **After Ch. 7 (Day 34).** "Subject: the Flameborn." Breath held in the Shroud by his glass (Day 15 against Day 34); the beam she now lifts alone that she and Oswald carried together on Day 6; roots counted off her tally. [Base Shroud time unverified; screenshot 08 shows 4:35 left on the counter, consistent with five minutes.]
-2. **After Ch. 13 (about Day 90).** Her speed; kills that give back breath; wounds that close after a killing blow: "I do not like this. I have not told her."
-3. **After Ch. 21 (her first Yearfall).** The red, from Rochelle's account, since Ada can't give one. He compares her with Igni and does not like the comparison.
-4. **In or after Ch. 29.** The last note. "Subject: Ada Hale." The first time he writes her name, and the note where he stops measuring.
+1. **After Ch. 8 (Day 34).** "Subject: the Flameborn." Breath held in the Shroud by his glass (Day 15 against Day 34); the beam she now lifts alone that she and Oswald carried together on Day 6; roots counted off her tally. Base Shroud time five minutes, six after the Flame reaches level 2 in Ch. 7, plus two from Inner Fires in Ch. 5 (screenshot 11).
+2. **After Ch. 14 (about Day 90).** Her speed; kills that give back breath; wounds that close after a killing blow: "I do not like this. I have not told her."
+3. **After Ch. 22 (her first Yearfall).** The red, from Rochelle's account, since Ada can't give one. He compares her with Igni and does not like the comparison.
+4. **In or after Ch. 30.** The last note. "Subject: Ada Hale." The first time he writes her name, and the note where he stops measuring.

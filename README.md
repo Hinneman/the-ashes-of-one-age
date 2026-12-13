@@ -8,7 +8,7 @@ Present-day chapters follow Ada. Between them, past chapters follow the people w
 
 ## Status
 
-Planning is done; drafting has begun. Chapters 1 and 2 are written.
+Planning is done; drafting has begun. Chapters 1 to 3 are written and have been revised against the game. The novel reads like playing an RPG without the interface: Ada levels like a melee character, felt in her body, never shown as numbers.
 
 ## Contents
 
@@ -19,6 +19,7 @@ Planning is done; drafting has begun. Chapters 1 and 2 are written.
 | [planning/bible.md](planning/bible.md) | Story bible: world rules, timeline, places, cast, motifs, style sheet. |
 | [planning/outline.md](planning/outline.md) | Chapter-by-chapter outline with datelines and beats. |
 | [planning/style-sample.md](planning/style-sample.md) | The scene that set the voice, with review notes. |
+| [planning/checklist.md](planning/checklist.md) | One-page drafting checklist, condensed from the bible. |
 | [source/chronicle-of-embervale.md](source/chronicle-of-embervale.md) | *Chronicle of Embervale*, a retelling of the game's lore that the novel draws on. |
 
 Spoilers: the planning documents and the chronicle cover the whole story, including the ending.
