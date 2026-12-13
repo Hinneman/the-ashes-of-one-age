@@ -86,11 +86,11 @@ Before going out, she bent and closed her hand on the hilt. It came up an inch, 
 
 Outside, the light was very bright, and the air smelled of wet grass.
 
-The vault opened onto a terrace high in a cliff, with a stone rail along its edge, gone green and furred with ivy. Below, a long way below, the land went down in long folds toward a river, and the folds were green, a soft, unhurried green, crossed by stone walls that no longer enclosed anything. There were trees. Old trees, she thought, and then corrected it: *big* trees. Old would mean knowing what had stood there before.
+The vault opened onto a terrace high in a cliff, with a stone rail along its edge, gone green and furred with ivy. Below, a long way below, the land went down in long folds toward a deep valley, and the folds were green, a soft, unhurried green, crossed by stone walls that no longer enclosed anything. There were trees. Old trees, she thought, and then corrected it: *big* trees. Old would mean knowing what had stood there before.
 
 For a long time she stood on the threshold, counting the walls.
 
-It was quiet. That came last, the way a clock is only heard when it stops. No cart on any road, no dog, no smoke, no bell. In the low places along the river lay fog, and it was the wrong colour: not white, but a faint and beautiful blue, lying thick and still in the hollows, like smoke that had forgotten how to rise. Looking at it made the heat in her draw in on itself, like a closing hand.
+It was quiet. That came last, the way a clock is only heard when it stops. No cart on any road, no dog, no smoke, no bell. Down in the valley lay fog, and it was the wrong colour: not white, but a faint and beautiful blue, lying thick and still along the floor of it, like smoke that had forgotten how to rise. Looking at it made the heat in her draw in on itself, like a closing hand.
 
 A bird went over, blue-backed, flying in a crooked line, as if it had forgotten something and kept turning back for it.
 
@@ -120,7 +120,7 @@ So she went. Not because the voice had said to, or not only that. It was the nex
 
 The village was farther than it looked. Most things would turn out to be.
 
-The path down from the vault went back and forth across the face of the cliff in steps cut into the rock, and then gave out onto a slope gone to grass. The grass grew shorter where feet had once worn it, and her feet found the line without being told. Halfway down, the slope dipped toward the river, and there the blue lay close: a long tongue of it in a gully, still as a held breath. Near its edge the air turned cold in the mouth and tasted of copper and something under the copper, sweetish, like fruit left too long in a bowl. The heat pulled in tight, a fist closing.
+The path down from the vault went back and forth across the face of the cliff in steps cut into the rock, and then gave out onto a slope gone to grass. The grass grew shorter where feet had once worn it, and her feet found the line without being told. Halfway down, the slope dipped toward the valley, and there the blue lay close: a long tongue of it reaching up a gully, still as a held breath. Near its edge the air turned cold in the mouth and tasted of copper and something under the copper, sweetish, like fruit left too long in a bowl. The heat pulled in tight, a fist closing.
 
 *Not yet,* said the Flame. *Go round.*
 
@@ -132,7 +132,7 @@ The first house off the square still had its door. Inside, under the sky where t
 
 On the frame of the inner doorway someone had cut notches at different heights, with letters beside them too worn to read. Four notches. The last was well above the others, as if a child had shot up in a single year, or as if a long time had passed between one mark and the next.
 
-The well in the square was not dry. The winch was stiff and complained the whole way round, and the rope was grey with age, but it held, and the handle was exactly where her hand expected it to be. The bucket came up full. The water was so cold it hurt her teeth, and it tasted of stone and nothing else, and she drank until her stomach ached.
+At the well in the square the winch was stiff and complained the whole way round, and the rope was grey with age, but it held, and the handle was exactly where her hand expected it to be. The bucket came up full. The water was so cold it hurt her teeth, and it tasted of stone and nothing else, and she drank until her stomach ached.
 
 *Here,* said the Flame.
 
@@ -146,7 +146,7 @@ The square, it meant: the flat ground beside the well, where a village had once 
 
 The fallen wall of the house gave up its stones easily. They came away in the hands with a rasp of old lichen, and the hands knew what to do with them before she did: which face to turn outward, how to set one stone across the joint of the two below it, where to tuck a small one to stop a big one rocking. Two on one, one on two. A dry-stone wall doesn't need mortar if it is built by someone who knows walls, and someone, apparently, did. By the time the sun had moved a hand's width, there was a low ring of stone in the middle of the square, waist high, its top course flat and level as a table.
 
-From a step back it looked like nothing much. A child could have kicked it over. It would not fall in a hundred years.
+It looked as if a child could kick it over. It would not fall in a hundred years.
 
 "Now what?"
 

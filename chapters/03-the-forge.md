@@ -82,7 +82,7 @@ By midnight there was an axe: a felling axe, the head heavy and plain and very s
 
 He held it out to her across the anvil, hilt first.
 
-A short sword. No ornament, no guard to speak of, the grip wrapped in strips of hophare leather still smelling of the animal. The blade was the colour of the river in the early morning, grey with something brighter underneath.
+A short sword. No ornament, no guard to speak of, the grip wrapped in strips of hophare leather still smelling of the animal. The blade was the colour of rain on slate, grey with something brighter underneath.
 
 A man in a breastplate gone green at the rivets, sitting with his face to the door, a sword across his knees.
 

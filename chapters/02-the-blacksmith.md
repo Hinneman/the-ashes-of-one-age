@@ -4,13 +4,13 @@
 
 Morning came grey and wet, and the Flame was already talking.
 
-*East,* it said, before her eyes were properly open. *Past the river, past the broken road. He lies in a vault of the old makers, at the edge of the dark. Go to him.*
+*East,* it said, before her eyes were properly open. *Along the broken road, and through the valley. He lies in a vault of the old makers, at the edge of the dark. Go to him.*
 
 Her neck had set stiff from sleeping against the well. The altar in the square glowed exactly as it had at midnight, neither brighter nor lower. The cookfire beside it was grey ash. A cold hophare leg for breakfast. Water from the well, cold enough to ache. Then east.
 
-The broken road ran along the river for a mile and then went down into it, or the river came up over it; somewhere in the years between, the two had stopped agreeing on where they belonged. On the far side the land dipped into a long, shallow valley, and the valley was full of blue.
+The broken road ran east along the lip of the valley for a mile, and then turned and went down. Below, the valley narrowed to a gorge, long and steep-sided, and the gorge was full of blue.
 
-Not a tongue of it, like the gully below the village. A whole valley's worth. It filled the low ground from one slope to the other, a fog lying thick and still and faintly glowing, and the tops of dead trees stood up out of it, grey and bare. The path she wanted went straight through.
+Not a tongue of it, like the gully below the village. A whole gorge's worth. It filled the low ground from one wall to the other, a fog lying thick and still and faintly glowing, and the tops of dead trees stood up out of it, grey and bare. The path she wanted went straight through.
 
 "Is there a way round?"
 
