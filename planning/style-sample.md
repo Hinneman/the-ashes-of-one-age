@@ -125,14 +125,14 @@ So she went. Not because the voice had said to, or not only that. It was the nex
 **Revision 2.** Only two sentences in the scene now begin with "She" ("She stood." and "She read it twice."), down from about 20 in the first version. "She" still appears mid-sentence, where it reads naturally. The changes: filter verbs are cut ("she noticed that it was quiet" became "It was quiet"), objects and the body do the acting ("The legs were ready"), there are fragments for sensation, and some openings are a place or an object. The rule is now in the bible's style sheet (§10).
 
 **Voice and narration**
-- **She is never named in Chapter 1.** The narration stays with the pronoun, and her name arrives in Ch. 7 from Arkwright's roster, so the reader gets it at the same moment she does.
+- **She is never named in Chapter 1.** The narration stays with the pronoun, and her name arrives in Ch. 8 from Arkwright's roster, so the reader gets it at the same moment she does.
 - **The Flame speaks in italics, with no quotation marks**, because it is heard inside. Ada's speech uses normal quotes. Its register is archaic ("thou", "hath"). As the book goes on the register softens, and by Part Four it can slip into plain speech when it is afraid. **To decide:** keep "thou" throughout, or use only "we" and "our" for the archaic note, which is lighter.
 - **Ada's habits** set up here: she counts things twice, thinks in farm images (sacks off a cart, a barn with the work done), and notices what the Flame doesn't answer.
 
 **Seeds planted for later**
-- **The cut-away badge** belongs to Arkwright's Elder Guard. Athalan names the sigil in Ch. 5, the roster confirms it in Ch. 7, and Ch. 27 shows Arkwright cutting it off.
-- **The guard at the door,** with his signet ring and his face to the door, stays ambiguous (outline, open items). Ada buries him in Ch. 30. "Held, then" is Arkwright's order coming back to her without her knowing it.
-- **The tallies.** Nineteen neat marks are the nights Ada's group spent in the chamber before the joining (Day One to Day Twenty). The 212 shaky ones were made by someone who stayed after. This is never explained outright; the reader can work it out after Ch. 27.
+- **The cut-away badge** belongs to Arkwright's Elder Guard. Athalan names the sigil in Ch. 6, the roster confirms it in Ch. 8, and Ch. 28 shows Arkwright cutting it off.
+- **The guard at the door,** with his signet ring and his face to the door, stays ambiguous (outline, open items). Ada buries him in Ch. 31. "Held, then" is Arkwright's order coming back to her without her knowing it.
+- **The tallies.** Nineteen neat marks are the nights Ada's group spent in the chamber before the joining (Day One to Day Twenty). The 212 shaky ones were made by someone who stayed after. This is never explained outright; the reader can work it out after Ch. 28.
 - **The crooked bluejay** is the first appearance of the motif that ends the book with a straight flight.
 - **The farmstead** with its well, visible from the vault door, becomes the base. *(Superseded: the base is now Longkeep, the village below the vault, with a working well; see bible §9.)*
 - **The stone shell with a lid, the boots and wool clothes** in the sample above. *(Superseded: an upright bronze vessel with a door; barefoot, sleeveless shirt, torn trousers; the jacket lies folded at the vessel's foot. See bible §1 and §6, screenshot 10.)*
@@ -140,5 +140,5 @@ So she went. Not because the voice had said to, or not only that. It was the nex
 **Ada's look and family (proposed)**
 The sample shows only her clothes; her face comes in Ch. 2, when she sees it in rainwater outside Oswald's vault. Proposal:
 - **Appearance:** nineteen, middling height, broad farm hands with a soldier's calluses over them. Red hair hacked off at the jaw, as if with a knife (changed from brown to match the game; see bible §6). A chipped front tooth. A pale old scar through her left eyebrow. Grey eyes, with something warmer behind them in poor light: the Flame, which others notice before she does.
-- **Family:** mother **Wenna Hale**, a widow on a smallholding outside Longkeep, the voice behind "count it twice". A younger brother, **Pip**, who died in the hungry years after the capital fell. He is the reason Ada counts rations, and the reason the hunger memory in Ch. 19 hurts. Her father died before the fall; leave how unspoken.
+- **Family:** mother **Wenna Hale**, a widow on a smallholding outside Longkeep, the voice behind "count it twice". A younger brother, **Pip**, who died in the hungry years after the capital fell. He is the reason Ada counts rations, and the reason the hunger memory in Ch. 20 hurts. Her father died before the fall; leave how unspoken.
 - None of this is in the bible yet. Once approved, it goes into §6.

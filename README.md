@@ -8,7 +8,7 @@ Present-day chapters follow Ada. Between them, past chapters follow the people w
 
 ## Status
 
-Planning is done; drafting has begun. Chapters 1 to 3 are written and have been revised against the game. The novel reads like playing an RPG without the interface: Ada levels like a melee character, felt in her body, never shown as numbers.
+Planning is done; drafting has begun. Chapters 1 to 4 are written and have been revised against the game. Chapter 5 (the first Elixir Well, split out of chapter 3) needs its homecoming and armour scenes. The novel reads like playing an RPG without the interface: Ada levels like a melee character, felt in her body, never shown as numbers.
 
 ## Contents
 
