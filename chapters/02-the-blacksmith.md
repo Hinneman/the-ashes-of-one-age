@@ -148,7 +148,7 @@ She climbed the steps. The door was cold. She laid her palm flat on it, as she h
 
 The door swung open.
 
-The man folded inside it was big. Not tall so much as wide, built like a door, bare to the waist, with a chest like a barrel and arms to match. Under heavy brows and a great moustache his beard came halfway down his chest in two forked braids, grey-shot, each one ending in a ring of metal. A leather band round his brow held back long dark hair, with a disc of metal set in it over the forehead, and his arms were sheathed to above the elbow in long black gloves, a smith's. His eyes opened, and blinked, and fixed on the curve of metal above his head.
+The man folded inside it was big. Not tall so much as wide, built like a door, bare to the waist, with a chest like a barrel and arms to match. Under heavy brows and a great moustache his beard came halfway down his chest in two forked braids, grey-shot, each one ending in a ring of metal. A leather band round his brow held back long dark hair, with a disc of metal set in it over the forehead, and his arms were sheathed to above the elbow in long black gloves, a smith's. His eyes opened, and blinked, and fixed on the curve of metal above his head. Only the right one fixed. The left was milky white from rim to rim, like a boiled egg, and did not move with the other.
 
 "Hah," he said. His voice was like gravel going down a chute. "Back. At last."
 

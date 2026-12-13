@@ -222,7 +222,7 @@ The listening, down in the rock. The lifted head, and the waiting.
 
 "Like waking something up," she said.
 
-Now he looked up. For a long moment he looked at her over the anvil, and the forge glow moved on his face, and she couldn't read what was in it.
+Now he looked up, turning his head to bring the good eye round. For a long moment he looked at her over the anvil, and the forge glow moved on his face, and she couldn't read what was in it.
 
 "Yeah," he said finally. "Thought it might." He went back to his work. "Go eat something. You look like death warmed up, and not much warmed. And whatever's in that jacket, it's not staying by my anvil."
 
