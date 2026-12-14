@@ -4,11 +4,11 @@
 
 ## Shape
 
-- **33 chapters, 4 Vorgoth interludes and 4 one-page notes by Balthazar**, about 90,000 words. A full chapter runs 3,000–4,500 words; longer means split. An interlude runs 600–900.
+- **34 chapters, 4 Vorgoth interludes and 4 one-page notes by Balthazar**, about 90,000 words. A full chapter runs 3,000–4,500 words; longer means split. An interlude runs 600–900.
 - **Every present chapter has a quest shape:** a goal, an obstacle, a reward or a cost, and a hook at the end. The game quests in each "Driven by" line are its skeleton.
 - **The base grows visibly.** Each survivor brings something only they can do (Oswald forging, Balthazar potions, Emily food, Cade building, Athalan the night watch), and every present chapter that comes home shows the base changed. It is the second progression bar beside Ada's.
-- **Ada's own thread in Part One: the badge.** She wakes with a badge cut off her jacket (Ch. 1) and asks every sleeper about it; Athalan recognises the stitch-holes as the Elder Guard's sigil, the same as on the ring the dead guard still wears (Ch. 8), which points her to Arkwright and Longkeep (Ch. 10). Payoff in Ch. 30: Arkwright cut it off her himself before she went in, so that whatever came out would take no one's orders. [N]
-- **The recurring threat in Part One: the Fell at night.** They keep to the Shroud by day and come out after dark (bible §1). They do not come near a Flame Altar, so the square is safe ground; the danger is everything beyond the glow, and the work of the base keeps sending people out into it after dark: wood, stone, water, the long way home. First time: the Fell catch Ada and Oswald gathering kiln wood at dusk, and stop at the edge of the altar's light (Ch. 3). [Open: Athalan's night watch (Ch. 8) and Cade's palisade (Ch. 11) were planned against attacks on the square; they need a new purpose, such as guarding work parties beyond the glow, or the base outgrowing it.]
+- **Ada's own thread in Part One: the badge.** She wakes with a badge cut off her jacket (Ch. 1) and asks every sleeper about it; Athalan recognises the stitch-holes as the Elder Guard's sigil, the same as on the ring the dead guard still wears (Ch. 9), which points her to Arkwright and Longkeep (Ch. 11). Payoff in Ch. 31: Arkwright cut it off her himself before she went in, so that whatever came out would take no one's orders. [N]
+- **The recurring threat in Part One: the Fell at night.** They keep to the Shroud by day and come out after dark (bible §1). They do not come near a Flame Altar, so the square is safe ground; the danger is everything beyond the glow, and the work of the base keeps sending people out into it after dark: wood, stone, water, the long way home. First time: the Fell catch Ada and Oswald gathering kiln wood at dusk, and stop at the edge of the altar's light (Ch. 3). [Open: Athalan's night watch (Ch. 9) and Cade's palisade (Ch. 12) were planned against attacks on the square; they need a new purpose, such as guarding work parties beyond the glow, or the base outgrowing it.]
 - **Present chapters** (Ada, from about 537 D.A.) move through the regions in the order the chronicle follows.
 - **Past chapters** run in date order from 492 to 512, so the past reads as one story.
 - Each entry gives: the **dateline** printed under the chapter title (rules in [bible.md](bible.md) §10), **POV**, **when and where**, **what drives it** (the find, the sleeper or the event), **beats**, and **the turn** (what has changed by the end). The chronicle sections in brackets are where the facts come from.
@@ -39,7 +39,7 @@
 **Dateline:** *The Springlands. The first day.*
 **POV:** Ada. **When:** about 537, the Cinder Vault and the plain outside.
 **Driven by:** the Prologue and *Out of the Vault*.
-**Beats:** She wakes with no name, with heat behind her breastbone and a voice inside that says "we", crouched in an upright bronze vessel (bible §1), in a long, fire-lit hall with a row of other vessels, some open and empty, some shut and dark. Barefoot, in a sleeveless shirt and torn trousers; a padded jacket with a cut-off badge lies folded at the vessel's foot. There is a skeleton of a guard at the door, its hand still on a sword hilt; leave it unexplained for now. Balthazar's notes are on the wall: the burnt rat, then Igni. The Flame tells her she has slept too long, that Embervale has fallen, and that she must claim a place. Outside: the plain, the fog, silence. She builds the first Flame Altar in the square of a ruined, unnamed village at the foot of the vault's cliff (Longkeep, though nobody says so until Ch. 10), beside a well that still gives water; her hand knows where the winch handle is (bible §9). Some doors on the square won't open. Her body knows how to lift and fit stone before she does.
+**Beats:** She wakes with no name, with heat behind her breastbone and a voice inside that says "we", crouched in an upright bronze vessel (bible §1), in a long, fire-lit hall with a row of other vessels, some open and empty, some shut and dark. Barefoot, in a sleeveless shirt and torn trousers; a padded jacket with a cut-off badge lies folded at the vessel's foot. There is a skeleton of a guard at the door, its hand still on a sword hilt; leave it unexplained for now. Balthazar's notes are on the wall: the burnt rat, then Igni. The Flame tells her she has slept too long, that Embervale has fallen, and that she must claim a place. Outside: the plain, the fog, silence. She builds the first Flame Altar in the square of a ruined, unnamed village at the foot of the vault's cliff (Longkeep, though nobody says so until Ch. 11), beside a well that still gives water; her hand knows where the winch handle is (bible §9). Some doors on the square won't open. Her body knows how to lift and fit stone before she does.
 **Turn:** the Flame calls her "Flameborn". She has no other name to answer to.
 
 ### 2. The Blacksmith
@@ -76,37 +76,44 @@
 **Driven by:** *Flame Altar And Base Improvements* (the Flame: collect Sparks and offer them at the altar; Sparks lie in Flame Sanctums and Shrines). Screenshots in `Strengthen the flame/`, used as reference, not as a route.
 **Beats:** The Flame asks to be made stronger, and for the first time Ada already knows where to go: the warm points from the obelisk (Ch. 4), two of them close together in the west. A narrow gorge between cliffs, then old trees. The Sanctum: an Ancient temple front set into the cliff, dark stone with bronze trim, square pillars, a great round bronze column at one corner, bronze doors with orange light glowing through them. At the door, a short fight with small bird-like creatures, red and green, that throw electricity (user, from the game; name and moves still to check: the wiki has no matching entry). A different shape from the Thunderbrute: small, quick, from the air; the first use of the Tainted Axe. Inside: a high hall of dark stone with bronze circles inlaid in the walls, hanging bronze lamps with real flame, stepped platforms, bronze urns; in the middle the same round bronze brazier she saw burning in the Elixir Well, and from it a column of pink light rising to the roof. In an alcove, in a bronze fire bowl, the Spark: a small violet-white light in the flame. The Flame's reaction to it is the scene's weight: a Spark is a soul (bible §1, [C]), and she is carrying one home to feed the fire that read her "Humanity will fade". The rest of what the altar asks (resin from dead stumps and red-leaved trees, Penny Bun, bones, Shroud Liquid from great dark fungus balls at the Shroud's edge, and fur, which Oswald gives up from his frames with complaint) takes a sentence or two. At the altar the Flame grows: pink motes go up from it; a longer breath in the blue, a strength she can't account for, and fog she could not have entered now giving way (bible §1, Flame level 2).
 **As drafted:** Oswald stakes out a workshop in the widened glow; "It wants bones." / "Course it does."; he gives up five pelts meant for a coat. On the way she passes the obelisk and Vettel's cairn ("I'm going to see where they lived") and, for the first time, doesn't apologise to the Flame. The birds' lightning numbs her left arm for a while. In the hall a step is worn into a dip by feet, and her foot fits it. "They kept it." / "That's not what I asked." / "It is what they did." The Spark comes to her hand "like a bird to seed"; the Flame: *Kin*, *We bring it in*, *Then it is us*; "Is that what I am?" gets no answer. At the Shroud's edge at dusk, gathering Shroud Liquid, two blue eyes watch from the hollow and she backs out. At the altar a fountain of pink motes; the flame keeps a pink heart afterwards; the bucket comes up too light. Oswald: "Somebody." / "Still doesn't burn."
-**Turn:** the Flame is stronger, and so is she, and she is not sure that is the same thing. Hook: with the Flame grown, the north-east is open to her, where another stone waits below the fog (*A Story of Rot*, placement open).
+**Turn:** the Flame is stronger, and so is she, and she is not sure that is the same thing. Hook: with the Flame grown, the north-east is open to her, where another stone waits below the fog (*A Story of Rot*, Ch. 7).
 
-### 7. The Ball
+### 7. A Story of Rot
+**Dateline:** *The Springlands. The seventeenth day.* (Provisional.)
+**POV:** Ada. **Where:** north-east of the village: an arch of rock, the Southern Caravan Camp, a Scavenger camp, the Shroud's edge by a timbered manor, down through the thick fog to the Shroud Obelisk.
+**Driven by:** *A Story Of Rot* (the Shroud Obelisk, "connected to what festers below"); *Ancient Obelisk I* (*The Flame Touched Face*); *Southern Caravan* (Jezmina's *An Old Sight, Rediscovered*, Yearwake 508); *Obelisk Research* (Loraine Crim's *Obelisk Writing*, Yearwake 505) [Ch. 1, 4]. A short chapter (about 3,000 words), mostly the walk (user). Screenshots in `A story of rot/`, used as reference.
+**Beats:** Oswald's workshop has walls now. Through an arch of rock, a ruined tower far off. The Southern Caravan Camp: old tents of hide and sailcloth, a faded banner; in one tent a writing desk with an open journal and two bright paintings on the table. Jezmina's note: the sunset of her youth turned grey, a prayer for the northern caravan and faith in Commander Cyrus, "Longkeep is in sight", a premonition that she will walk alone once more; signed Queen Jezmina of Orindell. Ada reads "Longkeep", looks round at cliffs and trees, and lets it go (user's decision: she does not connect it to her village). The paintings hold the colours the note says the sunset lost. A Scavenger camp behind a palisade: a Scavenger and a wolf; the first living person she kills, told as aftermath only. A timbered manor at the Shroud's edge; another abandoned camp, a cart in the grass. The thick fog that stopped her before now lets her through (Flame level 2), and below it, in a meadow, the stone: pink signs, pink light running down its face, bronze at its foot, and under a stone at its base Loraine Crim's note: she could not read it either, "disappointed but not surprised". The Flame reads in the cold voice: humanity is brief, "the blink of an eye", yet "they have created fire. A Flame of their own". The signs go out. Then the cold points: the Elixir Wells arrange themselves in her head, as the shrines did in Ch. 4, the cut one among them gone quiet (user's screenshot of the map). "That's not rot." / "You called it a story of rot." The Flame: *It is what was written.* "You said that about the other one." Two stones, two answers, and the Flame won't say which is true, so for the first time she chooses: she keeps the second. On the way back, at the caravan camp at sunset, the sky is not grey.
+**Turn:** she knows where the rot is, and she has decided something about her own kind that the Flame did not tell her.
+
+### 8. The Ball
 **Dateline:** *Pikemead's Reach, Midyear 492 D.A.* (The ball's location is not canon: [N].)
 **POV:** Jezmina. **When:** Midyear 492, the siblings' annual gathering.
 **Driven by:** Vorgoth's notes (the drop in the wine, the backhand); *Caravan To Longkeep* (her memory of it) [Ch. 4, 6].
 **Beats:** The three heirs of Pikemead at one table, the queen ten years in her grave. Gormander is vain and charming and has a statue in mind. Vorgoth is changed: lighter on his feet, eyes bright. Jezmina sees the drop fall into Gormander's wine and doesn't understand it. By dessert Gormander is calling for engineers and wells. Jezmina argues that the Ancients may have hidden this power for a reason. The armoured backhand; her blood on the cold alabaster floor. "A contractor will build them if you won't."
 **Turn:** Jezmina learns that her brother is gone. Everything that follows in her story is flight from that moment.
 
-### 8. The Spire
-**Dateline:** *The Springlands. Eighteen days since waking.* (Provisional; moved from fifteen for Ch. 6.)
+### 9. The Spire
+**Dateline:** *The Springlands. Twenty days since waking.* (Provisional; moved from fifteen for Ch. 6 and 7.)
 **POV:** Ada. **Where:** the Springlands Spire, then three Ancient Vaults.
 **Driven by:** *The Ancient Spires*, *The Hunter of Westcott*, *In conversation: Emily Fray*, *In conversation: Balthazar* [Ch. 1].
 **Beats:** She climbs the Spire with a grappling hook. On the plate the land opens below her and she feels the other Spires like lit windows far away. She wakes Balthazar ("a miracle"), Athalan ("the Ancients were right"; "Hmpf") and Emily ("I weep for the old world…"). Athalan reads the stitch-holes in the cut-away patch on Ada's jacket like a word: the Elder Guard's sigil. Ada has seen it before, on the ring on the dead guard's hand at the vault door, which she left where it was. Athalan takes the first night watch with her bow. The base fills up: a bed, a fire, the first cooked meal. Emily names the village, not knowing it already has a name (her name chosen while drafting). Emily gives her kettle to Raúl, and Ada brings it back without him: "their time ran out as mine stood still." They light a fire for the lost.
 **Turn:** Ada watches the others grieve people they had. She has no one to grieve, and that is lonelier.
 
-### 9. The Springs of the Elixir
+### 10. The Springs of the Elixir
 **Dateline:** *Lone Thistle, Midyear 498 D.A.* Sections: *Yearwake 500 D.A.*, then *501 D.A.*
 **POV:** Balthazar. **When:** 498–501, Lone Thistle and its well.
-**Driven by:** *On Elixir Well*, *The Elixir, A Flood Of Woe*, *The Shroud Looms*, *Spores And Sickness*, the glider note [Ch. 1, 2]. Present trigger: at the end of Ch. 8 Ada searches his tower at Lone Thistle for his mortar.
+**Driven by:** *On Elixir Well*, *The Elixir, A Flood Of Woe*, *The Shroud Looms*, *Spores And Sickness*, the glider note [Ch. 1, 2]. Present trigger: at the end of Ch. 9 Ada searches his tower at Lone Thistle for his mortar.
 **Beats:** He watches labourers tunnel from otherworldly plans, with headaches and stinging eyes at every blow. A hooded figure comes and goes at the edge of the work site, glimpsed and never confirmed. The century turns, and the fog rises like a tide. "Even the bluejays fly differently." His microscope; the fungi; naming it. He blames the Wanderer in ink, alone, and nobody reads it.
 **Turn:** he knows what it is, and that knowing it changes nothing.
 
-### 10. Longkeep
+### 11. Longkeep
 **Dateline:** *Longkeep. Thirty days since waking.* (The last dateline before she has a name.)
 **POV:** Ada. **Where:** the base (Longkeep), Fenrig's farm, a Flame Temple.
 **Driven by:** *To Sleep, Eat, And Rest*, *Captain's Journal* (Day One), *Pure Souls*, *My Dearest Helên* [Ch. 1].
 **Beats:** The Flame can now reach the pure dead. Ada brings back Fenrig, cheerful and gnome-obsessed. With the Flame grown stronger since Ch. 6, she finally clears the shut house on the square, the one whose door would not open in Ch. 1. Inside, a note about rations hidden behind a cot. She knows which cot. The rations are there, and so is the shape of her own handwriting. Arkwright's journal, Day One of Midyear 512: an Ancient, "the chamber", "hold the chamber to your last breath". Pinned in the same hand is a company duty roster [N], headed with the Elder Guard's sigil, the shape of the stitch-holes on her jacket, and one name on it is **Ada Hale**. She says it aloud. The Flame says nothing. The journal also names the village: Longkeep. She has been living for a month in the place she worked in before the chamber, drinking from its well, and didn't know it.
 **Turn:** she has a name, and the name was a soldier; the base has a name too, and it was hers before it was theirs. She carries Salim's sunset letter to the valley he wrote about and watches the sun go down for two strangers.
 
-### 11. Braelyn
+### 12. Braelyn
 **Dateline:** *The Braelyn Bridge. Thirty-four days since waking.*
 **POV:** Ada. **Where:** the stumps of the Braelyn Bridge; Cade's vault; Morwenna.
 **Driven by:** *Captain's Journal* (Days Six and Twenty), *Cade Hawthorn's Springlands* [Ch. 1].
@@ -114,20 +121,20 @@
 **Turn:** the first real memory is of the end of something. Part One closes on the bridge, both now and then.
 
 ### Balthazar's notes I
-**Dateline:** *Day 34.* One page, his hand. "Subject: the Flameborn." Breath in the Shroud by his glass, Day 18 against Day 34; the beam she lifts alone; roots counted off her tally on the doorframe (bible §11).
+**Dateline:** *Day 34.* One page, his hand. "Subject: the Flameborn." Breath in the Shroud by his glass, Day 20 against Day 34; the beam she lifts alone; roots counted off her tally on the doorframe (bible §11).
 
 ---
 
 ## Part Two: The Fallen Crown (Revelwood, the capital, the Blackmire)
 
-### 12. Dig
+### 13. Dig
 **Dateline:** *The Revelwood. Fifty-one days since waking.*
 **POV:** Ada. **Where:** Revelwood wells, Highcross, a ruined checkpoint.
 **Driven by:** *Mysterious Wanderer Sightings*, *Highcross and the Elixir Still*, *The Mark of Sameth*, *The Hunter's Trail* [Ch. 2].
 **Beats:** Three notes at three wells, and the word *Dig*. Samuel becomes Sameth and is tied to a pillar as a warning. On the hunter's trail Ada finds the bluejay letters: Athalan to Talion, "munchkin", and to Vorgoth. She takes them home. Athalan reads them without expression, says "My secrets are my own", and goes out to hunt until dark.
 **Turn:** the people at the base have pasts that cut. Ada learns not to ask.
 
-### 13. Munchkin
+### 14. Munchkin
 **Dateline:** *Rimgard's southern camps, Yearfall 502 D.A.* Last section: *The border, 3rd of Yearwake, 503 D.A.*
 **POV:** Athalan. **When:** late Yearfall 502 to Yearwake 503, Rimgard's southern camps, then the border.
 **Driven by:** *Lost In The Shroud*; *Athalan's Letter To Talion* [Ch. 2, 6].
@@ -141,21 +148,21 @@
 **Beats:** The blueprints come from the wanderer. Mist rises from below and the workers pretend not to see it. He tells himself the Ancients hid this out of greed. His sentences start to repeat.
 **Turn:** the first slippage in his voice.
 
-### 14. The Spiral
+### 15. The Spiral
 **Dateline:** *The Revelwood. Fifty-eight days since waking.*
 **POV:** Ada. **Where:** the "Maelstrom" construction site, then down.
 **Driven by:** *Incidents At The "Maelstrom" Construction Site*, *The Spiral* [Ch. 2]; Elio's "Tony? Timo?".
 **Beats:** The patient reports: Tony Tongs, Carter Flint, Walker. A spiral scratched into a locked ward's wall. Ada follows Walker's writings down a tunnel that breathes. The many whispers offer her what the Flame never has: no orders, no "we" to obey, only rest, everything whole and all one. She wants it. She sees the mass of fused faces and thinks one of them is about to be hers. The Flame pulls her up. It isn't gentle, and it doesn't ask.
 **Turn:** two unions side by side. Ada is not sure the Flame's is kinder, only that it leaves her a self to be angry with.
 
-### 15. Blue Fire
+### 16. Blue Fire
 **Dateline:** *Westcott, Midyear 503 D.A.* Later section: *Pikemead's Reach, 21st of Yearfall, 503 D.A.*
 **POV:** Athalan. **When:** Midyear to the 21st of Yearfall 503, Westcott, then Pikemead's Reach.
 **Driven by:** *Tavern Stories*; *The Siege*, *A Scattered Legacy*, *We're Locked Out* [Ch. 1, 2]; [N] her presence at the siege.
 **Beats:** Westcott: stew with the bones in, a grunt, and two Fae Deer in the square at dawn so the village eats. Then the capital, where she means to get close to Vorgoth. Day 3 of the siege: blighted fire, bright blue. Gormander shuts the inner gates on the poor, and she is outside them. From a rooftop she sees the Guard of the North take off his gloves; his hands are frozen and dead. The cobblestones open and something rises. She is close enough to shoot him and doesn't, because she is looking for Talion in the ranks.
 **Turn:** she failed her vow for her brother's sake. She will carry that into the vault.
 
-### 16. The Pike
+### 17. The Pike
 **Dateline:** *Pikemead's Reach. Seventy days since waking.*
 **POV:** Ada. **Where:** Pikemead's Reach, now.
 **Driven by:** *Reach The Capital*, *Pikemead's Reach Before the Fall*, *After the Fall*, *Ramone's Last Story*, the Commander's Ring [Ch. 2; App. A].
@@ -168,7 +175,7 @@
 **Beats:** He cannot feel his hands and calls it strength. Gormander's empty throne room. He thinks of their mother's three babes and corrects himself: two left. The fragments begin: ghosts, the moon.
 **Turn:** grief, seen from inside a man who no longer has a word for it.
 
-### 17. A Signal to the Worthy
+### 18. A Signal to the Worthy
 **Dateline:** *The Blackmire. Ninety days since waking, or near it.* (The count starts to slip.)
 **POV:** Ada. **Where:** the Blackmire, the Sunken Ancient City.
 **Driven by:** *Into the Blackmire*, *Valory Before the Road*, *In conversation: Valory*, *Others Lost in the Mire* [Ch. 2].
@@ -182,56 +189,56 @@
 
 ## Part Three: The Long Road (Nomad Highlands, Kindlewastes)
 
-### 18. Soot
+### 19. Soot
 **Dateline:** *The Nomad Highlands. Her first Yearfall.* (The switch from days to seasons.)
 **POV:** Ada. **Where:** Blazing Rock, the Jasper Isles, Fanning Ranch.
 **Driven by:** *Blazing Rock And The Conway Brothers*, *Rochelle Anders* [Ch. 3].
 **Beats:** The comic false love letter from "Reagan" and the Conway brothers' cover-up. In the Jasper Isles: the real gift, smithing tools, and Rochelle's unfinished letter, false start after false start. At Fanning Ranch Ada finds the ruined shed. Rochelle wakes still burning: "who pulled me from that fiery grave?" She talks about her trade, never her father. Oswald sees her across the yard. "Soot in my eyes." Earlier, in a fight in the Highlands, the first red: ten seconds Ada cannot account for. Rochelle saw it and won't say what.
 **Turn:** the reunion is not a reconciliation, not yet. Ada learns that bringing people back doesn't mend what was between them.
 
-### 19. Never Enough
+### 20. Never Enough
 **Dateline:** *Lone Thistle, Midyear 505 D.A.* Last section: *506 D.A.*
 **POV:** Balthazar. **When:** Midyear 505 to 506, his tower.
 **Driven by:** *Never Enough*, *Ointments*, *Smothered And Devoured By Obscurity*, *Metamorphism* [Ch. 1].
 **Beats:** Ration lines at his tower; people choose the Elixir over his potions. Only the rats visit, then the cats come for the rats. The Ancients' city rises above the clouds and he takes it as abandonment. Then a knock: young, smaller, kinder Ancients, who ask *him*. A vault, a vessel, a Flame in a human shell. For the first time in years he has a problem worth solving.
 **Turn:** despair becomes work. The reader knows where that work leads: to Ada.
 
-### 20. Rattlebleak
+### 21. Rattlebleak
 **Dateline:** *Rattlebleak. Her first Yearfall.*
 **POV:** Ada. **Where:** Rattlebleak; the abandoned southern caravan camp; the Pillars of Creation.
 **Driven by:** *Rattlebleak And The Sorcerer Ikora*, *Queen Jezmina's Divided Caravan*, *The Pillars Of Creation* [Ch. 3].
 **Beats:** Ikora's notes: a scientist who was lonely, a vortex that looked back, "it knows she is empty, and so is it." Ada stands at the cauldron and feels it recognise her, the one person at the base with no one. The Flame orders her to destroy it, and she says **no**: she wants to understand it first. She reads to the end, then smashes it on her own terms. At the caravan camp: Emily's almanac, paints and pillows in the queen's tent, and Emily's love letter to Jezmina. Ada pockets the letter and doesn't know if she should give it back.
 **Turn:** her first "no". The Flame goes quiet for a day, and Ada finds the silence worse than the orders.
 
-### 21. Glazed and Grilled Yucca
+### 22. Glazed and Grilled Yucca
 **Dateline:** *Ocean's Heart, Yearfall 505 D.A.* Later section: *Brittlebush, Yearfall 505 D.A.*
 **POV:** Jezmina. **When:** Yearfall 505, Ocean's Heart and Brittlebush.
 **Driven by:** *Caravan To Longkeep*, *My Visit to Brittlebush*, *Recipe For Love*, Emily's diary [Ch. 4].
 **Beats:** The eve of the evacuation: whole towns to move, and a land of fern and moss that she sees only as darkness. Nightmares drenched in scarlet; her brother's changed voice. She rides ahead against Cyrus's advice. A brunette farmer and cook shouts from the crowd, "We go with our queen!" That night, dinner, and the next morning a recipe left for "Dearest Jezmina". She paints the caravan by firelight.
 **Turn:** a queen fleeing her brother finds something to walk toward.
 
-### 22. No Honey
+### 23. No Honey
 **Dateline:** *Brittlebush. Late in her first Yearfall.*
 **POV:** Ada. **Where:** Brittlebush; the Sun Temple; Eldermere Dam; the Boneyard.
 **Driven by:** *Brittlebush and Emily Fray's tavern*, *Emily's diary*, *The haunted Sun Temple*, *Eldermere Dam and Loraine Crim* [Ch. 4].
 **Beats:** Emily comes along. Her tavern with its menu board ("No Honey!"), her own diary pages read aloud by her, and the soil turned to sand. Ada lifts Aunt Elin's curse in the Sun Temple for Cade. Emily hands Ada the letter she couldn't send, and Ada hands back the one she found. Emily asks her to look for Jezmina. Loraine's trail begins: "They call it destiny, I call it correlation." Hunger comes back to Ada in the desert, the Longkeep kind: counting rations for a family.
 **Turn:** Ada promises to look. It's the first promise she makes for herself, not for the Flame.
 
-### 23. Igni
+### 24. Igni
 **Dateline:** *The Cinder Vault, 507 D.A.* Last section: *508 D.A.*
 **POV:** Balthazar. **When:** 507–508, the Springlands Cinder Vault.
 **Driven by:** the Cinder Vault notes [Prologue].
 **Beats:** The burnt rat; the guilt; the second rat, Igni, and the morning it wakes and neither ages nor decays. Proof that a Flame can live in a mortal body. The first human volunteer, a blacksmith with a bad temper and a daughter he won't talk about. Balthazar walks Oswald to the vessel: "until someone wakes you, or forever." He writes the line about ashes and seeds.
 **Turn:** Balthazar has built a cage for a hope. (The reader, who has met Oswald, knows that it held.)
 
-### 24. As We All Forget
+### 25. As We All Forget
 **Dateline:** *The Kindlewastes. Deep in her first Yearfall.*
 **POV:** Ada. **Where:** the Hidden Flame Shrine; East Lapis; Ocean's Heart.
 **Driven by:** *The Obelisks and Manathor*, *East Lapis*, *Ocean's Heart*, Hugo Vanderhall [Ch. 4].
 **Beats:** The shrine, and Manathor's signed regret: his discoveries changed the planet's core and tore apart "our youngest". The Flame reacts to the name, a flinch Ada feels, and won't explain. In Ocean's Heart, Jezmina's humble rooms: pots and paints, a harp. The first of the "J" paintings. Ada remembers the chamber: cold stone, the company in a ring, a tall shape in gold. She doesn't remember why she stepped forward.
 **Turn:** she now knows *that* she went in, but not whether it was courage.
 
-### 25. Stay Awake
+### 26. Stay Awake
 **Dateline:** *The Nomad Highlands, Day 62 of Yearwake, 507 D.A.* Last section: *The Springlands, Yearwake 508 D.A.*
 **POV:** Jezmina. **When:** 507 to Yearwake 508, the Highlands to the Springlands.
 **Driven by:** *Northern Caravan*, *Separated Siblings*, *Southern Caravan*, *Love Letter To Queen Jezmina* [Ch. 1, 3].
@@ -245,35 +252,35 @@
 
 ## Part Four: Twin Flames (Albaneve Summits, Veilwater Basin, Cinder's Cradle)
 
-### 26. Two Tribes, Two Flames
+### 27. Two Tribes, Two Flames
 **Dateline:** *The Albaneve Summits. Her second Yearwake.*
 **POV:** Ada. **Where:** the Albaneve Summits: the Coldest Well, the obelisks, a Night Sanctum.
 **Driven by:** *Rimgard's Frontier*, *Manathor's Excavation*, *Loraine Crim and the Obelisks*, *Darya Arkanov* [Ch. 5].
 **Beats:** The cold drains the inner fire, so the Flame is physically weaker here. It admits its link to the Mother Flame is fading and it can't see its past or future. For the first time Ada steadies *it*. Rimgard's paperwork empire, comic and grim. Manathor's excavation: the root, the vanished sample, the scrap of fabric. The obelisks: "we are twin flames dancing to different melodies"; "We won't share our breath with you." Loraine's code. Darya: "We were always intruders."
 **Turn:** the roles start to reverse. Ada is carrying the Flame now.
 
-### 27. Balefires
+### 28. Balefires
 **Dateline:** *Howling Peak. Her second Yearwake.*
 **POV:** Ada. **Where:** Howling Peak and Everfrore Keep.
 **Driven by:** *The Winged Beast of Howling Peak*, *Dragons, in Myth and in Bone*, Gunther Galeforth [Ch. 5; App. A].
 **Beats:** George's three missed bolts. Gunther: "Cowards live longer." Ada tells him what she has started to suspect about herself. Eight Balefires, built as a warning and lit by her as a summons. The beast is a dragon youngling, a lonely Shroud-sick soul, "dreaming of others of its kind." She kills it and doesn't feel brave.
 **Turn:** she starts to separate courage from feeling brave.
 
-### 28. Daylilies
+### 29. Daylilies
 **Dateline:** *The Blackmire, 509 D.A.* Later section: *The Veilwater Basin, 509 D.A.*
 **POV:** Jezmina. **When:** 509, the Blackmire and the Veilwater Basin.
 **Driven by:** *Jezmina's Journey To The Blackmire*, *A Call To The Worthy*, *A Final Haven*, *Jezmina's Journey Through The Veilwater Basin*, the "J" paintings [Ch. 2, 6; App. A].
 **Beats:** Placing vessels with her Ancient companions, who are hard to paint. The circle; the stars shatter into a kaleidoscope; she faints. She leaves her muddy boots and writes to someone she will never meet. In the Veilwater a Drak spear stops at her throat and the Drak kneels to the Ancients. No vessels here. Her hair has grown long without her noticing. She paints *The Last Spark* and can't imagine the face. A promise to Emily: daylilies in her hair, one day. She walks on toward Stillwater Bay to charter a ship.
 **Turn:** her last chapter. She goes on, and the book does not follow her.
 
-### 29. Crown of Sorrow
+### 30. Crown of Sorrow
 **Dateline:** *The Veilwater Basin. Late in her second Yearwake.*
 **POV:** Ada. **Where:** the Veilwater Basin: Stillwater Bay, Cromville, Vorgoth's throne room.
 **Driven by:** *The Drak Return*, *Enshrouded Shipment*, *Lord Vorgoth's Confessions*, *Crown of Sorrow*, *Talion's Bow* [Ch. 6; App. A].
 **Beats:** Melville was right about the Drak. The crates of living fog. Ada reads Vorgoth's confessions in his own hand, so the reader now holds both sides of Interlude I. A fell commander on a causeway: Ada kills him and takes his bow. At the base Athalan goes very still. She thanks Ada for freeing him: "Now we are each other's only family." Ada brings Emily the "J" paintings. Emily finds no grave, only her queen's eye on every page.
 **Turn:** Ada has family she chose and that chose her back. She takes the crown from the empty throne.
 
-### 30. Hold the Chamber
+### 31. Hold the Chamber
 **Dateline:** *The Cinder Vault, Day One of Midyear, 512 D.A.* Sections: *The Braelyn Bridge, Day Six* and *Day Twenty*, then *The Cinder Vault*, undated (his last line).
 **POV:** Arkwright. **When:** Day One to Day Twenty of Midyear 512, the Springlands.
 **Driven by:** *Captain's Journal* [Ch. 1]; the Sigil Ring of the Elder Guard [App. A].
@@ -287,21 +294,21 @@
 **Beats:** The moon tower. Two hearts: vengeance, and the young Guard holding a broken kingdom together with his fist. The voice at his side: everything whole, all one. The wanderer's arms spread on the island's edge. He will douse the Mother Flame, "though my heart aches". Then rhythmic fragments.
 **Turn:** the last moment in which some of the man is left.
 
-### 31. We Used to Be Born
+### 32. We Used to Be Born
 **Dateline:** *Cinder's Cradle. The end of Yearwake.*
 **POV:** Ada. **Where:** Cinder's Cradle: Cinder's Ascent, the beacons, the greenhouses, the Proto Vessel bays.
 **Driven by:** *Into the Land of the Ancients*, *In conversation: Loraine Crim*, *The Ancients in Their Own Words*, *The Failed Ascent* [Ch. 6; App. A].
 **Beats:** Ada brings Loraine back at the gate that would not open for her: "So. Damn. Close." The beacon dungeons, each with Loraine's theories. The Ancients in their own words: the council vote, Ezramin sent out, Claravinta's "fuel, not shields", and Manathor's "We used to be born." A Rimgard doctor watches a captured Ancient crumble to ash. Darya laid down her wand and walked on humming. In a sealed room Ada finds a sword, *Ezramin's Courage*, and something in her chest leans toward it. She doesn't ask, and the Flame doesn't say.
 **Turn:** Ada understands what the Ancient gave up to be in her, and that it chose to.
 
-### 32. Cinders of the End
+### 33. Cinders of the End
 **Dateline:** *The Citadel.* (Place only.)
 **POV:** Ada. **Where:** the Citadel and the Mother Flame.
 **Driven by:** *Cinders of the End* [Ch. 6].
 **Beats:** The isles under siege. Vorgoth at the Mother Flame. Each of them has a second voice; his has eaten him. He offers her what the Shroud offered in the spiral, wholeness, and she recognises it. Mid-fight she remembers the chamber fully: hungry, afraid, and she stepped forward anyway, because someone had to and she was standing at the front. Both things were true. She says "we" and means it, and the Flame answers. The red comes, and for the first time she stays herself inside it and remembers all of it: he let his second voice take him, and she doesn't. Vorgoth falls. Something leaves him, and nobody sees it go. Ada walks into the Mother Flame's light to keep her burning, "no matter the cost".
 **Turn:** the union is chosen. The Mother Flame survives. The wanderer is simply absent.
 
-### 33. Ashes and Seeds
+### 34. Ashes and Seeds
 **Dateline:** *The Springlands. Day One of Midyear.* (The first real calendar date in the present, the same day Arkwright's journal begins. There is still no year.)
 **POV:** Ada. **Where:** the base, Midyear.
 **Driven by:** the Flame's last words, Loraine's promise, Emily, the bible's motifs.
@@ -315,11 +322,10 @@
 
 ## Open items for drafting
 
-- **Frame:** the book may be framed as Ramone's account (Ch. 16, 33), or that thread may stay in the story only. Decide after the style sample.
-- **The guard at the vault door (Ch. 1, 33):** one of Arkwright's men, or Arkwright himself? It should be someone who held the chamber to his last breath. Recommendation: leave it ambiguous; his Sigil Ring is on the hand, but rings can be passed on.
-- **The base's name:** the base is Longkeep, unnamed until Ch. 10. Emily gives it a name of her own in Ch. 8; which name it keeps after Ch. 10 is open.
-- ***A Story of Rot*** (the Shroud Obelisk, north-east; Loraine Crim's *Obelisk Research* note lies at an obelisk "below the fog"): placed after Ch. 6, since it needs the grown Flame to reach. Its own chapter or part of another is open until the user's screenshots exist.
-- **Part One rhythm:** with Ch. 4–6 added, six present chapters (1–6) now run before the first past chapter (Ch. 7, *The Ball*). Consider moving *The Ball* earlier, for example between Ch. 4 and 5.
+- **Frame:** the book may be framed as Ramone's account (Ch. 17, 34), or that thread may stay in the story only. Decide after the style sample.
+- **The guard at the vault door (Ch. 1, 34):** one of Arkwright's men, or Arkwright himself? It should be someone who held the chamber to his last breath. Recommendation: leave it ambiguous; his Sigil Ring is on the hand, but rings can be passed on.
+- **The base's name:** the base is Longkeep, unnamed until Ch. 11. Emily gives it a name of her own in Ch. 9; which name it keeps after Ch. 11 is open.
+- **Part One rhythm:** with Ch. 4–7 added, seven present chapters (1–7) now run before the first past chapter (Ch. 8, *The Ball*). Ch. 7 ends on Jezmina's note, which leads straight into her chapter; still, consider moving *The Ball* earlier, for example between Ch. 4 and 5.
 - **Proportions:** the present chapters in Part One may run long, since there is a lot to set up. Part Three's past chapters could be tightened if needed.
-- **Present/past rhythm:** Parts One and Two run about two present chapters to each past one, which keeps the game feeling going. Part Three alternates strictly, one for one (Ch. 18–24: four present, four past), so the present momentum breaks every other chapter. Options: merge the two Jezmina chapters (Ch. 21 and 22) into one, or move Balthazar's *Igni* (Ch. 23) into Part Four next to Arkwright's chapter, where the vessel story pays off. Decide before drafting Part Three.
+- **Present/past rhythm:** Parts One and Two run about two present chapters to each past one, which keeps the game feeling going. Part Three alternates strictly, one for one (Ch. 19–25: four present, four past), so the present momentum breaks every other chapter. Options: merge the two Jezmina chapters (Ch. 22 and 22) into one, or move Balthazar's *Igni* (Ch. 24) into Part Four next to Arkwright's chapter, where the vessel story pays off. Decide before drafting Part Three.
 - **Characters with cameo roles or none:** Alden, Mei-Yin, Elio, Paulette, the Reeds, Galen, Gabrielle, Hugo, Kaori, Robert, Chester, Melville, the Godwins. Use them as texture inside the base chapters, not as their own episodes.
