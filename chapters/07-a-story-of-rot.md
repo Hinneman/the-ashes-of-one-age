@@ -52,7 +52,7 @@ She left the book open at the page, where it had been. She left the pictures. It
 
 The second camp was not abandoned.
 
-She smelled it before she saw it, the same smell as the camp past the gate in the west, woodsmoke and something sweet and wrong under it, and she should have gone round. She knew she should have gone round. But the track went up between two shoulders of rock and the camp was built across the top of it, a palisade of logs and a gate of planks, and the way round was a long climb on loose scree, and the gate was open, and it was quiet. Quiet enough to think it was empty.
+She smelled it before she saw it, the same smell as the camp past the gate in the west, woodsmoke and meat left too long on a fire, and she should have gone round. She knew she should have gone round. But the track went up between two shoulders of rock and the camp was built across the top of it, a palisade of logs and a gate of planks, and the way round was a long climb on loose scree, and the gate was open, and it was quiet. Quiet enough to think it was empty.
 
 It was not empty.
 
