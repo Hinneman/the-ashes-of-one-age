@@ -194,7 +194,7 @@ She was starting to keep a list of answers like that.
 
 That seemed, on the whole, a better number than one. She did not say so.
 
-The cold came up out of the ground as the night went on. The altar and the cookfire between them kept the worst of it off, and she fed the fire what the ruins had to give and found herself shifting closer to both, then sitting up, then settling with her back against the stone rim of the well, which still held a little of the day's warmth. From there she could see the lane that led out of the square, and the dark roofless houses along it, and, high above them in the cliff, the black shape of the vault door, standing half open the way she had left it.
+The cold came up out of the ground as the night went on, and the open square was no place to sleep. On the corner of it stood a cottage that ivy had taken: the roof long gone, but the walls so overgrown, so thick with old stems and leaves, that they stood whole when the walls around them had fallen. Four walls and a doorway with no door. She fed the fire what the ruins had to give, and then went in and sat down against the back wall, on old leaves, where the altar's glow came in at the doorway. From there she could see across the square to the lane that led out of it, and the dark roofless houses along it, and, high above them in the cliff, the black shape of the vault door, standing half open the way she had left it.
 
 Knees drawn up. Forearms laid across them, where a sword would rest if she'd had one.
 

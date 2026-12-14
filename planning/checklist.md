@@ -5,7 +5,7 @@
 ## Game facts
 
 - [ ] Every game detail is checked on the wiki ([enshrouded.wiki.gg](https://enshrouded.wiki.gg)) or against the screenshots in `reference/images/`. Anything still guessed is listed for the user to verify in the game.
-- [ ] Settled facts hold: the altar warms but burns nothing; lanterns light about twenty paces ahead, before they can be seen; the Fell keep to the Shroud by day and leave it at night; animals can enter the Shroud; the glowing growth does nothing when touched; the Shroud from afar is fog in valleys (blue, red where deadly). §1, §11
+- [ ] Settled facts hold: the altar warms but burns nothing; lanterns light about twenty paces ahead, before they can be seen; the Fell keep to the Shroud by day and leave it at night; animals can enter the Shroud; Ada never sleeps in the open or in the Shroud, only inside walls; the glowing growth does nothing when touched; the Shroud from afar is fog in valleys (blue, red where deadly). §1, §11
 - [ ] Only systems that earn a scene get one. Routine crafting, gathering, flasks, repairs and storage get a clause at most. Never inventory, menus, loot, durability or respawning. §11
 - [ ] No game words in prose: quest, level, XP, skill point, spawn, loot (as a verb), fast travel, "Shroud timer". §10
 

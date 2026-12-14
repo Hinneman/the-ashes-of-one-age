@@ -2,7 +2,7 @@
 
 *The Springlands. The fourth day.*
 
-The roof took three days.
+The roof took three days, and for two nights they slept in the ivy cottage under the open sky, and Oswald told the stars what he thought of them.
 
 The houses' own beams had fallen in, but most of them had fallen whole, and the oak was sound under the rot. They dragged them out one by one, Oswald taking the heavy end of each because, he said, she would only do her back in, and telling her the whole time that she was doing it wrong. She did it his way. Then, whenever he stopped to get his breath, she did it her way, which was faster. They raised a lean-to against the north side of the square, using the back wall of a house that had lost its front. They roofed it with slates from the ruins and turf from the slope, and by the evening of the third day there was a dry corner, three walls and a roof, with the altar's glow reaching in through the open side. At the back of it went a bed of bracken and old sacking, and Oswald lay down on it at once, boots and all, to see if it would do. It would do.
 

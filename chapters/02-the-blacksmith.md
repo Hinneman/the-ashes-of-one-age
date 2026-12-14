@@ -6,7 +6,7 @@ Morning came grey and wet, and the Flame was already talking.
 
 *East,* it said, before her eyes were properly open. *Along the broken road, and through the valley. He lies in a vault of the old makers, at the edge of the dark. Go to him.*
 
-Her neck had set stiff from sleeping against the well. The altar in the square glowed exactly as it had at midnight, neither brighter nor lower. The cookfire beside it was grey ash. A cold hophare leg for breakfast. Water from the well, cold enough to ache. Then east.
+Her neck had set stiff from sleeping sitting up against the cottage wall. The altar in the square glowed exactly as it had at midnight, neither brighter nor lower. The cookfire beside it was grey ash. A cold hophare leg for breakfast. Water from the well, cold enough to ache. Then east.
 
 The broken road ran east along the edge of the valley for a mile, and then turned and went down. Below, the valley narrowed to a gorge, long and steep-sided, and the gorge was full of blue.
 
@@ -248,9 +248,9 @@ When they came up the last slope at dusk the next day and he saw the village und
 
 "Hm." He walked into the square and stood looking at the altar, and the glow looked back at him, and something passed between them that she wasn't party to. Then he turned around and looked at the sky, which was thinking about rain.
 
-"Well, I'm not working in the open," he said. "I won't forge a blade in the rain, and I won't sleep in it either. Find me a roof, kid. A roof first. Then we'll talk about swords."
+"Well, I'm not working in the open," he said. She showed him the ivy cottage, and he stood in its doorway and looked up at the sky where its roof should have been. "Walls," he said. "Good. I won't forge a blade in the rain, though, and I won't sleep in it either. Find me a roof, kid. A roof first. Then we'll talk about swords."
 
-That night she took the first watch, on the rim of the well, with the grey branch across her knees. Down in the valley below the village the blue lay faintly shining. Once, late, something in it stood up and looked at the glow of the square, and after a while sat down again.
+That night she took the first watch, in the cottage doorway, with the grey branch across her knees. Down in the valley below the village the blue lay faintly shining. Once, late, something in it stood up and looked at the glow of the square, and after a while sat down again.
 
 ---
 
