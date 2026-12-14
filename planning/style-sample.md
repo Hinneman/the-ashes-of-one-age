@@ -128,8 +128,8 @@ So she went. Not because the voice had said to, or not only that. It was the nex
 - **Ada's habits** set up here: she counts things twice, thinks in farm images (sacks off a cart, a barn with the work done), and notices what the Flame doesn't answer.
 
 **Seeds planted for later**
-- **The cut-away badge** belongs to Arkwright's Elder Guard. Athalan names the sigil in Ch. 9, the roster confirms it in Ch. 11, and Ch. 31 shows Arkwright cutting it off.
-- **The guard at the door,** with his signet ring and his face to the door, stays ambiguous (outline, open items). Ada buries him in Ch. 34. "Held, then" is Arkwright's order coming back to her without her knowing it.
+- **The cut-away badge** belongs to Arkwright's Elder Guard. Athalan names the sigil in Ch. 9, the roster confirms it in Ch. 11, and Ch. 29 shows Arkwright cutting it off.
+- **The guard at the door,** with his signet ring and his face to the door, stays ambiguous (outline, open items). Ada buries him in Ch. 32. "Held, then" is Arkwright's order coming back to her without her knowing it.
 - **The tallies.** Days counted by whoever stayed outside the vessels (bible §6): neat at first, then shaky, stopping mid-group. No numbers: nothing in the story pays a count off.
 - **The crooked bluejay** is the first appearance of the motif that ends the book with a straight flight.
 - **The farmstead** with its well, visible from the vault door, becomes the base. *(Superseded: the base is now Longkeep, the village below the vault, with a working well; see bible §9.)*
@@ -138,5 +138,5 @@ So she went. Not because the voice had said to, or not only that. It was the nex
 **Ada's look and family (proposed)**
 The sample shows only her clothes; her face comes in Ch. 2, when she sees it in rainwater outside Oswald's vault. Proposal:
 - **Appearance:** nineteen, middling height, broad farm hands with a soldier's calluses over them. Red hair hacked off at the jaw, as if with a knife (changed from brown to match the game; see bible §6). A chipped front tooth. A pale old scar through her left eyebrow. Grey eyes, with something warmer behind them in poor light: the Flame, which others notice before she does.
-- **Family:** mother **Wenna Hale**, a widow on a smallholding outside Longkeep, the voice behind "count it twice". A younger brother, **Pip**, who died in the hungry years after the capital fell. He is the reason Ada counts rations, and the reason the hunger memory in Ch. 23 hurts. Her father died before the fall; leave how unspoken.
+- **Family:** mother **Wenna Hale**, a widow on a smallholding outside Longkeep, the voice behind "count it twice". A younger brother, **Pip**, who died in the hungry years after the capital fell. He is the reason Ada counts rations, and the reason the hunger memory in Ch. 21 hurts. Her father died before the fall; leave how unspoken.
 - None of this is in the bible yet. Once approved, it goes into §6.

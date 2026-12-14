@@ -7,7 +7,7 @@
 - **Form:** braided novel. Present-day chapters follow the Flameborn; past chapters follow the people who lived through the fall (492–512 D.A.). The two lines meet at the end.
 - **Protagonist:** a named Flameborn with a past of her own.
 - **Mysteries:** the game's open questions stay open (see "Canon rules").
-- **Length and language:** a full novel of about 90,000 words, in English.
+- **Length and language:** a full novel of about 110,000 words, in English (raised from 90,000 once the first seven chapters showed the length a chapter needs).
 
 ## Working title
 
@@ -66,7 +66,7 @@ The name, age and background are a proposal and can still change.
 
 Five past voices. Everyone else (Emily, Oswald, Ramone, Loraine, Valory, Helên and Salim, and the rest) appears inside these chapters or at the base in the present.
 
-## Structure: four parts, about 30 chapters
+## Structure: four parts, 32 chapters
 
 Present and past chapters mostly alternate. A present-day discovery (a note, an object, a sleeper's memory) opens the past chapter that follows it. The past runs in chronological order, so a reader can follow it as one story.
 
@@ -86,7 +86,7 @@ Present and past chapters mostly alternate. A present-day discovery (a note, an 
 *Ends on:* the Ancients asking Jezmina to stay awake.
 
 ### Part Four: Twin Flames (Albaneve Summits, Veilwater Basin, Cinder's Cradle)
-*Present:* Loraine breaks the obelisk code: two tribes, two flames. Athalan kills the fell commander and recognises her brother's bow. Ada reads Vorgoth's confessions in his own hand. Cinder's Cradle, and the Citadel.
+*Present:* Loraine breaks the obelisk code: two tribes, two flames. Ada kills the fell commander and brings his bow home, and Athalan recognises her brother's. Ada reads Vorgoth's confessions in his own hand. Cinder's Cradle, and the Citadel.
 *Past:* Jezmina in the Blackmire and the Veilwater, placing vessels and sending the signal (509). Arkwright: the chamber, the Ancient, Ada walking in (512).
 *Climax:* Ada and Vorgoth: two people with a second voice inside them. The Mother Flame survives. The seed below the world is still there.
 
@@ -106,6 +106,6 @@ Present and past chapters mostly alternate. A present-day discovery (a note, an 
 
 1. Agree on this premise, Ada's origin in particular.
 2. **Story bible** (`bible.md`): timeline, places, the cast with their voices, and the rules for the Flame, Shroud and Elixir.
-3. **Chapter outline** (`outline.md`): about 30 chapters, each with its point of view, year or place, the artifact or reveal that drives it, and its emotional beat.
+3. **Chapter outline** (`outline.md`): 32 chapters, each with its point of view, year or place, the artifact or reveal that drives it, and its emotional beat.
 4. **Style sample:** one short scene, to settle voice and tense before drafting.
 5. **Drafting**, one chapter per file in `chapters/`.

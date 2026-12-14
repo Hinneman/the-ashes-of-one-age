@@ -1,6 +1,6 @@
 # The Ashes of One Age
 
-An unofficial fan-fiction novel based on the game Enshrouded (Keen Games), written in English, about 90,000 words. Not for sale.
+An unofficial fan-fiction novel based on the game Enshrouded (Keen Games), written in English, about 110,000 words in 32 chapters. Not for sale.
 
 ## Where things are
 
