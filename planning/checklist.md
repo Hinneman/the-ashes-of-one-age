@@ -9,15 +9,32 @@
 - [ ] Only systems that earn a scene get one. Routine crafting, gathering, flasks, repairs and storage get a clause at most. Never inventory, menus, loot, durability or respawning. §11
 - [ ] No game words in prose: quest, level, XP, skill point, spawn, loot (as a verb), fast travel, "Shroud timer". §10
 
+## Rhythm
+
+Plan each chapter's register and intensity in the outline before drafting:
+
+- **Register**: *intense* (fight, flight, danger), *quiet* (friendship, rest, talk), *wonder* (exploring, discovery), *lore* (revelation, the past), *home* (the base, building, the people there).
+- **Intensity**: 1 (calm) to 5 (life or death).
+
+The default is momentum. A quieter chapter is a deliberate breath, used when the story needs one, not a pause on a schedule.
+
+- [ ] The chapter matches its planned register and intensity, or the change is deliberate and written into the outline.
+- [ ] A quiet chapter (1–2) earns its place: it follows a peak, or the aftermath or a relationship needs the room. Never two quiet chapters in a row.
+- [ ] A quiet chapter still moves the main story: by its end something has changed that the plot needs (a decision, a piece of knowledge, a bond it will lean on later).
+- [ ] A quiet chapter still has something at stake, between people rather than with the Fell: a choice, a disagreement, a confidence, a friendship tested or deepened.
+- [ ] A quiet chapter after an intense one carries its aftermath: tiredness, what it cost, what they need to talk about.
+- [ ] A quiet chapter keeps to the shorter end of the length range and leaves out rest, travel and talk that change nothing.
+- [ ] Intensity moves within the chapter too: no chapter stays at one pitch from start to finish. Long runs at full intensity also flatten; two chapters at 5 in a row need a strong reason.
+
 ## Story
 
-- [ ] The chapter has a quest shape: a goal, an obstacle, a reward or a cost, and a hook at the end.
+- [ ] The chapter has a quest shape: a goal, an obstacle, a reward or a cost, and a hook at the end. In a quiet chapter the goal can be personal or between people, and the hook can be soft: a question, a decision, a promise.
 - [ ] Ada wants something of her own in it, not only what the Flame orders.
-- [ ] A threat is present or close (Part One: the Fell at night).
+- [ ] A threat is present or close (Part One: the Fell at night). In a quiet chapter it can stay at the edge, felt but not fought: night coming, fog in the valley below.
 - [ ] The base has visibly changed, if she was home.
 - [ ] Progression follows the ledger: the planned gain, felt through its sensory signature; a tally mark for every root she cuts. §11
 - [ ] Ada is hurt at most for the moment: no lasting injuries, no new scars, no death. §11
-- [ ] Process scenes (building, crafting, travel) take at most about a quarter of the chapter, and never two in a row without danger.
+- [ ] Process scenes (building, crafting, travel) take at most about a quarter of the chapter, and never two in a row without danger. In a quiet chapter, something at stake between people can stand in for danger.
 
 ## Prose
 
@@ -25,9 +42,24 @@
 - [ ] Dateline follows §10, and the first lines also place the chapter in time.
 - [ ] No two sentences in a row open with the viewpoint pronoun; at most one paragraph in three. §10
 - [ ] At least one light exchange if there is a second speaker. No humour in danger or in serious talk unless the moment calls for it. §10
-- [ ] Fights: no tallying enemies one by one; one or two sharp images, the rest compressed; a different shape from the last fight. §10
+- [ ] Fights: no tallying enemies one by one; one or two sharp images, the rest summed up in plain sentences; a different shape from the last fight. §10
 - [ ] The Flame: archaic, but short and plain in danger.
 - [ ] Watched phrases are within limits (below).
+
+### Clear English
+
+Many readers read English as a second language. A careful reader at an upper-intermediate level should follow every sentence on the first read. The opposite of this is William Gibson's style: dense, clipped, elliptical prose that makes the reader work out what happened.
+
+Clear is not the same as explained. Say plainly what happens; leave what it means to the reader.
+
+- [ ] Every sentence can be understood on the first read. Long sentences run in a straight line, main clause first, rather than nesting clause inside clause.
+- [ ] What physically happens is always clear: who does what, where, and in what order. An image can add to the action but never replace it.
+- [ ] Fragments are an effect, not a style: a few for impact, never strings of them.
+- [ ] Common words first. A rare word only when no plain word does the job, and its meaning is clear from the sentence. No slang, idioms or regional expressions a reader would need to look up. Game and lore words and names are always fine: this rule is about ordinary English. (Game *mechanics* words are a different matter; see Game facts.)
+- [ ] One image at a time: no stacked or mixed metaphors, no invented compounds ("root-glow", "fog-light").
+- [ ] Connections are on the page: cause and effect, jumps in time and place, and who is speaking are stated, not left for the reader to work out.
+- [ ] The Flame's archaic voice comes from old word order and a few old forms, not from obscure vocabulary.
+- [ ] The readability check of the counting script (run by the chapter-review skill): reading ease 70 or higher, and every sentence over 30 words and every rare word it lists has been looked at.
 
 ### Watched phrases
 
@@ -35,15 +67,21 @@ Each works on its own; together they become a fingerprint. Limits are per chapte
 
 | Habit | Example | Limit |
 | --- | --- | --- |
-| "the way…" simile | "the way a hand closes" | 4 |
+| Simile of any kind: "like a…", "as if", "as though", "the way a…" (§10, Comparisons) | "like sacks handed down from a cart" | 10, never two in a paragraph |
+| "the way…" simile, within those | "the way a hand closes" | 3 |
 | Correction pattern | "Not X. Y." / "Not X, but Y." | 3 |
 | Wry tag | "which was a phrase she was going to have to stop using" | 1 |
 | "Answer to a different question" | the running gag with the Flame | 1 |
 | Frost, heartbeat, "lit from inside" | any of these images | 1 each |
 | "For a long time / a long moment" | | 2 |
+| "For a moment / a while / a time", all kinds together, the line above included | "For a moment nothing." | 3 |
+| The body knowing before she does: each wording | "could not have said", "didn't know why", "without being told/asked", "before she did", "the hands knew" | 1 each; vary the wording from chapter to chapter (§10, Fight scenes) |
+| "…and nothing else" at the end of a sentence | "tasted of stone and nothing else" | 1 |
+| The Flame's heat reacting in her chest | "the heat in her drew in on itself" | 3; use a different verb each time |
 
 ## After drafting
 
 - [ ] Continuity read of this chapter and the one before it, especially after fixes.
 - [ ] Anything decided while drafting is written into the bible or outline.
+- [ ] The outline records the chapter's register and intensity as written, not only as planned.
 - [ ] The README status line is current.

@@ -367,6 +367,16 @@ Close third person routes every action through the viewpoint character, and with
 - **No substitute labels** such as "the girl", "the sleeper" or "the young woman" to dodge the pronoun. "Flameborn" is used only by the Flame and by others who address her.
 - Mid-sentence "she" and "her" are fine; the rule is about openings and stacking.
 
+### Comparisons
+
+Similes ("like a…", "as if", "as though", "the way a…") are the book's easiest habit. One is an image; fifteen in a chapter are a tic, and the same sentence shape every time (statement, comma, "like X") gets noticed even sooner.
+
+- **About ten per chapter at most, never two in a paragraph,** and at most three of the "the way a…" kind among them.
+- **Before writing one, try these instead, in this order:** the exact detail ("the colour of coals seen through a grate"); a verb that carries the image ("the heat clenched"); a metaphor without "like" ("a long tongue of it reaching up a gully"); or nothing, when the plain statement already does the work.
+- **Keep the comparisons that come from Ada's lost life:** hearth, farm, household, soldiering ("the way a cold hand leans toward a stove", "setting down a full bucket and finding the arm still braced"). For a woman who remembers nothing, they are the past leaking through. Save them for that, and draw them only from what her world would know.
+- **Don't end paragraphs on a tacked-on simile out of habit.**
+- **Don't count literal comparisons:** "as the guard had" or "more vessels like hers" state a fact, not a figure.
+
 ### Datelines
 
 Every chapter opens with a dateline in italics under its title. The rule differs for each timeline, on purpose: the past is dated and finished, while the present is measured from the only fixed point Ada has.

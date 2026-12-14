@@ -4,7 +4,7 @@
 
 The first thing was heat.
 
-Not the heat of a fire on the skin, which comes from outside and can be turned away from. This was inside, behind the breastbone, steady as a banked hearth, and it had been there a long time before anyone was awake to feel it. Then there was someone awake. Then there was the dark, and a body lying in it.
+Not the heat of a fire on the skin, which comes from outside and can be turned away from. This was inside, behind the breastbone, banked and steady, and it had been there a long time before anyone was awake to feel it. Then there was someone awake. Then there was the dark, and a body lying in it.
 
 Things arrived in that order, one at a time, like sacks handed down from a cart.
 
@@ -12,7 +12,7 @@ A back, against something hard and curved. Knees drawn up. Arms folded in close.
 
 A hand's breadth in front of her face, a door.
 
-No panic came. Later that would puzzle her: whether it had been courage, or only that panic needs something to remember, and there was nothing. No before. Only the heat, the dark, the door, ten fingers, and breath going in and out as if it had never stopped. Perhaps it hadn't.
+No panic came. Later that would puzzle her: whether it had been courage, or only that panic needs something to remember, and there was nothing. No before. Only the heat, the dark, the door, ten fingers, and breath going in and out. Perhaps it had never stopped.
 
 *Wake.*
 
@@ -20,29 +20,29 @@ The word did not come through the ears. It came from where the heat was, and it 
 
 *Wake, child of the Flame. Thou hast slept too long.*
 
-"Who's there?" The words came out cracked, a dry-hinge sound. Dust in the mouth, and something metallic, like a coin held on the tongue.
+"Who's there?" The words came out cracked, a dry-hinge sound. Dust in the mouth, and a taste of old coins.
 
 *We are here.*
 
 That was not an answer. But the heat swelled when the voice spoke, and some part of her with no name leaned toward it, the way a cold hand leans toward a stove before the mind has an opinion.
 
-Thin lines of light had come up around the door, a dull orange, the colour of coals seen through a grate. Both palms flat against the metal, and push. For a moment nothing. Then something gave with a sound like a long sigh, the door swung outward on hinges she couldn't see, and the cold came in.
+Thin lines of light had come up around the door, a dull orange, the colour of coals seen through a grate. Both palms flat against the metal, and push. For a moment nothing. Then something gave with a long sigh, the door swung outward on hinges she couldn't see, and the cold came in.
 
 ---
 
 Moving was a mistake. The room tilted and settled.
 
-She was crouched in the mouth of something that stood upright against the wall: a vessel of dark bronze, taller than a man, swelling and narrowing like a gourd, worked all over with rings and circles that caught the light. Two curved spurs at its base held it off the floor like the feet of some great bird. Heavy rings hung from its shoulders. Above her head, inside, a pale glow still burned in the curve of the metal, fading even as she watched, as if whatever had burned there had finished its work and was going out.
+She was crouched in the mouth of something that stood upright against the wall: a vessel of dark bronze, taller than a man, swelling at the belly and narrowing at the neck, worked all over with rings and circles that caught the light. Two curved spurs at its base held it off the floor. Heavy rings hung from its shoulders. Above her head, inside, a pale glow still burned in the curve of the metal, fading even as she watched.
 
-Beyond it was a long hall, built of a dark stone that drank the light, and banded with bronze: pillars framed in it, their edges beaten into long curves and loops. Fire burned in it. Broad bronze bowls stood down the middle with flames standing up out of them, and grates set into the floor glowed red from underneath, as if the whole vault had been built over a banked hearth. Nobody tended any of it. It burned anyway.
+Beyond it was a long hall, built of a dark stone that drank the light, and banded with bronze: pillars framed in it, their edges beaten into long curves and loops. Fire burned in it. Broad bronze bowls stood down the middle with flames standing up out of them, and grates set into the floor glowed red from underneath. Nobody tended any of it. It burned anyway.
 
 Along the far wall, each in an alcove of its own, stood more vessels like hers, a row of them going away into the dimness. Some part of her had expected that.
 
 One foot out, onto the floor. The other. The weakness of someone who has lain a long time should have come now, the trembling, and it didn't. The legs were ready. She stood.
 
-A sleeveless shirt of grey cloth. Dark trousers, the right leg torn away below the knee, and under the tear, a strip of old linen bound round her shin. She unwound a turn of it. The skin beneath was whole. She wound it back, and could not have said why. A belt with an empty knife sheath. No boots. The floor was cold under her bare feet, and that was the first thing in the world she minded.
+A sleeveless shirt of grey cloth. Dark trousers, the right leg torn away below the knee, and under the tear, a strip of old linen bound round her shin. She unwound a turn of it. The skin beneath was whole. She wound it back again, for no reason she could find. A belt with an empty knife sheath. No boots. The floor was cold under her bare feet, and that was the first thing in the world she minded.
 
-The row, then. Some of the vessels stood open, and she looked into each of those: empty, and not even dust in them. The rest were shut. No light showed round their doors, as it had shown round hers. She laid a hand on one, and the metal was only cold, and the heat in her chest did not stir toward it. She took the hand away and did not try another.
+The row, then. Some of the vessels stood open, and she looked into each of those: empty, and not even dust in them. The rest were shut. No light showed round their doors, as it had shown round hers. She laid a hand on one, and the metal was only cold, and nothing in it answered. She took the hand away and did not try another.
 
 At the foot of the vessel lay a jacket, folded small and square by someone who had taken the time to do it carefully. Padded, quilted, stained at the cuffs. It was too broad in the shoulders, and there was nothing else to wear, so she put it on. Over the heart there was a patch of darker cloth where a badge had been sewn on and then cut away. Her thumb found it. It meant nothing.
 
@@ -56,7 +56,7 @@ She read it twice.
 
 The next was from later the same year: a new subject, a rat named Igni. The writer seemed to have liked him. The third, dated 507, was almost cheerful. Igni had woken, neither aged nor decayed. *A Flame's essence may live in a mortal body.* The line was underlined so hard that the nib had gone through the paper.
 
-The calendar meant something. D.A.; Yearwake, Midyear, Yearfall: those were as familiar as her own fingers. But reaching for the year it was *now* found nothing. Not darkness, exactly. Something smooth, like a wall where a door had been bricked up and plastered over.
+The calendar meant something. D.A.; Yearwake, Midyear, Yearfall: those were there at once, ready to hand. But reaching for the year it was *now* found nothing. Not darkness, exactly. Something smooth, like a wall where a door had been bricked up and plastered over.
 
 "How long?"
 
@@ -92,13 +92,13 @@ The vault opened onto a terrace high in a cliff, with a stone rail along its edg
 
 For a long time she stood on the threshold, counting the walls.
 
-It was quiet. That came last, the way a clock is only heard when it stops. No cart on any road, no dog, no smoke, no bell. Down in the valley lay fog, and it was the wrong colour: not white, but a faint and beautiful blue, lying thick and still along the floor of it, like smoke that had forgotten how to rise. Looking at it made the heat in her draw in on itself, like a closing hand.
+It was quiet. That came last, the way a clock is only heard when it stops. No cart on any road, no dog, no smoke, no bell. Down in the valley lay fog, and it was the wrong colour: a faint and beautiful blue, lying thick and still along the floor of it. Looking at it, the heat in her drew in on itself.
 
 A bird went over, blue-backed, flying in a crooked line, as if it had forgotten something and kept turning back for it.
 
 *Hear us, Flameborn.*
 
-The voice was clearer out here, or she was more awake to it. Solemn and old-fashioned, like a priest reading from a book too heavy for one person to lift.
+The voice was clearer out here, or she was more awake to it. Solemn and old-fashioned, and in no hurry at all.
 
 *Embervale has fallen. The Shroud hath swallowed it, valley and town and king. Yet the Flame endureth, and the Flame hath called thee. Find a place in this broken land and raise us an altar. Where our fire burns, the dark shall not come.*
 
@@ -116,25 +116,25 @@ Her stomach was empty, and said so plainly. That at least made sense.
 
 *Go,* said the Flame. *We are with thee.*
 
-So she went. Not because the voice had said to, or not only that. It was the next thing, and the next thing was all she had.
+So she went. The voice had said to, but that was not all of it: it was the next thing, and the next thing was all she had.
 
 ---
 
 The village was farther than it looked. Most things would turn out to be.
 
-The path down from the vault went back and forth across the face of the cliff in steps cut into the rock, and then gave out onto a slope gone to grass. The grass grew shorter where feet had once worn it, and her feet found the line without being told. Halfway down, the slope dipped toward the valley, and there the blue lay close: a long tongue of it reaching up a gully, still as a held breath. Near its edge the air turned cold in the mouth and tasted of copper and something under the copper, sweetish, like fruit left too long in a bowl. The heat pulled in tight, a fist closing.
+The path down from the vault went back and forth across the face of the cliff in steps cut into the rock, and then gave out onto a slope gone to grass. The grass grew shorter where feet had once worn it, and her feet kept to the line. Halfway down, the slope dipped toward the valley, and there the blue lay close: a long tongue of it reaching up a gully, not moving. Near its edge the air turned cold in the mouth and tasted of copper and something under the copper, sweetish and spoiled.
 
 *Not yet,* said the Flame. *Go round.*
 
 Going round cost a quarter of an hour and wet feet. She didn't argue. That came later.
 
-Up close the village was smaller than it had looked from the vault, and older. Fieldstone walls, chimneys still standing here and there, roof timbers fallen in and grown over with something pale and creeping. Ivy had the lanes. Some of the houses had been pulled half down, not fallen, the stones carried off for some other wall somewhere, by someone who had needed them more.
+Up close the village was smaller than it had looked from the vault, and older. Fieldstone walls, chimneys still standing here and there, roof timbers fallen in and grown over with something pale and creeping. Ivy had the lanes. Some of the houses had been pulled half down on purpose, the stones carried off for some other wall somewhere, by someone who had needed them more.
 
 The first house off the square still had its door. Inside, under the sky where the roof had been: a hearth full of leaves, a table with one leg gone, a dented iron pot, a cot frame with no cot on it. Nothing worth taking had been left, and nothing had been smashed. Whoever went had packed and closed the door behind them. The door was still closed. It was the wall beside it that had fallen.
 
-On the frame of the inner doorway someone had cut notches at different heights, with letters beside them too worn to read. Four notches. The last was well above the others, as if a child had shot up in a single year, or as if a long time had passed between one mark and the next.
+On the frame of the inner doorway someone had cut notches at different heights, with letters beside them too worn to read. Four notches. The last was well above the others: a child who had shot up in a single year, or a long time between one mark and the next.
 
-At the well in the square the winch was stiff and complained the whole way round, and the rope was grey with age, but it held, and the handle was exactly where her hand expected it to be. The bucket came up full. The water was so cold it hurt her teeth, and it tasted of stone and nothing else, and she drank until her stomach ached.
+At the well in the square the winch was stiff and complained the whole way round, and the rope was grey with age, but it held, and the handle was exactly where her hand expected it to be. The bucket came up full. The water was so cold it hurt her teeth, and it tasted only of stone, and she drank until her stomach ached.
 
 *Here,* said the Flame.
 
@@ -146,9 +146,9 @@ The square, it meant: the flat ground beside the well, where a village had once 
 
 *Raise us a hearth of stone, and lay thy hand upon it.*
 
-The fallen wall of the house gave up its stones easily. They came away in the hands with a rasp of old lichen, and the hands knew what to do with them before she did: which face to turn outward, how to set one stone across the joint of the two below it, where to tuck a small one to stop a big one rocking. Two on one, one on two. A dry-stone wall doesn't need mortar if it is built by someone who knows walls, and someone, apparently, did. By the time the sun had moved a hand's width, there was a low ring of stone in the middle of the square, waist high, its top course flat and level as a table.
+The fallen wall of the house gave up its stones easily. They came away in the hands with a rasp of old lichen, and the hands knew what to do with them before she did: which face to turn outward, how to set one stone across the joint of the two below it, where to tuck a small one to stop a big one rocking. Two on one, one on two. A dry-stone wall doesn't need mortar if it is built by someone who knows walls, and someone, apparently, did. By the time the sun had moved a hand's width, there was a low ring of stone in the middle of the square, waist high, its top course flat and level.
 
-It looked as if a child could kick it over. It would not fall in a hundred years.
+By the look of it, anyone could have kicked it over. It would not fall in a hundred years.
 
 "Now what?"
 
@@ -156,11 +156,11 @@ It looked as if a child could kick it over. It would not fall in a hundred years
 
 She laid her palm flat on the top stone.
 
-For a moment, nothing. Cold stone, the grit of lichen. Then the heat under her ribs moved. Not much: the way a cat shifts on a lap, settling its weight from one side to the other. It went down her arm like warm water poured slowly, through the wrist, into the palm, and out.
+At first there was only cold stone and the grit of lichen. Then the heat under her ribs moved, just a little, the way a cat shifts on a lap, settling its weight from one side to the other. It went down her arm, slow and warm, through the wrist, into the palm, and out.
 
-The stone took it. A glow came up in the middle of the ring with no wood to burn on, low and steady and the colour of the light in the vessel, and it did not flicker as fire does. It glowed as if it had always been glowing, and she had only now been allowed to see it.
+The stone took it. A glow came up in the middle of the ring with no wood to burn on, low and steady and the colour of the light in the vessel, and it did not flicker as fire does. Nor did it start small and grow. It was simply there, and had perhaps always been there, and she had only now been allowed to see it.
 
-And something went out of her with it. She could not have said what. Not strength; her legs were as steady as ever. More like the feeling of setting down a full bucket and finding the arm still braced for the weight.
+And something went out of her with it. Her legs were as steady as ever, so it was not strength. It was the feeling of setting down a full bucket and finding the arm still braced for the weight.
 
 *It is well,* said the Flame, and its voice came from the stone now as well as from her chest, both at once, the same voice in two places. *Here is our first fire in a fallen land. Where it burns, the dark shall not come.*
 
@@ -174,7 +174,7 @@ There was sorrel along the house walls, sour enough to make the eyes water, and 
 
 When she went back to the garden wall, the snare had a hophare in it.
 
-For a moment she stood over it, the pot heavy in one hand. Then she did what was needed, quickly, and was glad of the quickness, and did not know where she had learned it.
+She stood over it, the pot heavy in one hand. Then she did what was needed, quickly, and was glad of the quickness, and had no idea where she had learned it.
 
 The cookfire was harder. She held a bundle of dry grass to the altar's glow, and nothing happened. The grass did not catch, or smoke, or so much as curl. Her palm, held over the glow, felt warmth, the kind a body gives off, and nothing fiercer. Whatever the Flame was, it was not for cooking. In the end it was a tinderbox, tucked into a crack beside the chimney in the house with the notches, where someone had put it away and forgotten it: the steel gone rusty, the flint worn to a nub, and inside a twist of oiled paper, a scrap of char cloth still dry. Her hands struck a spark on the third try. The meat was tough and tasted of grass and smoke, and was the best thing she had ever eaten, which was true and also meant nothing, since she remembered eating nothing else.
 
@@ -206,4 +206,4 @@ The cold came up out of the ground as the night went on. The altar and the cookf
 
 Knees drawn up. Forearms laid across them, where a sword would rest if she'd had one.
 
-Sleep came without her noticing, the way the guard's had, sitting up with her face to the way in.
+Sleep came without her noticing: sitting up, as the guard had sat, with her face to the way in.
