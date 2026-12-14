@@ -20,7 +20,7 @@ He chewed. "The last one told you we're all going to fade."
 
 North-east was new country. The track left the cliffs behind and went up through the trees, and then through the rock itself: an arch of it, a great natural doorway in the hillside, cool and dim, the floor of it cobbled by somebody long ago and gone to moss between the stones. She came out of the shadow of it into full sun and stopped. The land fell away in front of her, all green, to a haze of blue far off in the bottoms, and standing up out of the haze, a long way away, a tower. Tall and narrow and broken at the top, like a tooth.
 
-She did not know it. She looked at it for a while anyway, in case it was one of the things her body knew before she did, but nothing came. It was just a tower, with nobody in it, a long way off. She went on.
+She did not know it. Even so, she looked at it a while, in case it was one of the things her body knew before she did, but nothing came. It was just a tower, with nobody in it, a long way off. She went on.
 
 ---
 
@@ -46,13 +46,13 @@ It was signed. *Queen Jezmina of Orindell.* A spring morning, in a year with a n
 
 A queen. She stood with her finger on the name and turned it over. Orindell was a name she knew the way she knew Embervale: a place on the map in her head, far to the east, a kingdom. She did not know who had ruled it, or when, or whether anybody did now. Somebody had been queen of it, and had sat in this tent, at this desk, on a spring morning, afraid. And had painted, afterwards or before, the sunset as it used to be, because she could not see it as it was.
 
-She left the book open at the page, where it had been. She left the pictures. It did not seem right to take anything out of that tent, and she did not.
+She left the book open at the page, where it had been, and the pictures where they lay. It did not seem right to take anything out of that tent, and she did not.
 
 ---
 
 The second camp was lived in.
 
-She smelled it before she saw it, the same smell as the camp past the gate in the west, woodsmoke and meat left too long on a fire, and she should have gone round. She knew she should have gone round. But the track went up between two shoulders of rock and the camp was built across the top of it, a palisade of logs and a gate of planks, and the way round was a long climb on loose scree, and the gate was open, and it was quiet. Quiet enough to think it was empty.
+She smelled it before she saw it, the same smell as the camp past the gate in the west, woodsmoke and meat left too long on a fire, and she should have gone round, and knew it. But the track went up between two shoulders of rock and the camp was built across the top of it, a palisade of logs and a gate of planks, and the way round was a long climb on loose scree, and the gate was open, and it was quiet. Quiet enough to think it was empty.
 
 It was not empty.
 
@@ -66,7 +66,7 @@ The wolf lay on its side across the planks. The man lay a little way off, on his
 
 She had killed a person.
 
-The Fell on the slope had been people once, the Flame said. The thing in the well had been something once. But they had been something else by the time she met them, and he had not. He had been a man, an hour ago, eating breakfast, with a wolf for company. And now he was not, because of her hands.
+The Fell on the slope had been things of the fog, and so had the brute in the well. Whatever they had been once, nothing of it was left in them when she met them. He had been a man, an hour ago, eating breakfast, with a wolf for company. And now he was not, because of her hands.
 
 She looked at her hands.
 
@@ -82,7 +82,7 @@ Who they had been, she did not know. Whether they had deserved it. Whether she h
 
 "I know," she said again, and it was the first time she had ever spoken over it. The Flame stopped.
 
-She knelt and closed his eyes, because that was a thing you did. She could not have said who had taught her. Then she went on through the camp and out of the far gate and did not touch anything in it, and the smell of the smoke followed her a long way down the other side.
+She knelt and closed his eyes, because that was a thing you did. Who had taught her that, she could not have said. Then she went on through the camp and out of the far gate and did not touch anything in it, and the smell of the smoke followed her a long way down the other side.
 
 ---
 
