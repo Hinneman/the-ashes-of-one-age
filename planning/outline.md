@@ -326,6 +326,9 @@
 - **The guard at the vault door (Ch. 1, 34):** one of Arkwright's men, or Arkwright himself? It should be someone who held the chamber to his last breath. Recommendation: leave it ambiguous; his Sigil Ring is on the hand, but rings can be passed on.
 - **The base's name:** the base is Longkeep, unnamed until Ch. 11. Emily gives it a name of her own in Ch. 9; which name it keeps after Ch. 11 is open.
 - **Part One rhythm:** with Ch. 4–7 added, seven present chapters (1–7) now run before the first past chapter (Ch. 8, *The Ball*). Ch. 7 ends on Jezmina's note, which leads straight into her chapter. Decision for now (user, 2026-12-14): *The Ball* stays at Ch. 8; revisit when Part One is drafted.
+- **Ada's first kill of a person (Ch. 7):** a Scavenger, told as aftermath; a story decision taken from the screenshot of that fight. User to review.
+- **To check in the game:** the red-and-green birds at the Sanctum door (Ch. 6; name open, bible §11 ledger row 6); the Thunderbrute's attacks and helm (Ch. 5).
+- **Ch. 3 is short:** about 2,600 words, under the 3,000-word minimum.
 - **Proportions:** the present chapters in Part One may run long, since there is a lot to set up. Part Three's past chapters could be tightened if needed.
 - **Present/past rhythm:** Parts One and Two run about two present chapters to each past one, which keeps the game feeling going. Part Three alternates strictly, one for one (Ch. 19–26: four present, four past), so the present momentum breaks every other chapter. Options: merge the two Jezmina chapters (Ch. 22 and 26) into one, or move Balthazar's *Igni* (Ch. 24) into Part Four next to Arkwright's chapter, where the vessel story pays off. Decide before drafting Part Three.
 - **Characters with cameo roles or none:** Alden, Mei-Yin, Elio, Paulette, the Reeds, Galen, Gabrielle, Hugo, Kaori, Robert, Chester, Melville, the Godwins. Use them as texture inside the base chapters, not as their own episodes.
