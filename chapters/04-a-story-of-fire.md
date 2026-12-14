@@ -24,7 +24,7 @@ There was nobody in the house. She had known there would not be, and went in any
 
 Two of them, out from under the table and straight at her. She knew the kind now, from the farmhouse on the high ground: the thin grey-brown fur, the yellow eyes, the way they came on head first and never once thought of running. This time she had a sword.
 
-The first she met with the point, and that was all it took. The second went past the blade and got her ankle, two yellow teeth and not much behind them, and she shook it off against the doorframe and cut it as it came again. Then the kitchen was quiet.
+The first she met with a short chop, and that was all it took. The second went past the blade and got her ankle, two yellow teeth and not much behind them, and she shook it off against the doorframe and cut it as it came again. Then the kitchen was quiet.
 
 She wiped the blade on a rag of curtain. Her sword's first blood, and it was rat. Oswald would have something to say about that.
 
@@ -66,7 +66,7 @@ It was big and brown, and it did not fly so much as let go. It dropped off the e
 
 She stood at the rail and looked at the place where it had landed, and then down at the long drop of planks and posts and the long way round, and then at her own arms.
 
-Not wings. A frame, though. Cloth, on a frame, as a sail sits on a mast. If the air would hold a bird —
+Not wings. A frame, though. Hide, on a frame, as a sail sits on a mast. If the air would hold a bird —
 
 It was a mad thought, and it stayed with her all the way back along the cliff and all the way down the steps, and it was still there, quiet, at the bottom. She kept it.
 

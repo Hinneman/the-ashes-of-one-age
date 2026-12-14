@@ -82,7 +82,7 @@ The cleft opened out into old trees, and the trees stood back, and behind them t
 
 Something moved on the ledge above the doors.
 
-It came down off the stone into the air and hung there, wings out, and she saw that it was a bird, or built like one: small, no bigger than a hen, with wings too long for it, red as a wound and green under the red, the green of new leaves. It looked at her with its head on one side. Then the air around it crackled, and it opened its beak, and something came out of it.
+It came down off the stone into the air and hung there, wings out, and she saw that it was a bat: red in the body, red as a wound, on wide dark wings. It looked at her with its head on one side. Then the air around it crackled, and something came off it.
 
 Light. A thread of it, blue-white, snapping across the space between them faster than an arrow, and it took her on the left forearm, and the arm was gone.
 
@@ -90,11 +90,11 @@ Not hurt. Gone. From the elbow down there was nothing, no hand, no fingers, only
 
 Her right hand had the axe out. She had not told it to.
 
-The first one came at her low, wings beating, and she stepped to meet it, and the axe went up and across. It was a small axe, after the felling axe, and it was quick, much quicker than she was used to, and it took the bird in the wing as it turned and threw it down into the grass. The second spat light at her and missed, and the thread of it struck the bronze column behind her and ran crackling round the bands of it like water round a wheel, and went out. She was under it by then. The axe went up. The bird came down.
+The first one came at her low, wings beating, and she stepped to meet it, and the axe went up and across. It was a small axe, after the felling axe, and it was quick, much quicker than she was used to, and it took the bat in the wing as it turned and threw it down into the grass. The second spat light at her and missed, and the thread of it struck the bronze column behind her and ran crackling round the bands of it like water round a wheel, and went out. She was under it by then. The axe went up. The bat came down.
 
 Then it was quiet in front of the doors, and she stood there breathing, with her left arm hanging and starting, slowly, to come back, in pins and needles that went all the way down into the nails.
 
-The two of them lay in the grass, red and green, and very small, and the smell of the storm hung over them and thinned.
+The two of them lay in the grass, red and dark, smaller on the ground than they had looked in the air, and the smell of the storm hung over them and thinned.
 
 She looked at the axe. There was nothing on it to speak of; it had gone through as if the bone of the wing were not there. Oswald had been right. It was good steel. Whoever had had it before had known that too, and it had not helped them.
 
@@ -172,7 +172,7 @@ The hall was very quiet. The lamps burned on their chains. Somewhere up in the d
 
 The Flame did not answer. She had asked it something it did not want to answer, and it knew she knew, and the silence went on long enough to be an answer of its own.
 
-She closed her hand, gently, the way you would close it on a moth, and the light lay warm against her fingers and did not mind. Then she put it into the leather bag at her belt, and the bag glowed faintly through the stitching, and she went out through the bronze doors into the daylight, past the two small red-and-green shapes in the grass, and did not look back.
+She closed her hand, gently, the way you would close it on a moth, and the light lay warm against her fingers and did not mind. Then she put it into the leather bag at her belt, and the bag glowed faintly through the stitching, and she went out through the bronze doors into the daylight, past the two red shapes in the grass, and did not look back.
 
 ---
 
@@ -180,7 +180,7 @@ The rest the Flame wanted, she gathered on the way home, and none of it was hard
 
 The last thing was the liquor of the fog.
 
-She found the edge of the blue in the late afternoon, below the cliffs, where the land fell away into a long hollow and the Shroud lay in the bottom of it like milk in a dish. Where it met the grass, things grew that did not grow anywhere else: great round balls of dark grey fungus, each one bigger than a barrel, crowded together in clumps like eggs in a nest, on a floor of pale threads and the low blue growth. She went in among them a few steps. The count started behind her breastbone, cold and familiar. She cut into the nearest ball with the knife, and it was soft as rotten wood under the skin, and what came out of it was thick and wet and smelled of copper and cellars, and she caught it in the stoppered gourd Oswald had found her and corked it, and was reaching for the next when she heard it.
+She found the edge of the blue in the late afternoon, below the cliffs, where the land fell away into a long hollow and the Shroud lay in the bottom of it like milk in a dish. Where it met the grass, things grew that did not grow anywhere else: great round balls of dark grey fungus, each one bigger than a barrel, crowded together in clumps like eggs in a nest, on a floor of pale threads and the low blue growth. She went in among them a few steps. The count started behind her breastbone, cold and familiar. She cut into the nearest ball with the edge of the new axe, and it was soft as rotten wood under the skin, and what came out of it was thick and wet and smelled of copper and cellars, and she caught it in the stoppered gourd Oswald had found her and corked it, and was reaching for the next when she heard it.
 
 It was far off, down in the hollow, in the blue, where the light was going. A scrape, like a blade drawn along stone. Then nothing.
 
@@ -202,11 +202,11 @@ Oswald had a fire going by the forge when she came up into the square, long afte
 
 She had not known it showed. The left hand still tingled at the fingertips, faintly, as if it had been asleep.
 
-"Birds," she said.
+"Bats," she said.
 
-"Birds."
+"Bats."
 
-"Small ones. Red and green. They throw lightning."
+"Red ones. They throw lightning."
 
 He waited for the rest. When there was no rest, he took a long breath through his nose and let it out again. "Course they do," he said. "Eat something."
 

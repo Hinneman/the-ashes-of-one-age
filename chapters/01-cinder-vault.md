@@ -40,7 +40,7 @@ Along the far wall, each in an alcove of its own, stood more vessels like hers, 
 
 One foot out, onto the floor. The other. The weakness of someone who has lain a long time should have come now, the trembling, and it didn't. The legs were ready. She stood.
 
-A sleeveless shirt of grey cloth. Dark trousers, the right leg torn away below the knee, and under the tear, a strip of old linen bound round her shin. She unwound a turn of it. The skin beneath was whole. She wound it back again. A belt with an empty knife sheath. No boots. The floor was cold under her bare feet, and that was the first thing in the world she minded.
+A sleeveless shirt of grey cloth. Dark trousers, the right leg torn away below the knee, and under the tear, a strip of old linen bound round her shin. She unwound a turn of it. The skin beneath was whole. She wound it back again. A belt with an empty sheath. No boots. The floor was cold under her bare feet, and that was the first thing in the world she minded.
 
 The row, then. Some of the vessels stood open, and she looked into each of those: empty, and not even dust in them. The rest were shut. No light showed round their doors, as it had shown round hers. She laid a hand on one, and the metal was only cold, and nothing in it answered. The hand came away, and she did not try another.
 

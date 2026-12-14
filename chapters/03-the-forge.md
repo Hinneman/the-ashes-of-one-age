@@ -16,11 +16,17 @@ The houses' own beams had fallen in, but most of them had fallen whole, and the 
 
 He considered the roof a while longer. "Up and dry," he allowed, "is a start." Then he was asleep, so fast that she thought for a moment he had died, until he began to snore.
 
-In the morning it turned out there had been a forge in the village, of a sort: a farrier's anvil, small and pitted and iron from top to foot, behind a fallen stable, half buried in nettles.
+In the morning it turned out there had been a smithy in the village. It stood at the end of the lane: three walls of fitted stone, the roof long gone, the floor planks rotted through to the flagstones. Against the back wall was an anvil, a big one, all iron, its horn pointed at the door, long enough for a man to lie on. A man lay on it. What was left of him lay on his back along the iron, the bones of one arm hanging over the edge, and beside the anvil stood an iron bucket, waiting for work.
 
-"A farrier's anvil," Oswald said, after a silence. "Horseshoes. Ancients help me."
+Oswald stood in the doorway for a long time.
 
-He dug it out anyway and set it up under the new roof. She cut a pair of bellows from hophare hide and old planks, under his direction, and they leaked. "Wheeze worse than my uncle Bram," he said, working them, "and he's been dead thirty years." For metal there was only scrap: the iron tyre off a rotted cartwheel, the hinges off a house door, nails pulled from the fallen beams, the blade of a broken plough she found rusting in the field. Oswald turned it all over on the ground in front of him, piece by piece, like a man reading a bad hand of cards. "Scrap's what we've got," he said, "so scrap's what you'll get."
+"Ancients help me," he said, very quietly.
+
+Then he pulled off his gloves and went in, and lifted the bones off the anvil one at a time, carefully, as if they could still be hurt, and laid them along the foot of the wall. When the iron was bare he put his palm flat on its face and kept it there.
+
+"Good anvil," he said. "He kept it well."
+
+They buried the smith at the edge of the square. Then it took both of them, two of the fallen beams for rollers and most of the day, to bring the anvil up the lane, Oswald swearing at every rut, and set it under the new roof. The bucket came too. She cut a pair of bellows from hophare hide and old planks, under his direction, and they leaked. "Wheeze worse than my uncle Bram," he said, working them, "and he's been dead thirty years." For metal there was only scrap: the iron tyre off a rotted cartwheel, the hinges off a house door, nails pulled from the fallen beams, the blade of a broken plough she found rusting in the field. Oswald turned it all over on the ground in front of him, piece by piece, like a man reading a bad hand of cards. "Scrap's what we've got," he said, "so scrap's what you'll get."
 
 For fire, her eyes went to the altar.
 
@@ -136,7 +142,7 @@ By midnight there was an axe: a felling axe, the head heavy and plain and very s
 
 He held it out to her across the anvil, hilt first.
 
-A short sword. No ornament, no guard to speak of, the grip wrapped in strips of hophare leather still smelling of the animal. The blade was the colour of rain on slate, grey with something brighter underneath.
+A short sword. No ornament, a guard hardly wider than the grip, the grip wrapped in strips of hophare leather still smelling of the animal. The blade ran straight and ended square, cut off at a slant instead of coming to a point. It was the colour of rain on slate, patchy where the scraps had gone together, with a bright line along the edge.
 
 A man in a breastplate gone green at the rivets, sitting with his face to the doorway, a sword across his knees.
 

@@ -42,7 +42,7 @@ He grunted. Then the hammer went up. "Anything in it about iron?"
 
 "Birds do that."
 
-"Cloth would do it. On a frame. If the frame was light enough."
+"Hide would do it. On a frame. If the frame was light enough."
 
 Up, and down. Then nothing. He was looking at her over the anvil with his head turned, to bring the good eye round.
 
@@ -50,7 +50,7 @@ Up, and down. Then nothing. He was looking at her over the anvil with his head t
 
 "Not wings. A frame."
 
-"A frame, with cloth on it, that you hold on to and jump off a cliff." He set the hammer on the anvil's face, very gently, as if it might go off. "I make things that go down. Hammers go down. Axes go down. Everything I ever made that went up came down again harder, and so did the fool holding it." He picked the hammer up. "Find me somebody who knows about birds. Then we'll talk."
+"A frame, with hide on it, that you hold on to and jump off a cliff." He set the hammer on the anvil's face, very gently, as if it might go off. "I make things that go down. Hammers go down. Axes go down. Everything I ever made that went up came down again harder, and so did the fool holding it." He picked the hammer up. "Find me somebody who knows about birds. Then we'll talk."
 
 Later, when he thought she was asleep, she saw him standing in the middle of the square with his hands on his hips, frowning up at the birds over the roofs as if they had been badly welded.
 
@@ -216,7 +216,7 @@ The helm came off first, and the horns came with it; they had been the helm's, n
 
 Then the body went.
 
-It went as the one on the slope had gone, only slowly, as a big fire is slower to die than a small one. The blue came up off it like steam off a horse on a cold morning, and thinned, and drifted away into the clean air, and took the body with it, the plates and the long arms and all, until there was nothing in the grass but a heap of rust and old leather, and the long blade gone dull, and in among the rust, an axe.
+It went as the one on the slope had gone, only slowly, as a big fire is slower to die than a small one. The blue came up off it like steam off hot iron dropped in water, and thinned, and drifted away into the clean air, and took the body with it, the plates and the long arms and all, until there was nothing in the grass but a heap of rust and old leather, and the long blade gone dull, and in among the rust, an axe.
 
 It was a fighting axe, not a woodsman's, made for one hand, with a square head of grey steel and a square hole cut clean through the middle of the blade, and the haft wound tight with leather. She had not seen it carry it. Her hand closed on it anyway, and lifted it, and the weight was so exactly right that she stood there a moment with it raised, not sure whose idea that had been.
 
@@ -278,7 +278,7 @@ There was no other way to say it. The blue went out of the cold thing like water
 
 "It never does, does it." The hammer came down. "Room's good. I'll want a proper workshop."
 
-Then she went across the square to the house with the notches and, with the point of the sword, cut one short mark into the doorframe, low down, below the child's. She could not have said why. Counting things twice was a habit. Counting them at all was a beginning.
+Then she went across the square to the house with the notches and, with the corner of the sword's square end, cut one short mark into the doorframe, low down, below the child's. She could not have said why. Counting things twice was a habit. Counting them at all was a beginning.
 
 The rain came at last, as the sky had been promising for the best part of a week, and drummed on the roof, and the forge hissed and grumbled under it, and Oswald worked, and talked to the metal, and sometimes to her, and sometimes to nobody in particular. About charcoal. About the capital. About the right way to quench a blade and the wrong way and the ways in between. About boots.
 
