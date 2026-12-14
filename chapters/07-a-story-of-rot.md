@@ -18,7 +18,7 @@ He chewed. "The last one told you we're all going to fade."
 
 ---
 
-North-east was new country. The track left the cliffs behind and went up through the trees, and then through the rock itself: an arch of it, a great natural doorway in the hillside, cool and dim, the floor of it cobbled by somebody long ago and gone to moss between the stones. She came out of the shadow of it into full sun and stopped. The land fell away in front of her, all green, to a haze of blue far off in the bottoms, and standing up out of the haze, a long way away, a tower. Tall and narrow and broken at the top, like a tooth.
+North-east was new country. The track left the cliffs behind and went up through the trees, and then through the rock itself: an arch of it, a great natural doorway in the hillside, cool and dim, the floor of it cobbled by somebody long ago and gone to moss between the stones. She came out of the shadow of it into full sun and stopped. The land fell away in front of her, all green, to a haze of blue far off in the low ground, and standing up out of the haze, a long way away, a tower. Tall and narrow and broken at the top, like a tooth.
 
 She did not know it. Even so, she looked at it a while, in case it was one of the things her body knew before she did, but nothing came. It was just a tower, with nobody in it, a long way off. She went on.
 
@@ -26,21 +26,21 @@ She did not know it. Even so, she looked at it a while, in case it was one of th
 
 The camp was in a meadow under a cliff, and nobody had been in it for a very long time.
 
-Four tents, big ones, round and peaked, of hide and old sailcloth gone the colour of dust, sagging between their poles. Crates stacked by the nearest, the lids long since off. A pole stood at the edge of the camp with a banner on it, faded nearly to grey, but blue once, with a pale device stitched in the middle that might have been a sun. The grass had come up through everything. Nothing moved but the banner.
+Four tents, big ones, round and peaked, of hide and old sailcloth gone the colour of dust, sagging between their poles. Crates stacked by the nearest, the lids long since off. A pole stood at the edge of the camp with a banner on it, faded nearly to grey, but blue once, with a pale sign stitched in the middle that might have been a sun. The grass had come up through everything. Nothing moved but the banner.
 
-She went in carefully, the new axe in her hand, and found no one. Only things. A cookpot with a bird's nest in it. In the biggest tent, the one with the banner outside, a bed, and a writing desk with a carved front, and a long table with two pictures lying on it in wooden frames, and on the desk, an open book.
+She went in carefully, the new axe in her hand, and found no one. In the biggest tent there was a bed, and a writing desk with a carved front, and a long table with two pictures lying on it in wooden frames, and on the desk, an open book.
 
 The pictures stopped her first. They were painted, on board, in colours so bright they did not belong in that brown tent: a sky going from violet at the top down through rose and orange to a band of hot gold at the bottom, with black hills cut out against it. Somebody had sat here and made a sunset. Somebody had cared very much about getting it right.
 
 Then the book.
 
-The hand was neat, and quick, and slanted, the hand of somebody who wrote a great deal and had never been told off for it. The ink had browned. She read it standing, in the light from the tent flap.
+The hand was neat, and quick, and slanted, the hand of somebody who wrote a great deal and liked to. The ink had browned. She read it standing, in the light from the tent flap.
 
 The writer had not thought to see the sun go down on this side of the Pillars of Creation again. When she was young, she said, the sunsets here had been bright, and she named the colours as if she were laying them out on a table: lavender, grape, tangerine, marigold. *Now, gray.* She prayed that the Ancients would keep the northern caravan. She put her faith in a Commander Cyrus. Her people were tired, but they could not rest. *Longkeep is in sight.*
 
 Her head came up, and her eyes went out through the flap. Cliffs, and grass, and the slope of trees going down. No keep. Nothing long. Whatever it had been, it had been in sight of here once and was not now, or the writer had been looking at something that was gone. She looked back down at the page.
 
-The last lines were different. The hand had slowed. The writer had a feeling she could not shake, a dread: that she would not be allowed to stay, that she would walk alone again. And then a word, underlined, as if she had had to stop and find it: *premonition?*
+The last lines were different. The hand had slowed. The writer had a feeling she could not shake, a dread: that she would not be allowed to stay, that she would walk alone again. And then a word, underlined, with a question mark after it: *premonition?*
 
 It was signed. *Queen Jezmina of Orindell.* A spring morning, in a year with a number. Five hundred and eight.
 
@@ -52,13 +52,13 @@ She left the book open at the page, where it had been, and the pictures where th
 
 The second camp was lived in.
 
-She smelled it before she saw it, the same smell as the camp past the gate in the west, woodsmoke and meat left too long on a fire, and she should have gone round, and knew it. But the track went up between two shoulders of rock and the camp was built across the top of it, a palisade of logs and a gate of planks, and the way round was a long climb on loose scree, and the gate was open, and it was quiet. Quiet enough to think it was empty.
+She smelled it before she saw it, the same smell as the camp past the gate in the west, woodsmoke and meat left too long on a fire, and she should have gone round, and knew it. But the track went up between two shoulders of rock and the camp was built across the top of it, a palisade of logs and a gate of planks, and the way round was a long climb over loose stones, and the gate was open, and it was quiet. Quiet enough to think it was empty.
 
 It was not empty.
 
 Afterwards, she remembered it in pieces, and in the wrong order.
 
-A wolf on the plank walkway, its hackles up, its lips back, growling. A man coming out of a doorway in the palisade with a curved blade in each hand and the high flush on his face and his eyes too bright, laughing, as if he had been waiting all morning for something to happen and here it was. The new axe in her hand. The weight of the wolf, all at once, against her chest, and the scrap plates taking its teeth, and the smell of its breath. A barrel going over and rolling down the planks. The man's blade going past her face close enough that she felt the wind of it in her eyelashes.
+A wolf on the plank walkway, the fur up along its back, its lips drawn back, growling. A man coming out of a doorway in the palisade with a curved blade in each hand and the high flush on his face and his eyes too bright, laughing, as if he had been waiting all morning for something to happen and here it was. The new axe in her hand. The weight of the wolf, all at once, against her chest, and the scrap plates taking its teeth, and the smell of its breath. A barrel going over and rolling down the planks. The man's blade going past her face close enough that she felt the wind of it in her eyelashes.
 
 Then she was standing on the walkway breathing, and it was over, and both of them were down.
 
@@ -88,7 +88,7 @@ She knelt and closed his eyes, because that was a thing you did. Who had taught 
 
 The land went down after that, into a long valley full of trees, and the fog lay in the bottom of it.
 
-She walked along the edge of it until past noon. On her right the trees, green and ordinary, and on her left the blue: the thick, dense, glowing blue that she had looked at from the square every night, red until last night, with dead trees standing up out of it and the great twisted shapes of fungus as big as houses. At one place a house stood right on the edge of it, a big one, timbered black and white, three storeys and a slate roof, with a stone wall round its garden and the fog lapping at the bottom of the wall. Somebody had built it to look out over the valley. The valley had come up to meet it.
+She walked along the edge of it until past noon. On her right were the trees, green and ordinary. On her left was the fog she had looked at from the square every night, thick and glowing, red until last night and blue now. Dead trees stood in it, and great twisted shapes of fungus as big as houses. At one place a house stood right on the edge of it, a big one, timbered black and white, three storeys and a slate roof, with a stone wall round its garden and the fog lapping at the bottom of the wall. Somebody had built it to look out over the valley. The valley had come up to meet it.
 
 Further on, another camp, older still, with a cart standing empty in the grass. Nobody. She did not go in.
 
@@ -104,7 +104,7 @@ It was the same make as the other. Dark, taller than three men, one corner broke
 
 There was no one lying against this one. She had been afraid there would be. There was only a flat stone at the foot of the platform, and under the stone, folded, a sheet of paper, gone brown at the edges.
 
-Whoever wrote this one had been very much alive: the note was brisk, and annoyed, and in a small upright hand. The writer had studied the stones. They had a proper system of writing, she was sure of it now: some signs for words and some for sounds, and some that came again and again, as if the stones were all saying the same thing, or as if whoever wrote them had not had very many words. *As per usual,* she had written, *I cannot decipher the language. I am disappointed but not surprised.* Loraine Crim. Yearwake, five hundred and five.
+Whoever wrote this one had been very much alive: the note was brisk, and annoyed, and in a small upright hand. The writer had studied the stones, and was sure now that they had a proper system of writing: some signs stood for words and some for sounds. Some came again and again, so often that either the stones all said the same thing, or whoever wrote them had not had many words. *As per usual,* she had written, *I cannot decipher the language. I am disappointed but not surprised.* Loraine Crim. Yearwake, five hundred and five.
 
 A laugh came out of her before she could stop it, short, in the quiet meadow, and she put her hand over her mouth.
 
@@ -142,7 +142,7 @@ The last sign went out, and the stone was dark, and the meadow was very quiet.
 
 Then the cold points came.
 
-It was like the night at the first stone: behind her eyes, the land folding open. But that night the points had been warm, and these were not. These were cold. Here and there across the land she could feel, down in the ground, under the blue, the same cold as the count in her chest. Places where something was rooted, deep, and fed, and breathed. One to the north and east of where she stood. Two across the valley. One far off in the south. Others, further. She could point to every one.
+It was the night at the first stone again: behind her eyes, the land folding open. But that night the points had been warm, and these were not. These were cold. Here and there across the land she could feel, down in the ground, under the blue, the same cold as the count in her chest. Places where something was rooted, deep, and fed, and breathed. One to the north and east of where she stood. Two across the valley. One far off in the south. Others, further. She could point to every one.
 
 And one, near home, that had gone quiet, like a coal that has gone out.
 
@@ -180,9 +180,9 @@ The Flame said nothing. But it did not say no.
 
 She slept that night at the queen's camp, because it was on the way home, and because she wanted to.
 
-She went back the way she had come, along the edge of the fog, with the afternoon going. At the palisade she did not go through the gate. She took the long way round, up the loose scree, on her hands as much as her feet, and did not look down at the walkway. It cost her the rest of the daylight, nearly. She came to the queen's camp as the sun went down.
+She went back the way she had come, along the edge of the fog, with the afternoon going. At the palisade she did not go through the gate. She took the long way round, up the loose stones, on her hands as much as her feet, and did not look down at the walkway. It cost her the rest of the daylight, nearly. She came to the queen's camp as the sun went down.
 
-She would sleep in the big tent, on the queen's bed, with the flap tied shut. But first she sat on an upturned crate outside it, with the banner over her head and the axe across her knees, facing the slope, and watched.
+She would sleep in the big tent, on the queen's bed, with the flap tied shut. But first she sat on an upturned crate outside it, with the axe across her knees, facing the slope, and watched.
 
 The sky went the colours the book had named. Fewer of them, and paler than the painting, but there was violet at the top, going down through rose, and a long band of orange under that, and right at the bottom, along the black line of the hills, for a moment only, gold. The Pillars the queen had written of lay somewhere behind her, in the east. This was the side of them she had come back to.
 

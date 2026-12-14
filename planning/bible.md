@@ -130,8 +130,8 @@ The novel's past chapters run in this order. Chapter numbers are filled in once 
 | 505 | First Drak shape seen off the Veilwater lighthouse. | C |
 | 506 | The elder Ancients raise their city into the clouds. Midyear: Balthazar gives up hope (*Never Enough*). Emily's fields turn to sand. Yearfall: Jezmina's caravan gathers at Brittlebush. | C |
 | 507 | *Metamorphism*: the young Ancients talk to Balthazar. Drak wave hits the Veilwater coast (39th Yearfall). Helên arrives at Rookmore. | C |
-| 508 | Igni survives. Oswald enters the vessel. The caravan splits; Cyrus leads the northern half. Helên and Salim. Loraine at Eldermere Dam. Lupa in Raven's Keep. | C |
-| 509 | Cyrus finds the capital still smoking blue and goes in; his ring is later found in the creature's maw. Jezmina back in the Springlands, the sunset gone grey. Loraine breaks the obelisk code ("Two Tribes, Two Flames"). | C |
+| 508 | Igni survives. Oswald enters the vessel. The caravan splits; Cyrus leads the northern half. Yearwake: Jezmina back in the Springlands, Longkeep in sight, the sunset gone grey (*An Old Sight, Rediscovered*; Ch. 7). Helên and Salim. Loraine at Eldermere Dam. Lupa in Raven's Keep. | C |
+| 509 | Cyrus finds the capital still smoking blue and goes in; his ring is later found in the creature's maw. Loraine breaks the obelisk code ("Two Tribes, Two Flames"). | C |
 | 510 | Jezmina and the Ancients place vessels in the Blackmire and send the signal. Valory enters her vessel. Jezmina crosses the Veilwater; she will not leave vessels there. Her note: "I believe in you, Flameborn." | C |
 | Undated, after 505 | The ascent of Cinder's Cradle stalls halfway. Vorgoth breaks the gate; the first Ancient in centuries dies by the blade; the Ancients go into the Mother Flame as fuel. | C |
 | 512, Day One of Midyear | An Ancient enters the chamber with Arkwright's best warriors. **Ada goes in.** | C/N |
