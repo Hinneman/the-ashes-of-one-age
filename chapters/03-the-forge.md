@@ -18,7 +18,7 @@ He considered the roof a while longer. "Up and dry," he allowed, "is a start." T
 
 In the morning it turned out there had been a smithy in the village. It stood at the end of the lane: three walls of fitted stone, the roof long gone, the floor planks rotted through to the flagstones. Against the back wall was an anvil, a big one, all iron, its horn pointed at the door, long enough for a man to lie on. A man lay on it. What was left of him lay on his back along the iron, the bones of one arm hanging over the edge, and beside the anvil stood an iron bucket, waiting for work.
 
-Oswald stood in the doorway for a long time.
+Oswald stopped in the doorway and did not go in.
 
 "Ancients help me," he said, very quietly.
 
@@ -60,7 +60,7 @@ Once, straightening with a limb in her arms, she looked down into the valley. On
 
 The light went while they were on the last load.
 
-It went fast, as it does under trees. Oswald had wanted one more limb, and not for the kiln: a grey one, off a dead tree at the edge of the fog, the same grey wood as her branch. "Handles," he said, and would say no more. She had leaned her branch against the trunk and had a foot braced beside it and both hands on the limb, wrenching it free, when she smelled them: copper, and the spoiled sweetness under it, out here in the clean air where it had no business being.
+It went fast, as it does under trees. Oswald had wanted one more limb, and not for the kiln: a grey one, off a dead tree at the edge of the fog, the same grey wood as her branch. "Handles," he said, and would say no more. She had leaned her branch against the trunk and had a foot braced beside it and both hands on the limb, wrenching it free, when she smelled them: the smell of the fog, out here in the clean air where it had no business being.
 
 Down in the valley the blue had brightened as the sky went dark, but the things she smelled were not in it. They were out on the open slope, already among the lowest trees, a stone's throw off: four shapes, low and long-armed, and slow, in no hurry at all, as if the dark were theirs and they had the whole night to spend in it. Out of the fog, in the dusk, they shone. The growth stood up from their heads and shoulders in clusters and glowed the cold blue of the fog, so that they carried their own light with them. The blade in the first one's hand glowed with it too. Their eyes were already on the two of them.
 
@@ -72,11 +72,11 @@ Then it was the branch and the dusk and the scrape of feet in the grass, and the
 
 *Up,* said the Flame. *To the light.*
 
-They went up. She went backwards, the branch held out in front of her and the grey limb dragging from her other hand, snatched up again without her deciding to; Oswald went sideways, a stone in one fist and the grass cord of his load in the other, because he would not leave the wood. The three that were left came after them, not hurrying, keeping a few lengths off, up through the grass toward the houses and the warm glow in the square.
+They went up. She went backwards, the branch held out in front of her and the grey limb dragging from her other hand, snatched up again without her deciding to; Oswald went sideways, a stone in one fist and the grass cord of his load in the other, because he would not leave the wood. The three that were left came after them, keeping a few lengths off, up through the grass toward the houses and the warm glow in the square.
 
 At the edge of the glow they stopped.
 
-Not as a dog stops at a word. As water stops at a sill. They stood just below the first of the houses, where the altar's light thinned out into the dusk, and their eyes swung from her to the altar and back, and they came no further. One put a hand out, long-fingered, into the light, and drew it back. After a while they turned and went down the slope again, without hurry, and the dark took them. Down among the trees, where the fourth had come apart, there was only the little heap of rags in the grass.
+They stopped as water stops at a sill. They stood just below the first of the houses, where the altar's light thinned out into the dusk, and their eyes swung from her to the altar and back, and they came no further. One put a hand out, long-fingered, into the light, and drew it back. After a while they turned and went down the slope again, and the dark took them. Down among the trees, where the fourth had come apart, there was only the little heap of rags in the grass.
 
 *Where we burn,* said the Flame, *they come not.*
 
@@ -138,7 +138,7 @@ The forge took more. Stone again: a hearth of fieldstone at waist height under t
 
 She worked the bellows. He worked the scrap. By the third heat her arms had the rhythm before he called for it, and he stopped calling. The hammer went up and came down, up and down, a sound like a heartbeat that had decided to be heard, and the yellow metal moved under it into the shape he was giving it. Sparks went up past the edge of the roof into the dark and did not come down.
 
-By midnight there was an axe: a felling axe, the head heavy and plain and very sharp, on a haft cut from the grey branch she had carried out of the Shroud. Oswald had turned that over in his hands too, frowning. "Hard as horn," he had said. "Won't rot, I'll wager. Wish I didn't know why." Beside it lay a pick, narrow in the head and plain as the axe, on a haft of the grey limb from the fog's edge. "For stone," Oswald said, "and for whatever's in the stone. A smith who has to beg for his metal is no smith." By dawn there was something else.
+By midnight there was an axe: a felling axe, the head heavy and plain and very sharp, on a haft cut from the grey branch she had carried out of the Shroud. Oswald had weighed that in his hands too, frowning. "Hard as horn," he had said. "Won't rot, I'll wager. Wish I didn't know why." Beside it lay a pick, narrow in the head and plain as the axe, on a haft of the grey limb from the fog's edge. "For stone," Oswald said, "and for whatever's in the stone. A smith who has to beg for his metal is no smith." By dawn there was something else.
 
 He held it out to her across the anvil, hilt first.
 
@@ -149,6 +149,8 @@ A man in a breastplate gone green at the rivets, sitting with his face to the do
 "It's yours, kid," Oswald said. "Don't make me regret it."
 
 Her hand closed on the grip. It fit. It was hers. Nobody was using it but her.
+
+Her branch lay on the bench beside the anvil, or what was left of it: the haft of the felling axe now. It had been good for holding a thing off, for knocking it down and buying a moment. A wolf she hit with it had rolled over and come up shaking its head. She turned the sword so the bright edge caught the forge light. Whatever she hit with this would not get up shaking its head.
 
 ---
 
@@ -172,10 +174,10 @@ The bucket came up full and swinging, and she set it on the rim. "Is it far?"
 
 That was the nearest thing to a joke it had ever made. She looked at the bucket for a while, in case it had been an accident.
 
-"A stone," Oswald said, when she told him. He was at the anvil already, working on nothing she could name. "My gran had a word for those. Not a kind one." The hammer came down. "Go on, then. You've a sword now; may as well walk it somewhere. Bring it back sharp. And if the stone's got anything to say about where a man can get decent iron in this country, you write it down."
+"A stone," Oswald said, when she told him. He was at the anvil already, working on nothing she could name. "Go on, then. You've a sword now; may as well walk it somewhere. Bring it back sharp. And if the stone's got anything to say about where a man can get decent iron in this country, you write it down."
 
 "I've nothing to write on."
 
-"Then remember it." Up, and down. "You're good at that. Some things."
+"Then remember it. You're good at that. Some things."
 
 She took the cold half of a hophare and the jacket and went down the lane, and at the last house she looked back. He had not looked up. The hammer went on, up and down, and followed her a long way down the slope, until the wind took it.

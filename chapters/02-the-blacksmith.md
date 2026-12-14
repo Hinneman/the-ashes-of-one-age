@@ -40,7 +40,7 @@ Then there was no road behind her at all. Her heel came down in cold.
 
 One more step back, and another, and the blue closed around her. Some part of her had hoped it would be a wall to them. It was not. The lead wolf came on into the blue after her without a pause, and the other two came with it.
 
-Her back met a dead tree. Her hand found a branch hanging off it, grey and dry and as long as her arm, and tore it free. It was lighter than it should have been, and harder, more like horn than wood. When the lead wolf came in low for her legs she brought the branch round two-handed and felt it land, and the wolf yelped and rolled and came up shaking its head. Another she caught across the muzzle. Then the three of them stood off a few lengths away in the blue, panting, and looked at her, and at the branch, and at one another, and decided she was more trouble than she was worth. They went back the way they had come, not hurrying, and the fog took them.
+Her back met a dead tree. Her hand found a branch hanging off it, grey and dry and as long as her arm, and tore it free. It was lighter than it should have been, and harder, more like horn than wood. When the lead wolf came in low for her legs she brought the branch round two-handed and felt it land, and the wolf yelped and rolled and came up shaking its head. Another she caught across the muzzle. Then the three of them stood off a few lengths away in the blue, panting, and looked at her, and at the branch, and at one another, and decided she was more trouble than she was worth. They went back the way they had come, and the fog took them.
 
 Her hands were shaking. The branch was not. She kept it.
 
@@ -90,7 +90,7 @@ The heat surged back into the space the cold had left, the way water fills a foo
 
 *Well done,* said the Flame, gentler. *We are past it.*
 
-On her knees, she waited until breathing no longer took thought. Then she got up and looked back. The blue fog lay in its valley unchanged, glowing and peaceful, the dead trees standing up out of it, and through it, faint and warm, ran a dotted line of orange lights, from the far slope to the foot of the bank below her. Nothing came up out of the blue after her.
+On her knees, she waited until breathing no longer took thought. Then she got up and looked back. The blue fog lay in its valley unchanged, glowing and peaceful, and through it, faint and warm, ran a dotted line of orange lights, from the far slope to the foot of the bank below her. Nothing came up out of the blue after her.
 
 "They didn't follow."
 

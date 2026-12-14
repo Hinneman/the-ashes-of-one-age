@@ -112,7 +112,7 @@ It went out all at once and left dark stone behind it. The Flame went on, in tha
 
 *Turning to dust,* said the Flame, *as we turn to fire.* And something about an endless cycle, and ruin.
 
-Then the last of the signs went out, and the stone was only a stone, dark and cracked and taller than two men, with the afternoon light lying round it.
+Then the last of the signs went out, and the stone was only a stone again, with the afternoon light lying round it.
 
 She stood where she was for a while.
 
@@ -130,7 +130,7 @@ The heat in her chest went still. It had been asked a question it did not expect
 
 *It is what was written,* it said finally.
 
-That was not an answer, and it knew it was not, and she let it go, because something else was happening.
+She let it go, because something else was happening.
 
 It began behind her eyes as an ache, and became a picture, and then something closer than a picture, like knowing where her own hands were in the dark. The land was in her: this side of it, the valleys she had walked and the ones she had not, folded and laid out. And in the land, here and there, there were points of warmth.
 

@@ -12,12 +12,17 @@ An unofficial fan-fiction novel based on the game Enshrouded (Keen Games), writt
 | Premise and theme | [planning/premise.md](planning/premise.md) |
 | The game's lore, retold | [source/chronicle-of-embervale.md](source/chronicle-of-embervale.md) (large; search it, don't read it whole) |
 | User's screenshots from the game | `reference/images/` (git-ignored, local only) |
-| Text extracted from the game files: quests, lore notes, dialogue, item descriptions | `reference/` (git-ignored, local only; [reference/README.md](reference/README.md) lists the files; search them, don't read them whole) |
+| Game text: quests, lore notes, dialogue, item descriptions | `reference/` (git-ignored, local only; [reference/README.md](reference/README.md) lists the files; search them, don't read them whole) |
 | The novel | `chapters/`, one file per chapter |
 
 ## Working rules
 
-- **Game facts:** search the extracted game text in `reference/` first, then the wiki (enshrouded.wiki.gg), instead of guessing. When neither says (colours, looks, how something moves or behaves), ask the user before writing it; don't invent it and flag it afterwards. The user checks in the game. Only what is clearly the novel's own ([N] in the bible) is invented. The user's screenshots outrank both.
+- **Game facts:** don't guess; look them up in this order:
+  1. The game text in `reference/`, for all text.
+  2. enshrouded.gamevault.in, for looks. It has renders of every creature from the game's own models (`/wiki/creatures/{slug}`), the game's item icons, and a 3D map with lore-note pins and location pages (`/wiki/locations/{slug}`). Its quest and lore text is the same as ours, but it doesn't name a game version.
+  3. The wiki (enshrouded.wiki.gg).
+
+  When none of them says (colours, looks, how something moves or behaves, what a place is like inside), ask the user before writing it; don't invent it and flag it afterwards. The user checks in the game. Only what is clearly the novel's own ([N] in the bible) is invented. The user's screenshots outrank all of these.
 - **Never commit or quote at length anything from `reference/`:** it is Keen Games' copyrighted text, and the repository is public.
 - **Planning stays in step with the text:** when a chapter changes something the bible or outline describes, update them in the same round.
 - **After a round of fixes,** do a continuity read; patched prose drifts.
