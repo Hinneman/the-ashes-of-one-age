@@ -20,7 +20,15 @@ PEACEFUL ACRES.
 
 She turned her head to read it right way up, and then looked round at the yard, and the barrels, and the door hanging off one hinge, and thought that whoever had burnt the letters had been either very hopeful or very good at signs.
 
-The house was empty. She had known it would be, and went in anyway, and stood in the kitchen among the fallen plaster while her eyes went round the walls on their own, low down, at about the height of a child, looking for something. They did not find it. There were no notches on this doorframe. She went out again without knowing what she had been looking for, and did not ask.
+There was nobody in the house. She had known there would not be, and went in anyway, and in the dark at the back of the kitchen something stopped scratching.
+
+Two of them, out from under the table and straight at her. She knew the kind now, from the farmhouse on the high ground: the thin grey-brown fur, the yellow eyes, the way they came on head first and never once thought of running. This time she had a sword.
+
+The first she met with the point, and that was all it took. The second went past the blade and got her ankle, two yellow teeth and not much behind them, and she shook it off against the doorframe and cut it as it came again. Then the kitchen was quiet.
+
+She wiped the blade on a rag of curtain. Her sword's first blood, and it was rat. Oswald would have something to say about that.
+
+Light came down through a hole in the roof onto the table. She stood in the kitchen among the fallen plaster while her eyes went round the walls on their own, low down, at about the height of a child, looking for something. They did not find it. There were no notches on this doorframe. She went out again without knowing what she had been looking for, and did not ask.
 
 ---
 
@@ -64,7 +72,7 @@ It was a mad thought, and it stayed with her all the way back along the cliff an
 
 ---
 
-The wood was all old trees, wide apart, with grass between them and the light coming down in long slants, gold and dusty. The afternoon was going. The clearing opened in front of her without warning, and the stone was in it.
+The wood was all old trees, wide apart, with grass between them and the light coming down in long slants, gold and dusty. It was past noon. The clearing opened in front of her without warning, and the stone was in it.
 
 It was taller than two men, and dark, almost black, a single slab with one corner broken away at the top and a crack running down its face like a vein. It stood on a stone platform gone green with ivy, a step up from the grass, and at its foot the makers had set bronze: an arched plate against the base of the slab, like a door that was never meant to open; round plates laid flat on the platform beside it, overlapping, like coins dropped from a giant's purse; a bronze urn with its lid still on. The same bronze, the same loops and curves, as the bands on the walls of her vault. She knew the work before she knew the stone.
 
@@ -104,7 +112,7 @@ It went out all at once, like a coal dropped on a wet hearth, and left dark ston
 
 *Turning to dust,* said the Flame, *as we turn to fire.* And something about an endless cycle, and ruin.
 
-Then the last of the signs went out, and the stone was only a stone, dark and cracked and taller than two men, with the evening coming down round it.
+Then the last of the signs went out, and the stone was only a stone, dark and cracked and taller than two men, with the afternoon light lying round it.
 
 She stood where she was for a while.
 
@@ -132,11 +140,11 @@ One to the north, high up, among rocks. Two to the west, beyond the wood, close 
 
 She turned slowly where she stood, and found that she could point to each one. Her finger went round like a child's counting, north and west and west and far south, and each time the warmth sat exactly where it said. Not one of them had she ever been to. She knew them as surely as she knew where the winch handle was.
 
-Somebody had given her that, unasked. Standing in the dark clearing with her arm out, she found that she did not mind.
+Somebody had given her that, unasked. Standing in the clearing with her arm out, she found that she did not mind.
 
 ---
 
-The light was nearly gone. There would be no walking home tonight; not along cliffs, and not past the camp, and not with the things that walked at night walking. She would sleep here, with the stone at her back and the sword across her knees, the way a guard had once sat with his face to a doorway.
+The sun had swung round to the west and was leaning toward the trees. If she started soon she would be home by dusk: back up the steps, along the cliff, past the camp. She meant to be inside the altar's glow before the Fell came up out of the fog.
 
 First there was the matter of the boots.
 
@@ -144,20 +152,24 @@ He had been wearing them. She had seen them under the ivy as she knelt for the b
 
 She sat back on her heels and thought about the guard at the doorway, and his sword, and how she had straightened it across his knees and left it. *He was still using it.*
 
-Vettel was not using his boots. He had walked them as far as they would go for him, here, to the stone that would not speak to him, and there was nowhere further for him to walk. And her feet were cut, and bleeding a little at the heel, and it was a long day home.
+Vettel was not using his boots. He had walked them as far as they would go for him, here, to the stone that would not speak to him, and there was nowhere further for him to walk. And her feet were cut, and bleeding a little at the heel, and it was a long way home.
 
 "I'm sorry," she said, and did not know if it was for the boots or for the stone.
 
 They came off him easier than she wanted. Her feet went into them with a stiffness that would ease, and she stood and walked a few steps across the clearing and back, and the ground under her stopped being an enemy. She laced them crossways up the shin. Her hands knew how.
 
-Then she gathered stones from the edge of the clearing, as many as she could carry in the dark, and laid them over him one by one, as her hands had laid the stones of the altar. It took a long time. When she had finished there was a low cairn along the foot of the platform, and the book under the top stone where the rain would not get at it, and the dark slab standing over all of it.
+Then she gathered stones from the edge of the clearing, as many as she could carry, and laid them over him one by one, as her hands had laid the stones of the altar. It took longer than she could spare. When she had finished there was a low cairn along the foot of the platform, and the book under the top stone where the rain would not get at it, and the dark slab standing over all of it.
 
 "It was read," she said to the cairn. "Not to you. But somebody read it. I thought you'd want to know."
 
-She sat down with her back against the cold slab and the sword across her knees, facing the trees.
+Then she went.
 
-The dark came down. Owls started up somewhere in the wood. Far off, very far, something that was not an owl called once, and did not call again. The Flame was quiet. And behind her eyes, steady, the points of warmth sat where they had been put: north, and west and west, and far south, and the faint ones at the edge.
+The steps were worse going up than coming down, and the boots better than she had any right to expect. She did not stop at the lookout. The camp, when she came to it, was louder than in the morning, the fire built up for the night, and nobody at the gate turned a head. She went past at the same pace as before and did not count the stakes.
 
-And one more, back the way she had come, low down at the foot of a cliff. Small and steady and orange, with a well beside it, and a forge going under a crooked roof.
+The sun went down behind her while she was still on the cliff track. Far off to the right, in the bottoms, the fog began to shine. She lengthened her stride.
 
-That one, nobody had needed to show her. She fell asleep with her face toward it.
+The Flame was quiet. But behind her eyes, steady, the points of warmth sat where they had been put: north, and west and west, and far south, and the faint ones at the edge.
+
+And one more, ahead of her now, low down at the foot of a cliff. Small and steady and orange, with a well beside it, and a forge going under a crooked roof.
+
+That one, nobody had needed to show her. She walked toward it.

@@ -1,6 +1,6 @@
 # 5. The Root
 
-*The Springlands. The thirteenth day.*
+*The Springlands. The twelfth day.*
 
 The hammer reached her before the village did.
 

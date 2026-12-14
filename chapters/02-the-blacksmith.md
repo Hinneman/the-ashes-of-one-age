@@ -8,13 +8,13 @@ Morning came grey and wet, and the Flame was already talking.
 
 Her neck had set stiff from sleeping against the well. The altar in the square glowed exactly as it had at midnight, neither brighter nor lower. The cookfire beside it was grey ash. A cold hophare leg for breakfast. Water from the well, cold enough to ache. Then east.
 
-The broken road ran east along the lip of the valley for a mile, and then turned and went down. Below, the valley narrowed to a gorge, long and steep-sided, and the gorge was full of blue.
+The broken road ran east along the edge of the valley for a mile, and then turned and went down. Below, the valley narrowed to a gorge, long and steep-sided, and the gorge was full of blue.
 
-Not a tongue of it, like the gully below the village. A whole gorge's worth. It filled the low ground from one wall to the other, a fog lying thick and still and faintly glowing, and the tops of dead trees stood up out of it, grey and bare. The path she wanted went straight through.
+It filled the low ground from one wall to the other, a fog lying thick and still and faintly glowing, and the tops of dead trees stood up out of it, grey and bare. The path she wanted went straight through.
 
 "Is there a way round?"
 
-*There is a way round,* said the Flame. *It is three days long.*
+*There is a way round,* said the Flame. *It is a day long.*
 
 She stood at the edge. Close up, the blue was not one colour but many: violet in the deep parts, almost white where it thinned over a ridge of stone, and in places a clear, cold turquoise, the colour of the inside of a shell. It was, there was no other word for it, lovely. Whoever had named it the Shroud had been standing too far away.
 
@@ -24,7 +24,7 @@ She stood at the edge. Close up, the blue was not one colour but many: violet in
 
 The Flame did not answer that. It was the first question it had refused outright, as opposed to answering sideways, and the refusal said more than an answer would have.
 
-Three days. A long time to go round, and nothing to eat but what could be snared on the way. Then again, nobody had said the vault would still be there in three days, or the man in it. Weighing it took a while.
+A day. A long way round, and nothing to eat on it but what could be snared. Then again, nobody had said the vault would still be there tomorrow, or the man in it. Weighing it took a while.
 
 The wolves took the weighing away.
 
@@ -48,7 +48,7 @@ Her hands were shaking. The branch was not. She kept it.
 
 With the wolves gone there was time to feel it. It was like walking into cold water, except that the water was in the chest.
 
-The breaths she had taken while fighting had gone unnoticed. Now they tasted of copper, and under the copper was a sweetness, the spoiled smell from the gully, and the cold had settled in her chest right next to the heat, pressed up against it. The heat pushed. The cold leaned back. Neither gave.
+The breaths she had taken while fighting had gone unnoticed. Now they tasted of copper, and under the copper was a sweetness, the spoiled smell from below the village, and the cold had settled in her chest right next to the heat, pressed up against it. The heat pushed. The cold leaned back. Neither gave.
 
 Sound went strange. Her bare feet on the old road made almost no noise; the blue soaked it up. Somewhere off to the left, water dripped, slow and regular, and every drip seemed to come from a slightly different place.
 
@@ -200,7 +200,7 @@ He didn't say anything. She had expected him to: to swear, or ask questions, or 
 
 "Right," he said at last. "Right. Well. The coals won't wait."
 
-They went home the long way, by the high ground, around the valley and the Scavenger hollow both. It took three days, as the Flame had said it would, with two cold nights under hedges, taking turns to watch, and nothing to eat but what she could snare, and he talked for most of them. She was glad of it. About the road, which had been better. About the weather, which had been better. About the price of charcoal in the capital, which had been a disgrace, but at least there had been charcoal. About Pikemead's Reach, where he'd grown up, with the harbour lights at night and the noise of the forges in the Smithy Row, and how you'd never believe a city could go quiet.
+They went home the long way, by the high ground, around the valley and the Scavenger hollow both. It took them into the next evening, with one night in a farmhouse on the way, and nothing to eat but what she could snare, and he talked nearly the whole way. She was glad of it. About the road, which had been better. About the weather, which had been better. About the price of charcoal in the capital, which had been a disgrace, but at least there had been charcoal. About Pikemead's Reach, where he'd grown up, with the harbour lights at night and the noise of the forges in the Smithy Row, and how you'd never believe a city could go quiet.
 
 "You've been there?"
 
@@ -210,7 +210,17 @@ He gave her a sideways look, and didn't ask anything else about it. She was grat
 
 He mentioned a daughter, once. Only once, and only in passing, in the middle of a complaint about tempering. "Taught my girl that trick," he said, "she was eight, she —" and then stopped, and walked on, and talked about something else. She didn't ask about that either. It was restful.
 
-On the second evening she brought a hophare back to the hedge they were sheltering under, and he looked at it without love.
+Toward evening they came on the farmhouse, standing on its own on the high ground: stone below and timber above, the roof holed at one end where the rafters had gone, the door shut. Oswald put his shoulder to it. Something inside heard him.
+
+Three of them came out of the dark at the back, straight at the doorway, all at once. Rats, but the size of small cats, their grey-brown fur gone so thin that pink skin showed through at the shoulders, their eyes bulging, yellow and shot with red. They did not circle, as the wolves had. They came on as if nothing in the world could hurt them.
+
+She had the branch. The first she knocked against the wall, and it did not get up. The second got its teeth into Oswald's boot, and he kicked it the length of the room and told it what he thought of it while it came back, and she finished it. The third went for her bare foot, and she stood on it. It was not how she would have chosen to do it. It worked.
+
+Oswald looked down at them. "A roof, and rats under it," he said. "That's a house, kid. That's how you know."
+
+There were two beds at the dry end, under the part of the roof that had held, the frames whole and the straw in them gone to dust. They pushed a cupboard across the door. Oswald lay down on one of the beds, and it held him, which surprised them both.
+
+She brought a hophare back from the slope behind the house, and he looked at it without love.
 
 "Hophare," he said. "Again."
 
@@ -218,7 +228,7 @@ On the second evening she brought a hophare back to the hedge they were shelteri
 
 "I'm a blacksmith. I *make* the snare. Somebody else catches things in it." He ate it anyway, all of it, and sucked the bones, and then sat looking at them as if they had let him down personally.
 
-On the last morning she showed him the patch on her jacket, the darker square over the heart.
+In the morning she showed him the patch on her jacket, the darker square over the heart.
 
 "What was here?"
 
@@ -230,7 +240,7 @@ He bent and peered at it, close, a smith checking a seam. "Badge. Sewn on proper
 
 There were no soldiers. She put her thumb over the patch and walked on.
 
-When they came up the last slope at dusk on the third day and he saw the village under its cliff, and the square, and the steady glow in its ring of stone, he stopped.
+When they came up the last slope at dusk the next day and he saw the village under its cliff, and the square, and the steady glow in its ring of stone, he stopped.
 
 "That's it?"
 
@@ -240,5 +250,5 @@ When they came up the last slope at dusk on the third day and he saw the village
 
 "Well, I'm not working in the open," he said. "I won't forge a blade in the rain, and I won't sleep in it either. Find me a roof, kid. A roof first. Then we'll talk about swords."
 
-That night she took the first watch, on the rim of the well, with the grey branch across her knees. Down in the gully below the village the blue lay faintly shining. Once, late, something in it stood up and looked at the glow of the square, and after a while sat down again.
+That night she took the first watch, on the rim of the well, with the grey branch across her knees. Down in the valley below the village the blue lay faintly shining. Once, late, something in it stood up and looked at the glow of the square, and after a while sat down again.
 

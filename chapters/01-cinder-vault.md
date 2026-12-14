@@ -112,7 +112,7 @@ So she went. The voice had said to, but that was not all of it: it was the next 
 
 The village was farther than it looked.
 
-The path down from the vault went back and forth across the face of the cliff in steps cut into the rock, and then gave out onto a slope gone to grass. The grass grew shorter where feet had once worn it, and her feet kept to the line. Halfway down, the slope dipped toward the valley, and there the blue lay close: a long tongue of it reaching up a gully, not moving. Near its edge the air turned cold in the mouth and tasted of copper and something under the copper, sweetish and spoiled.
+The path down from the vault went back and forth across the face of the cliff in steps cut into the rock, and then gave out onto a slope gone to grass. The grass grew shorter where feet had once worn it, and her feet kept to the line. Halfway down, the slope dipped toward the valley, and there the blue lay close, filling the valley below, not moving. Near its edge the air turned cold in the mouth and tasted of copper and something under the copper, sweetish and spoiled.
 
 *Not yet,* said the Flame. *Go round.*
 
@@ -154,7 +154,7 @@ And something went out of her with it. Her legs were as steady as ever. What wen
 
 *It is well,* said the Flame, and its voice came from the stone now as well as from her chest, both at once, the same voice in two places. *Here is our first fire in a fallen land. Where it burns, the dark shall not come.*
 
-The blue in the gully below lay exactly where it had lain before. It hadn't moved closer. Whether it had moved away was hard to tell. She chose to think so.
+The blue in the valley below lay exactly where it had lain before. It hadn't moved closer. Whether it had moved away was hard to tell. She chose to think so.
 
 ---
 

@@ -1,10 +1,10 @@
 # 3. The Forge
 
-*The Springlands. The sixth day.*
+*The Springlands. The fourth day.*
 
-The roof took two days.
+The roof took three days.
 
-The houses' own beams had fallen in, but most of them had fallen whole, and the oak was sound under the rot. They dragged them out one by one, Oswald taking the heavy end of each because, he said, she would only do her back in, and telling her the whole time that she was doing it wrong. She did it his way. Then, whenever he stopped to get his breath, she did it her way, which was faster. They raised a lean-to against the north side of the square, using the back wall of a house that had lost its front, roofed it with slates from the ruins and turves from the slope, and by the evening of the second day there was a dry corner, three walls and a roof, with the altar's glow reaching in through the open side. At the back of it went a bed of bracken and old sacking, and Oswald lay down on it at once, boots and all, to see if it would do. It would do.
+The houses' own beams had fallen in, but most of them had fallen whole, and the oak was sound under the rot. They dragged them out one by one, Oswald taking the heavy end of each because, he said, she would only do her back in, and telling her the whole time that she was doing it wrong. She did it his way. Then, whenever he stopped to get his breath, she did it her way, which was faster. They raised a lean-to against the north side of the square, using the back wall of a house that had lost its front, roofed it with slates from the ruins and turves from the slope, and by the evening of the third day there was a dry corner, three walls and a roof, with the altar's glow reaching in through the open side. At the back of it went a bed of bracken and old sacking, and Oswald lay down on it at once, boots and all, to see if it would do. It would do.
 
 "That roof's wrong," he said from the bed, looking up at it.
 
@@ -16,7 +16,7 @@ The houses' own beams had fallen in, but most of them had fallen whole, and the 
 
 He considered the roof a while longer. "Up and dry," he allowed, "is a start." Then he was asleep, so fast that she thought for a moment he had died, until he began to snore.
 
-There had been a forge in the village, it turned out, of a sort: a farrier's anvil, small and pitted, set into an oak stump behind a fallen stable, half buried in nettles.
+In the morning it turned out there had been a forge in the village, of a sort: a farrier's anvil, small and pitted and iron from top to foot, behind a fallen stable, half buried in nettles.
 
 "A farrier's anvil," Oswald said, after a silence. "Horseshoes. Ancients help me."
 
@@ -26,7 +26,7 @@ For fire, her eyes went to the altar.
 
 "Not that," Oswald said, before she had finished turning.
 
-He had been watching it on and off for two days, she realised, the way a man watches a dog he hasn't been introduced to. Now he went over, pulled off one long glove, and held his bare hand out to it, the back of it scarred white and shiny from a lifetime close to fire. He held it close, closer than she would have dared, and kept it there.
+He had been watching it on and off for three days, she realised, the way a man watches a dog he hasn't been introduced to. Now he went over, pulled off one long glove, and held his bare hand out to it, the back of it scarred white and shiny from a lifetime close to fire. He held it close, closer than she would have dared, and kept it there.
 
 "That's not right," he said.
 
@@ -42,33 +42,33 @@ He had been watching it on and off for two days, she realised, the way a man wat
 
 He grunted, and something in the grunt was almost a laugh. "Well, whatever it is, it won't move metal. And wood won't do either, not for a forge. Burns too cool and too dirty. Charcoal, kid. We want charcoal, and plenty of it."
 
-So before the forge there was a kiln. They built it at the edge of the square, out of the wind: a dome of fieldstone as tall as she was, daubed over thick and smooth with clay from the slope until no stone showed, with an arched door at the bottom, a slab to close it, and a few small holes pierced near the crown. Into it went the wreck of the village, stood on end as Oswald showed her: roof laths too rotten to build with, broken shutters, the one-legged table from the house with the notches. It filled a third of the dome.
+So before the forge there was a kiln, and the kiln took the next day. They built it at the edge of the square, out of the wind: a dome of fieldstone as tall as she was, daubed over thick and smooth with clay from the slope until no stone showed, with an arched door at the bottom, a slab to close it, and a few small holes pierced near the crown. Into it went the wreck of the village, stood on end as Oswald showed her: roof laths too rotten to build with, broken shutters, the one-legged table from the house with the notches. It filled a third of the dome.
 
 "More," Oswald said, looking in. "Twice that again. Dead wood, mind, and dry. Green wood just sulks."
 
-There was dead wood below the village, where the big trees came down the slope toward the valley: whole limbs brought down by winters nobody had counted, lying grey in the long grass. They spent the afternoon on it. She broke what would break over a rock and dragged what wouldn't. Oswald chose, and refused, and bound the loads with bramble stripped on his knee, and carried them up the slope on his back, two to every one of hers, complaining about each.
+There was dead wood below the village, where the big trees came down the slope toward the valley: whole limbs brought down by winters nobody had counted, lying grey in the long grass. They spent the afternoon on it. She broke what would break over a rock and dragged what wouldn't. Oswald chose, and refused, and bound the loads with long grass twisted into cord on his knee, and carried them up the slope on his back, two to every one of hers, complaining about each.
 
 ---
 
 The light went while they were on the last load.
 
-It went fast, as it does under trees. Oswald had wanted one more limb, and not for the kiln: a grey one, off a dead tree at the lip of the gully, the same grey wood as her branch. "Handles," he said, and would say no more. She had a foot against the trunk and both hands on the limb, wrenching it free, when she smelled them: copper, and the spoiled sweetness under it, out here in the clean air where it had no business being.
+It went fast, as it does under trees. Oswald had wanted one more limb, and not for the kiln: a grey one, off a dead tree at the edge of the fog, the same grey wood as her branch. "Handles," he said, and would say no more. She had a foot against the trunk and both hands on the limb, wrenching it free, when she smelled them: copper, and the spoiled sweetness under it, out here in the clean air where it had no business being.
 
-Down in the gully the blue had brightened as the sky went dark, but they were not in it. They were out on the open slope, already among the lowest trees, a stone's throw off: three shapes, low and long-armed, and slow, in no hurry at all, as if the dark were theirs and they had the whole night to spend in it. Out of the fog, in the dusk, she could see them properly for the first time: the growth stood up from their heads and shoulders in clusters, like ice on a branch, and glowed the cold blue of the fog, so that they carried their own light with them. The blade in the first one's hand glowed with it too. Their eyes were already on the two of them.
+Down in the valley the blue had brightened as the sky went dark, but they were not in it. They were out on the open slope, already among the lowest trees, a stone's throw off: four shapes, low and long-armed, and slow, in no hurry at all, as if the dark were theirs and they had the whole night to spend in it. Out of the fog, in the dusk, she could see them properly for the first time: the growth stood up from their heads and shoulders in clusters, like ice on a branch, and glowed the cold blue of the fog, so that they carried their own light with them. The blade in the first one's hand glowed with it too. Their eyes were already on the two of them.
 
 "Oswald!"
 
-It came out of her as the bark it had been with the wolves. He turned like an old soldier, which she would never have guessed about him; but he had been on his knees over the knot of his load, and he was a heavy man, slow getting up, and the first of them reached him before he was set. He got a forearm under its jaw and held it off, its glowing blade scraping along a fallen limb, and the branch came down across its back hard enough to jar her to the shoulder. It turned on her instead.
+It came out of her as the bark it had been with the wolves. He turned at once; but he had been on his knees over the knot of his load, and he was a heavy man, slow getting up, and the first of them reached him before he was set. He got a forearm under its jaw and held it off, its glowing blade scraping along a fallen limb, and the branch came down across its back hard enough to jar her to the shoulder. It turned on her instead.
 
-Then it was the branch and the dusk and the scrape of feet in the grass, and the trees between her and the other two, and Oswald somewhere roaring words she had never heard put together. A blade opened her sleeve and the skin under it, a line of cold. She swung and felt the branch break something that was not wood. A stone the size of a loaf, from the tumbled field wall at the edge of the trees, went past her head and took one of them full in the face, and it came apart. There was no other word for it. It burst into a cloud of blue light, cold and bright as breath on a winter morning, and the light thinned and drifted off between the trees, and where it had stood there was only a little heap in the grass, rags and rust and the blade gone dull. Not a bone. Oswald came after the stone with another in each hand, and stopped, and stared at the heap.
+Then it was the branch and the dusk and the scrape of feet in the grass, and the trees between her and the other three, and Oswald somewhere roaring words she had never heard put together. A blade opened her sleeve and the skin under it, a line of cold. She swung and felt the branch break something that was not wood. A stone the size of a loaf, from the tumbled field wall at the edge of the trees, went past her head and took one of them full in the face, and it came apart. There was no other word for it. It burst into a cloud of blue light, cold and bright as breath on a winter morning, and the light thinned and drifted off between the trees, and where it had stood there was only a little heap in the grass, rags and rust and the blade gone dull. Not a bone. Oswald came after the stone with another in each hand, and stopped, and stared at the heap.
 
 *Up,* said the Flame. *To the light.*
 
-They went up. She went backwards, the branch held out in front of her and the grey limb dragging from her other hand, snatched up again without her deciding to; Oswald went sideways, a stone in one fist and the rope of his load in the other, because he would not leave the wood, and she would think about that later. The two that were left came after them, not hurrying, keeping a few lengths off, up through the grass toward the houses and the warm glow in the square.
+They went up. She went backwards, the branch held out in front of her and the grey limb dragging from her other hand, snatched up again without her deciding to; Oswald went sideways, a stone in one fist and the grass cord of his load in the other, because he would not leave the wood, and she would think about that later. The three that were left came after them, not hurrying, keeping a few lengths off, up through the grass toward the houses and the warm glow in the square.
 
 At the edge of the glow they stopped.
 
-Not as a dog stops at a word. As water stops at a sill. They stood just below the first of the houses, where the altar's light thinned out into the dusk, and their eyes swung from her to the altar and back, and they came no further. One put a hand out, long-fingered, into the light, and drew it back. After a while they turned and went down the slope again, without hurry, and the dark took them. Down among the trees, where the third had come apart, there was only the little heap of rags in the grass.
+Not as a dog stops at a word. As water stops at a sill. They stood just below the first of the houses, where the altar's light thinned out into the dusk, and their eyes swung from her to the altar and back, and they came no further. One put a hand out, long-fingered, into the light, and drew it back. After a while they turned and went down the slope again, without hurry, and the dark took them. Down among the trees, where the fourth had come apart, there was only the little heap of rags in the grass.
 
 *Where we burn,* said the Flame, *they come not.*
 
@@ -94,7 +94,7 @@ The forge took more. Stone again: a hearth of fieldstone at waist height under t
 
 She worked the bellows. He worked the scrap. The hammer went up and came down, up and down, a sound like a heartbeat that had decided to be heard, and the yellow metal moved under it as if it had always wanted to be the shape he was giving it. Sparks went up past the edge of the roof into the dark and did not come down.
 
-By midnight there was an axe: a felling axe, the head heavy and plain and very sharp, on a haft cut from the grey branch she had carried out of the Shroud. Oswald had turned that over in his hands too, frowning. "Hard as horn," he had said. "Won't rot, I'll wager. Wish I didn't know why." Beside it lay a pick, narrow in the head and plain as the axe, on a haft of the grey limb from the gully's lip. "For stone," Oswald said, "and for whatever's in the stone. A smith who has to beg for his metal is no smith." By dawn there was something else.
+By midnight there was an axe: a felling axe, the head heavy and plain and very sharp, on a haft cut from the grey branch she had carried out of the Shroud. Oswald had turned that over in his hands too, frowning. "Hard as horn," he had said. "Won't rot, I'll wager. Wish I didn't know why." Beside it lay a pick, narrow in the head and plain as the axe, on a haft of the grey limb from the fog's edge. "For stone," Oswald said, "and for whatever's in the stone. A smith who has to beg for his metal is no smith." By dawn there was something else.
 
 He held it out to her across the anvil, hilt first.
 
@@ -110,7 +110,7 @@ Her hand closed on the grip. It fit. It was hers. Nobody was using it but her.
 
 The Flame waited until morning.
 
-She was at the well with the bucket, the sword on her hip because she had not yet worked out where a person put a sword down, when the heat in her chest shifted its weight and spoke.
+She was at the well with the bucket, the sword on her hip in a sheath Oswald had cut from the last of the hophare hide, because she had not yet worked out where a person put a sword down, when the heat in her chest shifted its weight and spoke.
 
 *Flameborn. In the west there standeth a stone, raised by the makers before thy kind had kings. It remembereth. It holdeth a story of fire.*
 
@@ -124,7 +124,7 @@ The winch handle went round under her hand, unasked. "Whose fire?"
 
 The bucket came up full and swinging, and she set it on the rim. "Is it far?"
 
-*A long day. Less, for one who doth not stop to count the walls.*
+*Half a day. Less, for one who doth not stop to count the walls.*
 
 That was the nearest thing to a joke it had ever made. She looked at the bucket for a while, in case it had been an accident.
 

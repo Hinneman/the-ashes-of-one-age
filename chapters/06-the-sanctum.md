@@ -28,7 +28,7 @@ The bucket went down on the rim. Across the square the altar burned as it always
 
 *There are sparks yet in the land. In the places where our kin kept the fire, some of it was kept so well that it burneth still, and in it, sparks. Bring us one.*
 
-She did not have to ask where. West, past the last house and the end of the lane and the long fall of the cliffs, they were there behind her eyes as they had been since the night at the stone: the warm points, small and old and steady. Two of them in the west, beyond the wood, close together.
+She did not have to ask where. West, past the last house and the end of the lane and the long fall of the cliffs, they were there behind her eyes as they had been since the afternoon at the stone: the warm points, small and old and steady. Two of them in the west, beyond the wood, close together.
 
 *Thou knowest them,* said the Flame, and it sounded, if anything, pleased.
 
