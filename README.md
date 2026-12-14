@@ -12,6 +12,16 @@ Present-day chapters follow her. Between them, past chapters follow the people w
 
 Planning is done; drafting has begun. Chapters 1 to 7 are written and have been revised against the game; chapter 5 is the first Elixir Well, chapter 6 the first Flame Sanctum, chapter 7 the second obelisk. The novel reads like playing an RPG without the interface: the Flameborn levels like a melee character, felt in her body, never shown as numbers.
 
+## The experiment
+
+This is an experiment: how creative can I be, as a non-writer, writing a novel with a given background story and its lore, using Claude? I want to drive the narrative based on the player's experience, but give the novel a personal touch beyond the content of the game.
+
+Findings so far:
+
+It has been challenging. The first chapters felt good and well written. After reading the chapters again and again, I found repetitive patterns, hallucinated content and hard-to-read wording, which I have tried to "fix" with checklists and guardrails the AI needs to follow, as well as with Claude skills for reviewing existing and new content.
+
+After numerous iterations (check the git history), I found the chapters to work quite well: the lore intact, the wording as I wanted it… (WIP)
+
 ## Contents
 
 | Path | What it is |
