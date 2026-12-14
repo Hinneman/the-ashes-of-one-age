@@ -266,9 +266,9 @@ Behind her, the hammer did not start. Oswald was sitting by the pot, not eating,
 
 ---
 
-Later, lying on her back under the lean-to with the altar's new pink glow coming in at the open side, she turned her head and looked north-east, past the hills where the well lay, to where the land went down into the dark and the fog lay thickest. She had looked at it every night she had slept here. Every night it had been a wall: blue, dense, the kind of blue that pushed back when you so much as thought of walking into it.
+Later, lying on her back under the lean-to with the altar's new pink glow coming in at the open side, she turned her head and looked north-east, past the hills where the well lay, to where the land went down into the dark and the fog lay thickest. She had looked at it every night she had slept here, and every night it had been red, where the valley's fog was blue, and the Flame had told her what red meant. In the blue there was a time, and the count kept it. In the red there was no time at all.
 
-It was still there. But it did not look like a wall now. It looked like a door, and one she could open.
+It was still there. But tonight it was blue.
 
 *There is another stone,* said the Flame. *Below the fog. It telleth another story.*
 
