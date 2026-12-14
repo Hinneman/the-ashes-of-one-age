@@ -173,3 +173,7 @@ The Flame was quiet. But behind her eyes, steady, the points of warmth sat where
 And one more, ahead of her now, low down at the foot of a cliff. Small and steady and orange, with a well beside it, and a forge going under a crooked roof.
 
 That one, nobody had needed to show her. She walked toward it.
+
+---
+
+[← 3. The Forge](03-the-forge.md) · [Contents](README.md) · [5. The Root →](05-the-root.md)

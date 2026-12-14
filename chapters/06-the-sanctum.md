@@ -281,3 +281,7 @@ A pause.
 She lay awake after that, listening to Oswald scrape the pot and grumble at it, and to the small new sound the altar made now, like a breath let out, and thought about the hall in the cliff with its hundreds of bronze circles, and the dip in the stone step that her foot had fit, and the small warm thing that had come to her hand like a bird to seed. *Then it is us.*
 
 The Flame was stronger. So was she. She lay in the dark and tried to work out whether those were the same thing, and fell asleep before she had.
+
+---
+
+[← 5. The Root](05-the-root.md) · [Contents](README.md) · [7. A Story of Rot →](07-a-story-of-rot.md)

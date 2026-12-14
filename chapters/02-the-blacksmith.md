@@ -252,3 +252,7 @@ When they came up the last slope at dusk the next day and he saw the village und
 
 That night she took the first watch, on the rim of the well, with the grey branch across her knees. Down in the valley below the village the blue lay faintly shining. Once, late, something in it stood up and looked at the glow of the square, and after a while sat down again.
 
+---
+
+[← 1. Cinder Vault](01-cinder-vault.md) · [Contents](README.md) · [3. The Forge →](03-the-forge.md)
+

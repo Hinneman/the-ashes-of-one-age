@@ -1,0 +1,17 @@
+# The Ashes of One Age
+
+*Unofficial fan fiction based on Enshrouded. Not affiliated with or endorsed by Keen Games. Enshrouded and its content are the property of Keen Games GmbH. This novel is not for sale.*
+
+A novel set in Embervale. A woman with no memory wakes in a Cinder Vault with an Ancient Flame inside her that speaks of "we", into a kingdom that fell while she slept. To rebuild it she must wake the sleepers and bring back the dead, and find out what is left of a person when something else lives inside them.
+
+## Chapters
+
+1. [Cinder Vault](01-cinder-vault.md)
+2. [The Blacksmith](02-the-blacksmith.md)
+3. [The Forge](03-the-forge.md)
+4. [A Story of Fire](04-a-story-of-fire.md)
+5. [The Root](05-the-root.md)
+6. [The Sanctum](06-the-sanctum.md)
+7. [A Story of Rot](07-a-story-of-rot.md)
+
+*The novel is being written; more chapters will follow.*

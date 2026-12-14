@@ -283,3 +283,7 @@ Her back against the dry wall under the roof, the new axe and the sword across h
 It was a long while before she noticed that the Flame had not said anything in hours. It had not needed to. There was another voice now, an outside one, with gravel in it, complaining about the bellows. The warmth in her chest was still there, steady as ever. But it had company.
 
 She fell asleep to the sound of the hammer, and for the first time, did not face the door.
+
+---
+
+[← 4. A Story of Fire](04-a-story-of-fire.md) · [Contents](README.md) · [6. The Sanctum →](06-the-sanctum.md)

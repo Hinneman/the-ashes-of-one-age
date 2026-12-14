@@ -195,3 +195,7 @@ The sky went the colours the book had named. Not all of them, and not as bright 
 It was not grey.
 
 She sat and watched it until it was gone, for both of them, and then a little longer.
+
+---
+
+[← 6. The Sanctum](06-the-sanctum.md) · [Contents](README.md)

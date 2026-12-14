@@ -199,3 +199,7 @@ The cold came up out of the ground as the night went on. The altar and the cookf
 Knees drawn up. Forearms laid across them, where a sword would rest if she'd had one.
 
 Sleep came without her noticing: sitting up, as the guard had sat, with her face to the way in.
+
+---
+
+[Contents](README.md) · [2. The Blacksmith →](02-the-blacksmith.md)

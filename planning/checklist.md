@@ -86,3 +86,4 @@ Each works on its own; together they become a fingerprint. Limits are per chapte
 - [ ] Anything decided while drafting is written into the bible or outline.
 - [ ] The outline records the chapter's register and intensity as written, not only as planned.
 - [ ] The README status line is current.
+- [ ] The chapter is in the list in [chapters/README.md](../chapters/README.md); it ends with the navigation line after a rule (← previous · Contents), and the previous chapter's line now links to it (→ next).

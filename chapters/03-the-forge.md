@@ -181,3 +181,7 @@ That was the nearest thing to a joke it had ever made. She looked at the bucket 
 "Then remember it. You're good at that. Some things."
 
 She took the cold half of a hophare and the jacket and went down the lane, and at the last house she looked back. He had not looked up. The hammer went on, up and down, and followed her a long way down the slope, until the wind took it.
+
+---
+
+[← 2. The Blacksmith](02-the-blacksmith.md) · [Contents](README.md) · [4. A Story of Fire →](04-a-story-of-fire.md)
