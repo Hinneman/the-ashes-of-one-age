@@ -13,5 +13,6 @@ A novel set in Embervale. A woman with no memory wakes in a Cinder Vault with an
 5. [The Root](05-the-root.md)
 6. [The Sanctum](06-the-sanctum.md)
 7. [A Story of Rot](07-a-story-of-rot.md)
+8. [The Ball](08-the-ball.md)
 
 *The novel is being written; more chapters will follow.*

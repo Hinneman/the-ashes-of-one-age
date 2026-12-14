@@ -4,7 +4,27 @@
 
 ## Shape
 
-- **32 chapters, 4 Vorgoth interludes and 4 one-page notes by Balthazar**, about 110,000 words. A full chapter runs 3,000–4,500 words; longer means split. An interlude runs 600–900.
+- **32 chapters, 4 Vorgoth interludes and 4 one-page notes by Balthazar**, about 110,000 words. Each chapter has a word budget (below), set by its job: turning points get more, travel and quest chapters less. An interlude runs about 750 words, a page of notes about 300. The budget is a guide, not a limit (as with the length check in review): more than about 15% over means look for a beat to cut or summarise; well under is fine if nothing is missing.
+
+### Word budgets
+
+Chapters 1–8 are drafted (29,338 words, about 3,670 a chapter, above plan). The budgets for 9–32 bring the book back to about 110,000.
+
+| Ch. | Budget | | Ch. | Budget | | Ch. | Budget |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | *3,215* | | 12 | 3,000 | | 23 | 3,000 |
+| 2 | *4,254* | | 13 | 3,000 | | 24 | 3,800 |
+| 3 | *3,272* | | 14 | 3,000 | | 25 | 3,000 |
+| 4 | *3,071* | | 15 | 3,600 | | 26 | 3,000 |
+| 5 | *4,453* | | 16 | 3,400 | | 27 | 3,000 |
+| 6 | *4,361* | | 17 | 3,000 | | 28 | 3,600 |
+| 7 | *2,894* | | 18 | 2,800 | | 29 | 3,400 |
+| 8 | *3,818* | | 19 | 3,000 | | 30 | 3,000 |
+| 9 | 3,200 | | 20 | 2,800 | | 31 | 4,200 |
+| 10 | 3,200 | | 21 | 3,000 | | 32 | 2,500 |
+| 11 | 4,000 | | 22 | 3,200 | | | |
+
+*Italics: drafted, actual count.* Chapters 9–32: 76,700. Interludes 4 × 750 and notes 4 × 300: 4,200. Total about 110,200. The larger budgets go to Longkeep (11, her name), the siege (15), the Pike (16), the close of Part Three (24), the throne room (28), Arkwright (29) and the climax (31); the epilogue (32) is short. If a revision pass trims Ch. 2, 5 and 6, the savings can go where a later chapter needs them.
 - **Only what carries the story.** Side quests, cameo sleepers and repeated beats stay offstage or get a clause; a beat earns a place only if it moves Ada's arcs, the past story or the base. Exception, as an image: a few sights a player would miss (the dragon bones).
 - **Every present chapter has a quest shape:** a goal, an obstacle, a reward or a cost, and a hook at the end. The game quests in each "Driven by" line are its skeleton.
 - **The base grows visibly.** Each survivor brings something only they can do (Oswald forging, Balthazar potions, Emily food, Cade building, Athalan the bow and the hunt), and every present chapter that comes home shows the base changed. It is the second progression bar beside Ada's.
@@ -90,7 +110,8 @@
 **Dateline:** *Pikemead's Reach, Midyear 492 D.A.* (The ball's location is not canon: [N].)
 **POV:** Jezmina. **When:** Midyear 492, the siblings' annual gathering.
 **Driven by:** Vorgoth's notes (the drop in the wine, the backhand); *Caravan To Longkeep* (her memory of it) [Ch. 4, 6].
-**Beats:** The three heirs of Pikemead at one table, the queen ten years in her grave. Gormander is vain and charming and has a statue in mind. Vorgoth is changed: lighter on his feet, eyes bright. Jezmina sees the drop fall into Gormander's wine and doesn't understand it. By dessert Gormander is calling for engineers and wells. Jezmina argues that the Ancients may have hidden this power for a reason. The armoured backhand; her blood on the cold alabaster floor. "A contractor will build them if you won't."
+**Beats:** The three heirs of Pikemead at one table, the queen nine years in her grave. Gormander is vain and charming and has a statue in mind. Vorgoth is changed: lighter on his feet, eyes bright. Jezmina sees the drop fall into Gormander's wine and doesn't understand it. By dessert Gormander is calling for engineers and wells. Jezmina argues that the Ancients may have hidden this power for a reason. The armoured backhand; her blood on the cold alabaster floor. "A contractor will build them if you won't."
+**As drafted** (about 3,850 words; register *lore* turning *intense*, intensity 2 rising to 4): it opens on the Wisps in the harbour as Jezmina's ship comes into Pike's Port at sunset; she greets Mother under her breath (no deathbed promise, no backstory to the ball, user). The great hall dressed for the ball (bible §4); the queen's two thrones have stood empty since her death, and Gormander sits at the table below with everyone else [N]. Gormander's statue "of the family" ("a statue that would happen to include me"). Vorgoth comes late, the only man in armour, the bright North Star sword at his hip [I: *Guard Of The North Sword*]; his step is light, his eyes too bright, his hands shake (his own note: "My hands shake, still"). At midnight the three eat under the empty thrones: Gormander's coffee and new Sanctums, Vorgoth's ballistas ("books for a people who have never once written back"); Jezmina: "They have never done us harm." Vorgoth pours the wine himself; she sees the blue drop fall through the candlelight and thinks it a trick of the light, and says nothing. By the sweets Gormander is flushed and wet-eyed and sends for his engineers. She argues; the gauntlet; the floor she will always remember as alabaster; scarlet. Vorgoth holds her eyelid open and tells her "the truth amongst lies" (the Ancients hid it; "thieves with a long memory"), and the contractor threat. His voice is unkind for the first time. Gormander looks at her, then at Vorgoth, and goes out to his engineers. Alone, she remembers the lyre's broken middle string (three strings, the middle one gone), leaves without going to her rooms, past Mother's statue, and sails before dawn. The chapter ends on her prayer and the water past the hull; it does not spell out that her brother is gone.
 **Turn:** Jezmina learns that her brother is gone. Everything that follows in her story is flight from that moment.
 
 ### 9. The Spire
@@ -159,8 +180,8 @@
 ### 16. The Pike
 **Dateline:** *Pikemead's Reach. Seventy days since waking.*
 **POV:** Ada. **Where:** Pikemead's Reach, now.
-**Driven by:** *Reach The Capital*, *Pikemead's Reach Before the Fall*, *After the Fall*, *Ramone's Last Story*, the Commander's Ring [Ch. 2; App. A].
-**Beats:** The city: *The Pike Weekly* mocking the statue, the leaking barrels, the gravedigger's blank headstone. Ada finds Ramone in Henry's cellar and brings him back: "a truth-teller falsely accused of treason". Ada kills the beast in the castle: a Fell Wispwyvern, once the queen's good omen. In its maw is a ring: "To Cyrus, my most loyal Commander and friend." The glow is gone.
+**Driven by:** *Reach The Capital*, *Pikemead's Reach Before the Fall*, *After the Fall*, *Ramone's Last Story*, *Gormander's Imperial Gardens*, *Queen Pikemead's Statue*, the Commander's Ring [Ch. 2; App. A].
+**Beats:** The city: *The Pike Weekly* mocking the statue, the leaking barrels, the gravedigger's blank headstone. In the Imperial Gardens Gormander's statue (the hooded king with the sword, his "stiff" gaze) stands where the queen's stood; the letter to Ramone (*Queen Pikemead's Statue*) tells how hers was thrown into the sea at midnight to clear his "gardens". This pays off Ch. 8 (his "thought" of a statue; hers "with all three of us on her arm"): one image and one document, no explanation; Ada cannot know what it means, the reader can. Ada finds Ramone in Henry's cellar and brings him back: "a truth-teller falsely accused of treason". Ada kills the beast in the Imperial Gardens, where it guards the ground around Gormander's statue (user, from play; the game's ring text says only "the creature that haunts The Pike"): a Fell Wispwyvern, once the queen's good omen. In its maw is a ring: "To Cyrus, my most loyal Commander and friend." The glow is gone.
 **Turn:** Ramone asks if he may write down her story. Ada, who has almost no story, says yes. (This gives the book a possible frame.)
 
 ### Interlude III: Hands

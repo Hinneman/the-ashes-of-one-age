@@ -38,7 +38,7 @@ The default is momentum. A quieter chapter is a deliberate breath, used when the
 
 ## Prose
 
-- [ ] Length 3,000–4,500 words. Longer means split.
+- [ ] Length near the chapter's word budget ([outline.md](outline.md), "Word budgets"). More than about 15% over: find a beat to cut or summarise. Under is fine if nothing is missing.
 - [ ] Dateline follows §10, and the first lines also place the chapter in time.
 - [ ] No two sentences in a row open with the viewpoint pronoun; at most one paragraph in three. §10
 - [ ] At least one light exchange if there is a second speaker. No humour in danger or in serious talk unless the moment calls for it. §10

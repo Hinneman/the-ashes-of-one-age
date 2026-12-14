@@ -192,4 +192,4 @@ She sat and watched it until it was gone, for both of them, and then a little lo
 
 ---
 
-[← 6. The Sanctum](06-the-sanctum.md) · [Contents](README.md)
+[← 6. The Sanctum](06-the-sanctum.md) · [Contents](README.md) · [8. The Ball →](08-the-ball.md)
