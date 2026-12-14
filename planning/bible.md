@@ -116,7 +116,7 @@ The novel's past chapters run in this order. Chapter numbers are filled in once 
 | 483 | Queen Pikemead buried. The realm splits into Meldore (Gormander), Rimgard (Vorgoth) and Orindell (Jezmina). | C/I |
 | 491 | Cade Hawthorn builds the Braelyn Bridge. | C |
 | 492, 49th Midyear | The Wanderer gives Vorgoth the flask. He floats. | C |
-| 493 | Family ball: one drop in Gormander's wine; Gormander calls his engineers. Jezmina argues; Vorgoth backhands her ("blood on the cold alabaster floor"). | C |
+| 492, late Midyear | Family ball: one drop in Gormander's wine; Gormander calls his engineers. Jezmina argues; Vorgoth backhands her ("blood on the cold alabaster floor"). The game does not date the ball; Vorgoth's summons comes in the note that expects the wanderer, so it falls after the flask. | C/I |
 | 494 | Costner Meyers and the phantom; "Incredible Elixir". | C |
 | 497 | Wanderer on the Glennwood road. The Fabulous Godwin's Impalement Act celebrates Vorgoth "securing the summits". | C |
 | 498 | Darya Arkanov recommended to General Rasmus. | C |
