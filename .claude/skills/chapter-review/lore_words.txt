@@ -1,0 +1,6 @@
+# Game and lore words the readability check should never flag as rare.
+# Capitalised names (Embervale, Flameborn) are skipped automatically;
+# add lower-case game and lore words here, one per line.
+shroud
+flameborn
+fell
