@@ -74,11 +74,9 @@ He was facing the door. Not the room, not the shell. The door.
 
 For a while she only looked at him. Fear didn't come, and sadness didn't either, not exactly. It was more like walking into a barn and finding the work already done.
 
-On the wall beside him, at the height of a seated man's reach, someone had scratched marks into the stone: tallies in groups of five, four strokes and a stroke across. The first ones were neat and deep. Nineteen. Then a gap the width of a hand, and the marks began again, but different, shallow and shaky, the work of a tired hand or a dull blade. They went on along the wall and down toward the floor, row after row, until they stopped in the middle of a group. Three strokes. No fourth.
+On the wall beside him, at the height of a seated man's reach, someone had scratched marks into the stone: tallies in groups of five, four strokes and a stroke across. The first ones were neat and deep. Then a gap the width of a hand, and the marks began again, but different, shallow and shaky, the work of a tired hand or a dull blade. They went on along the wall and down toward the floor, row after row, until they stopped in the middle of a group. Three strokes. No fourth.
 
-Two hundred and twelve, counted twice.
-
-What the numbers meant, there was no telling. Asking the voice was possible. Not wanting to was a surprise.
+What the marks meant, there was no telling. Asking the voice was possible. Not wanting to was a surprise.
 
 Before going out, she bent and straightened the sword across his knees where it had slipped. Her hands did it without asking, the way they had stood her up.
 
@@ -132,7 +130,7 @@ So she went. Not because the voice had said to, or not only that. It was the nex
 **Seeds planted for later**
 - **The cut-away badge** belongs to Arkwright's Elder Guard. Athalan names the sigil in Ch. 9, the roster confirms it in Ch. 11, and Ch. 31 shows Arkwright cutting it off.
 - **The guard at the door,** with his signet ring and his face to the door, stays ambiguous (outline, open items). Ada buries him in Ch. 34. "Held, then" is Arkwright's order coming back to her without her knowing it.
-- **The tallies.** Nineteen neat marks are the nights Ada's group spent in the chamber before the joining (Day One to Day Twenty). The 212 shaky ones were made by someone who stayed after. This is never explained outright; the reader can work it out after Ch. 31.
+- **The tallies.** Days counted by whoever stayed outside the vessels (bible §6): neat at first, then shaky, stopping mid-group. No numbers: nothing in the story pays a count off.
 - **The crooked bluejay** is the first appearance of the motif that ends the book with a straight flight.
 - **The farmstead** with its well, visible from the vault door, becomes the base. *(Superseded: the base is now Longkeep, the village below the vault, with a working well; see bible §9.)*
 - **The stone shell with a lid, the boots and wool clothes** in the sample above. *(Superseded: an upright bronze vessel with a door; barefoot, sleeveless shirt, torn trousers; the jacket lies folded at the vessel's foot. See bible §1 and §6, screenshot 10.)*

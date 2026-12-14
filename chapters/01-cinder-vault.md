@@ -64,11 +64,9 @@ He was facing the doorway. Not the hall, not the vessels. The way in.
 
 For a while she only looked at him. Fear didn't come, and sadness didn't either, not exactly. It was more like walking into a barn and finding the work already done.
 
-On the wall beside him, at the height of a seated man's reach, someone had scratched marks into the stone: tallies in groups of five, four strokes and a stroke across. The first ones were neat and deep. Nineteen. Then a gap the width of a hand, and the marks began again, but different, shallow and shaky, the work of a tired hand or a dull blade. They went on along the wall and down toward the floor, row after row, until they stopped in the middle of a group. Three strokes. No fourth.
+On the wall beside him, at the height of a seated man's reach, someone had scratched marks into the stone: tallies in groups of five, four strokes and a stroke across. The first ones were neat and deep. Then a gap the width of a hand, and the marks began again, but different, shallow and shaky, the work of a tired hand or a dull blade. They went on along the wall and down toward the floor, row after row, until they stopped in the middle of a group. Three strokes. No fourth.
 
-Two hundred and twelve, counted twice.
-
-What the numbers meant, there was no telling. She could have asked the voice. She found she didn't want to, and that surprised her.
+What the marks meant, there was no telling. She could have asked the voice. She found she didn't want to, and that surprised her.
 
 Before going out, she bent and closed her hand on the hilt. It came up an inch, and stopped there, and went back down. She straightened the sword across his knees where it had slipped. It was his. He was still using it.
 
