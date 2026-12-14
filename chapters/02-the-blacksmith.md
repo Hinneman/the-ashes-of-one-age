@@ -28,11 +28,11 @@ Three days. A long time to go round, and nothing to eat but what could be snared
 
 The wolves took the weighing away.
 
-There were three of them, grey as the morning, come out of the trees on the slope behind without a sound. Lean, all ribs and patience. Not hurrying. The hophares on the slope below the village hadn't been afraid of anything; here was the reason the hophares had learned to be quick.
+There were three of them, grey as the morning, come out of the trees on the slope behind without a sound. Lean, all ribs and patience. Not hurrying. The hophares on the slope below the village hadn't been afraid of anything. Down here, they would have been.
 
 Her hand went to her belt. The sheath was empty.
 
-Her hands went elsewhere instead, and what they found was a rock the size of a fist, snatched off the roadside, and then a second one, and a voice she hadn't known was in her, a hard, flat bark of a shout that came from somewhere in the chest below the heat. The first rock went wide. The second took the lead wolf on the shoulder and it skipped sideways and stopped, and the three of them spread out and began to circle, wide and slow.
+Her hands went elsewhere instead and found a rock the size of a fist, snatched off the roadside, and then a second one. A shout came out of her, a hard, flat bark from somewhere in the chest below the heat, in a voice she hadn't known was in her. The first rock went wide. The second took the lead wolf on the shoulder and it skipped sideways and stopped, and the three of them spread out and began to circle, wide and slow.
 
 Each time round, the circle was a little smaller. Each time she turned to keep them in front of her, there was a little less road behind her.
 
@@ -48,13 +48,13 @@ Her hands were shaking. The branch was not. She kept it.
 
 With the wolves gone there was time to feel it. It was like walking into cold water, except that the water was in the chest.
 
-The breaths she had taken while fighting had gone unnoticed. Now they tasted of copper, and under the copper was a sweetness, the fruit-gone-soft smell from the gully, and the cold had settled in her chest right next to the heat, pressed up against it. The heat pushed. The cold leaned back. Neither gave.
+The breaths she had taken while fighting had gone unnoticed. Now they tasted of copper, and under the copper was a sweetness, the spoiled smell from the gully, and the cold had settled in her chest right next to the heat, pressed up against it. The heat pushed. The cold leaned back. Neither gave.
 
 Sound went strange. Her bare feet on the old road made almost no noise; the blue soaked it up. Somewhere off to the left, water dripped, slow and regular, and every drip seemed to come from a slightly different place.
 
 The trees were the worst. Nothing grew on them any more: trunks grey and split, branches bare, bark hanging off in long strips. No leaves anywhere, not even dead ones underfoot. A hophare lay curled at the foot of one of them. It should have been bones long ago, or nothing. It wasn't. Fine pale threads, the kind mould sends out, had grown over it close and thick, and under them its shape was perfectly kept, every whisker, as if something had taken the place of what should have rotted, and kept the shape for later.
 
-Carts lay along the road where they had stopped, tipped into the verges, wheels off, their loads long rotted to shapeless humps under the threads. Between them, low on the ground, something glowed: a growth, blue and finely branched, shining faintly from within.
+Carts lay along the road where they had stopped, tipped into the ditches, wheels off, their loads long rotted to shapeless humps under the threads. Between them, low on the ground, something glowed faintly: a growth, blue and finely branched.
 
 *Onward,* said the Flame. *Do not stop.*
 
@@ -70,7 +70,7 @@ Ahead, among the dead trees and the wrecked carts, people were crouching.
 
 Five, six of them, spaced out between the trunks. For a heartbeat her chest lifted, as it would lift at any human shape in an empty land, and then the heartbeat passed. They had been people. Their skin had gone dark and ridged, blue-grey, grown through and over with fungus, as if they had crouched there so long the rot had taken them for wood. They were thin past starving, all knuckle and spine, and their arms were too long. Rust-eaten blades lay in the dirt beside their hands. In each face, where the eyes had been, burned two small points of blue, steady and cold.
 
-Some of them still wore scraps of what they had worn: a strap, a buckle, on one a high stiff collar gone black with rot. The collar was northern. There was no telling how that was known, any more than the calendar or the scholar's hand; but the body was sure of it, and went cold under the jacket, a cold that had nothing to do with the Shroud. Old cold. Something to do with a gate, and a long wait, and a smell of smoke. It was gone before it could be caught.
+Some of them still wore scraps of what they had worn: a strap, a buckle, on one a high stiff collar gone black with rot. The collar was northern. She could not say how she knew it, any more than she could say how she knew the calendar or a scholar's hand; but the body was sure of it, and went cold under the jacket, a cold that had nothing to do with the Shroud. Old cold. Something to do with a gate, and a long wait, and a smell of smoke. It was gone before it could be caught.
 
 None of them moved. Whatever they were waiting for, it was not her.
 
@@ -78,13 +78,13 @@ Then, behind her, the last lantern she had passed swung on its post in some brea
 
 The nearest of them turned its head.
 
-Not quickly. The way a sunflower turns. The two points of blue found the line of lanterns burning along the road, warm and orange, one after another, a trail anyone could follow, and followed it, lantern by lantern, toward where she stood. A second head turned. A third. The nearest put one long hand flat on the ground and began, without any hurry, to get up.
+It turned slowly, the whole head at once. The two points of blue found the line of lanterns burning along the road, warm and orange, one after another, a trail anyone could follow, and followed it, lantern by lantern, toward where she stood. Then the other heads turned. The nearest put one long hand flat on the ground and began, without any hurry, to get up.
 
 The lights she could not help lighting had been telling them where she was all along.
 
 *Turn,* said the Flame, sharp, all the old words gone out of it. *Left. Up. Now.*
 
-Left was a bank, and up was a scramble through roots and wet stones, lungs burning, the cold squeezing her ribs, and behind her a dry scraping, like dead branches dragged over stone. Near the top her hand closed on a dead trunk for purchase, right over the glowing growth that branched across its roots, cold and faintly slick, and she snatched the hand away and climbed without it. Then the blue thinned and broke apart around her, and she was out, on her knees on a grassy shelf above the valley, coughing and spitting out the taste of it.
+Left was a bank, and up was a scramble through roots and wet stones, lungs burning, the cold squeezing her ribs, and behind her a dry scraping, like dead branches dragged over stone. Near the top her hand closed on a dead trunk for a grip, right over the glowing growth that branched across its roots, cold and faintly slick, and she snatched the hand away and climbed without it. Then the blue thinned and broke apart around her, and she was out, on her knees on a grassy shelf above the valley, coughing and spitting out the taste of it.
 
 The heat surged back into the space the cold had left, the way water fills a footprint. It hurt. It was the best thing she had ever felt, which was a phrase she was going to have to stop using.
 
@@ -134,7 +134,7 @@ It was a stranger's face, and not a bad one, and she drank through it and went i
 
 A passage ran in under the cliff between carved walls to a second doorway, set between two great round discs of bronze. Beyond it, lanterns hung from the roof along a second passage. They lit as she came, one after another, and each took its small spark out of her, as the ones on the road had.
 
-It ended in a square room, smaller than her own vault and in worse repair. The roof had come down in places, and fallen stone lay heaped against the walls between the pillars, over the same bronze loops and curves as in hers. No row of vessels here. One, the same dark bronze gourd as hers, stood at the top of a flight of broad steps, its door shut and its rings dull, and a violet glow hung about it, faint and steady. A second lay toppled on its side in the rubble below the steps. She looked in at its door. Empty. Beside the steps, round bronze bins with domed lids stood stacked against the wall. Dust on everything. No guard, no tallies. Whoever had left him here had left him and gone.
+It ended in a square room, smaller than her own vault and in worse repair. The roof had come down in places, and fallen stone lay heaped against the walls between the pillars, over the same bronze loops and curves as in hers. No row of vessels here. One, the same dark bronze vessel as hers, stood at the top of a flight of broad steps, its door shut and its rings dull, and a violet glow hung about it, faint and steady. A second lay toppled on its side in the rubble below the steps. She looked in at its door. Empty. Beside the steps, round bronze bins with domed lids stood stacked against the wall. Dust on everything. No guard, no tallies. Whoever had left him here had left him and gone.
 
 One paper, though. The same quick, slanted hand as the notes in her own vault, and dated a year after the last of them: *508 D.A.* The vessel was finished, the writer said, still volatile, still delicate, but finished, and someone had to go in first. *The Blacksmith volunteered.* He would sleep until someone woke him, or he would slip away into forever.
 
@@ -144,7 +144,7 @@ She read it twice, as she had read the others, and looked up the steps at the sh
 
 *Lay thy hand upon him,* said the Flame.
 
-She climbed the steps. The door was cold. She laid her palm flat on it, as she had on the altar stone, and the warmth went down her arm and out, a smaller pour this time, a cupful. The lines round the door woke, dull orange, then brighter, and the violet thinned around them and was gone. Somewhere inside the vessel something drew a long, rough breath, like a bellows that had not been worked in years.
+She climbed the steps. The door was cold. She laid her palm flat on it, as she had on the altar stone, and the warmth went down her arm and out, less of it this time than at the altar. The lines round the door woke, dull orange, then brighter, and the violet thinned around them and was gone. Somewhere inside the vessel something drew a long, rough breath, like a bellows that had not been worked in years.
 
 The door swung open.
 
@@ -172,7 +172,7 @@ The question went in, and stayed there.
 
 "You might be a goat, for all you know." He looked her up and down. "Kid."
 
-He stood, tested his weight, and winced. "Where's my chest?"
+He tested his weight, and winced. "Where's my chest?"
 
 "Your chest?"
 
@@ -190,7 +190,7 @@ He didn't say anything. She had expected him to: to swear, or ask questions, or 
 
 "Right," he said at last. "Right. Well. The coals won't wait."
 
-They went home the long way, by the high ground, around the valley and the Scavenger hollow both. It took three days, as the Flame had said it would, with two cold nights under hedges, taking turns to watch, and nothing to eat but what she could snare, and he talked for most of them, which was a mercy. About the road, which had been better. About the weather, which had been better. About the price of charcoal in the capital, which had been a disgrace, but at least there had been charcoal. About Pikemead's Reach, where he'd grown up, with the harbour lights at night and the noise of the forges in the Smithy Row, and how you'd never believe a city could go quiet.
+They went home the long way, by the high ground, around the valley and the Scavenger hollow both. It took three days, as the Flame had said it would, with two cold nights under hedges, taking turns to watch, and nothing to eat but what she could snare, and he talked for most of them. She was glad of it. About the road, which had been better. About the weather, which had been better. About the price of charcoal in the capital, which had been a disgrace, but at least there had been charcoal. About Pikemead's Reach, where he'd grown up, with the harbour lights at night and the noise of the forges in the Smithy Row, and how you'd never believe a city could go quiet.
 
 "You've been there?"
 
@@ -198,7 +198,7 @@ They went home the long way, by the high ground, around the valley and the Scave
 
 He gave her a sideways look, and didn't ask anything else about it. She was grateful.
 
-He mentioned a daughter, once. Only once, and only in passing, in the middle of a complaint about tempering. "Taught my girl that trick," he said, "she was eight, she —" and then stopped, and walked on, and talked about something else. She didn't ask about that either. There seemed to be a lot of not asking, between the two of them. It was restful.
+He mentioned a daughter, once. Only once, and only in passing, in the middle of a complaint about tempering. "Taught my girl that trick," he said, "she was eight, she —" and then stopped, and walked on, and talked about something else. She didn't ask about that either. It was restful.
 
 On the second evening she brought a hophare back to the hedge they were sheltering under, and he looked at it without love.
 
@@ -230,5 +230,5 @@ When they came up the last slope at dusk on the third day and he saw the village
 
 "Well, I'm not working in the open," he said. "I won't forge a blade in the rain, and I won't sleep in it either. Find me a roof, kid. A roof first. Then we'll talk about swords."
 
-That night she took the first watch, on the curb of the well, with the grey branch across her knees. Down in the gully below the village the blue lay faintly shining. Once, late, something in it stood up and looked at the glow of the square, and after a while sat down again.
+That night she took the first watch, on the rim of the well, with the grey branch across her knees. Down in the gully below the village the blue lay faintly shining. Once, late, something in it stood up and looked at the glow of the square, and after a while sat down again.
 

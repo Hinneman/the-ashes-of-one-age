@@ -52,7 +52,7 @@ There was dead wood below the village, where the big trees came down the slope t
 
 The light went while they were on the last load.
 
-It went fast, as it does under trees. Oswald had wanted one more limb, and not for the kiln: a grey one, off a dead tree at the lip of the gully, the same grey wood as her branch. "Handles," he said, and would say no more. She had a foot against the trunk and both hands on the limb, wrenching it free, when she smelled them: copper, and the fruit-gone-soft sweetness, out here in the clean air where it had no business being.
+It went fast, as it does under trees. Oswald had wanted one more limb, and not for the kiln: a grey one, off a dead tree at the lip of the gully, the same grey wood as her branch. "Handles," he said, and would say no more. She had a foot against the trunk and both hands on the limb, wrenching it free, when she smelled them: copper, and the spoiled sweetness under it, out here in the clean air where it had no business being.
 
 Down in the gully the blue had brightened as the sky went dark, but they were not in it. They were out on the open slope, already among the lowest trees, a stone's throw off: three shapes, low and long-armed, and slow, in no hurry at all, as if the dark were theirs and they had the whole night to spend in it. Out of the fog, in the dusk, she could see them properly for the first time: the growth stood up from their heads and shoulders in clusters, like ice on a branch, and glowed the cold blue of the fog, so that they carried their own light with them. The blade in the first one's hand glowed with it too. Their eyes were already on the two of them.
 
@@ -122,7 +122,7 @@ The winch handle went round under her hand, unasked. "Whose fire?"
 
 *By us.*
 
-The bucket came up full and swinging, and she set it on the curb. "Is it far?"
+The bucket came up full and swinging, and she set it on the rim. "Is it far?"
 
 *A long day. Less, for one who doth not stop to count the walls.*
 

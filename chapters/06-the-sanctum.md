@@ -16,7 +16,7 @@ She did not answer that, because the heat behind her breastbone had shifted its 
 
 *Flameborn.*
 
-The bucket went down on the curb. Across the square the altar burned as it always did, small and steady and orange in the wet morning, eating nothing.
+The bucket went down on the rim. Across the square the altar burned as it always did, small and steady and orange in the wet morning, eating nothing.
 
 *We would be more.*
 

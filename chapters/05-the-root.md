@@ -20,7 +20,7 @@ He looked up when her shadow came across the anvil, and then down, at her feet.
 
 Oswald turned that over the way he turned over scrap, and set it to one side without saying what he thought of it. "And the stone?"
 
-She told him, sitting on the curb of the well with a cup of water. The clearing and the bronze. The pink signs, going out one by one while the Flame spoke in a voice that was not its own. *Humanity will fade, as all beings do.* *Turning to dust, as we turn to fire.* He had told her to remember, and she found she could give him all of it.
+She told him, sitting on the rim of the well with a cup of water. The clearing and the bronze. The pink signs, going out one by one while the Flame spoke in a voice that was not its own. *Humanity will fade, as all beings do.* *Turning to dust, as we turn to fire.* He had told her to remember, and she found she could give him all of it.
 
 The hammer had stopped somewhere in the middle. When she finished, he did not pick it up again at once.
 
