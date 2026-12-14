@@ -46,17 +46,7 @@ The row, then. Some of the vessels stood open, and she looked into each of those
 
 At the foot of the vessel lay a jacket, folded small and square by someone who had taken the time to do it carefully. Padded, quilted, stained at the cuffs. It was too broad in the shoulders, and there was nothing else to wear, so she put it on. Over the heart there was a patch of darker cloth where a badge had been sewn on and then cut away. Her thumb found it. It meant nothing.
 
-On the wall beside the vessel, papers.
-
-They were pinned to a board with iron tacks gone brown, and the paper had yellowed to the colour of old teeth, but the ink held. Quick, slanted writing, full of crossings-out. A scholar's hand. How she knew what a scholar's hand looked like was another thing with no answer.
-
-*506 D.A.*, said the first. *The vessel has failed. Subject reduced to ash. I will not pretend I am unaffected. It was only a rat.*
-
-She read it twice.
-
-The next was from later the same year: a new subject, a rat named Igni. The writer seemed to have liked him. The third, dated 507, was almost cheerful. Igni had woken, neither aged nor decayed. *A Flame's essence may live in a mortal body.* The line was underlined so hard that the nib had gone through the paper.
-
-The calendar meant something. D.A.; Yearwake, Midyear, Yearfall: those were there at once, ready to hand. But reaching for the year it was *now* found nothing. It met something smooth, like a wall where a door had been bricked up and plastered over.
+Reaching back past the heat and the dark, for whoever had folded the jacket, for anything at all, found nothing. It met something smooth, like a wall where a door had been bricked up and plastered over.
 
 "How long?"
 
@@ -170,7 +160,7 @@ The blue in the gully below lay exactly where it had lain before. It hadn't move
 
 Hunger made the rest of the afternoon simple.
 
-There were hophares on the slope below the village, brown and quick and not in the least afraid, which meant nothing had hunted them in a long time. She had no knife, only the linen on her shin, and a strip torn from the end of it was enough. Her fingers tied a noose and set it in a gap in a garden wall at the edge of the village, where the grass was worn flat by small feet.
+Berry bushes had gone wild behind the houses, heavy with small purple berries, and she ate them in handfuls, standing in the bushes, until her fingers were stained. There were hophares on the slope below the village, brown and quick and not in the least afraid, which meant nothing had hunted them in a long time. She had no knife, only the linen on her shin, and a strip torn from the end of it was enough. Her fingers tied a noose and set it in a gap in a garden wall at the edge of the village, where the grass was worn flat by small feet.
 
 Then she filled the dented pot at the well and walked the lanes while the light lasted, looking into doorways. In some of the houses the pale, creeping stuff on the fallen timbers had got inside, in fine threads across the floor, and the air in those rooms was cold. At each of them the Flame said *not yet*, sharp in her chest, and she stepped back out into the lane. It was never once wrong about where the cold began. Some doors would not open at all, swollen shut or blocked behind with fallen roof. She left those.
 

@@ -70,7 +70,7 @@ Ahead, among the dead trees and the wrecked carts, people were crouching.
 
 Five, six of them, spaced out between the trunks. For a heartbeat her chest lifted, as it would lift at any human shape in an empty land, and then the heartbeat passed. They had been people. Their skin had gone dark and ridged, blue-grey, grown through and over with fungus, as if they had crouched there so long the rot had taken them for wood. They were thin past starving, all knuckle and spine, and their arms were too long. Rust-eaten blades lay in the dirt beside their hands. In each face, where the eyes had been, burned two small points of blue, steady and cold.
 
-Some of them still wore scraps of what they had worn: a strap, a buckle, on one a high stiff collar gone black with rot. The collar was northern. She could not say how she knew it, any more than she could say how she knew the calendar or a scholar's hand; but the body was sure of it, and went cold under the jacket, a cold that had nothing to do with the Shroud. Old cold. Something to do with a gate, and a long wait, and a smell of smoke. It was gone before it could be caught.
+Some of them still wore scraps of what they had worn: a strap, a buckle, on one a high stiff collar gone black with rot. The collar was northern. She could not say how she knew it, but the body was sure of it, and went cold under the jacket, a cold that had nothing to do with the Shroud. Old cold. Something to do with a gate, and a long wait, and a smell of smoke. It was gone before it could be caught.
 
 None of them moved. Whatever they were waiting for, it was not her.
 
@@ -136,11 +136,21 @@ A passage ran in under the cliff between carved walls to a second doorway, set b
 
 It ended in a square room, smaller than her own vault and in worse repair. The roof had come down in places, and fallen stone lay heaped against the walls between the pillars, over the same bronze loops and curves as in hers. No row of vessels here. One, the same dark bronze vessel as hers, stood at the top of a flight of broad steps, its door shut and its rings dull, and a violet glow hung about it, faint and steady. A second lay toppled on its side in the rubble below the steps. She looked in at its door. Empty. Beside the steps, round bronze bins with domed lids stood stacked against the wall. Dust on everything. No guard, no tallies. Whoever had left him here had left him and gone.
 
-One paper, though. The same quick, slanted hand as the notes in her own vault, and dated a year after the last of them: *508 D.A.* The vessel was finished, the writer said, still volatile, still delicate, but finished, and someone had to go in first. *The Blacksmith volunteered.* He would sleep until someone woke him, or he would slip away into forever.
+Papers, though, pinned to the wall beside the steps with iron tacks gone brown. The paper had yellowed to the colour of old teeth, but the ink held. Quick, slanted writing, full of crossings-out. A scholar's hand. How she knew what a scholar's hand looked like was another thing with no answer.
+
+*506 D.A.*, said the first. *The vessel has failed. Subject reduced to ash. I will not pretend I am unaffected. It was only a rat.*
+
+She read it twice.
+
+The next was from later the same year: a new subject, a rat named Igni. The writer seemed to have liked him. The third, dated 507, was almost cheerful. Igni had woken, neither aged nor decayed. *A Flame's essence may live in a mortal body.* The line was underlined so hard that the nib had gone through the paper.
+
+The calendar meant something. D.A.; Yearwake, Midyear, Yearfall: those were there at once, ready to hand. But reaching for the year it was *now* found nothing, as it had in her own vault.
+
+The last paper was dated a year later: *508 D.A.* The vessel was finished, the writer said, still volatile, still delicate, but finished, and someone had to go in first. *The Blacksmith volunteered.* He would sleep until someone woke him, or he would slip away into forever.
 
 At the bottom, on its own line: *May the ashes of one age sustain the seeds of the next.*
 
-She read it twice, as she had read the others, and looked up the steps at the shut door.
+She read that one twice too, and looked up the steps at the shut door.
 
 *Lay thy hand upon him,* said the Flame.
 
