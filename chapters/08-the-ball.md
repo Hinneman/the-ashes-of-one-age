@@ -272,4 +272,4 @@ Then she went below, and lay down, and did not sleep, and listened to the water 
 
 ---
 
-[← 7. A Story of Rot](07-a-story-of-rot.md) · [Contents](README.md)
+[← 7. A Story of Rot](07-a-story-of-rot.md) · [Contents](README.md) · [9. The Spire →](09-the-spire.md)

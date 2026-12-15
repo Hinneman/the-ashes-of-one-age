@@ -57,6 +57,7 @@ Clear is not the same as explained. Say plainly what happens; leave what it mean
 - [ ] What physically happens is always clear: who does what, where, and in what order. An image can add to the action but never replace it.
 - [ ] Fragments are an effect, not a style: a few for impact, never strings of them.
 - [ ] Common words first. A rare word only when no plain word does the job, and its meaning is clear from the sentence. No slang, idioms or regional expressions a reader would need to look up. Game and lore words and names are always fine: this rule is about ordinary English. (Game *mechanics* words are a different matter; see Game facts.)
+- [ ] Sizes are measured by Ada's own body (or the viewpoint character's) or by something in the scene. "A man" is the measure only when a person is the point: the guard's tally marks, an opponent. §10
 - [ ] One image at a time: no stacked or mixed metaphors, no invented compounds ("root-glow", "fog-light").
 - [ ] Connections are on the page: cause and effect, jumps in time and place, and who is speaking are stated, not left for the reader to work out.
 - [ ] The Flame's archaic voice comes from old word order and a few old forms, not from obscure vocabulary.

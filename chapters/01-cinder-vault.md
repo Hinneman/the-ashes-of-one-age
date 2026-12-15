@@ -32,7 +32,7 @@ Thin lines of light had come up around the door, a dull orange, the colour of co
 
 Moving was a mistake. The room tilted and settled.
 
-She was crouched in the mouth of something that stood upright against the wall: a vessel of dark bronze, taller than a man, swelling at the belly and narrowing at the neck, worked all over with rings and circles that caught the light. Two curved spurs at its base held it off the floor. Heavy rings hung from its shoulders. Above her head, inside, a pale glow still burned in the curve of the metal, fading even as she watched.
+She was crouched in the mouth of something that stood upright against the wall: a vessel of dark bronze, taller than she was, swelling at the belly and narrowing at the neck, worked all over with rings and circles that caught the light. Two curved spurs at its base held it off the floor. Heavy rings hung from its shoulders. Above her head, inside, a pale glow still burned in the curve of the metal, fading even as she watched.
 
 Beyond it was a long hall, built of a dark stone that drank the light, and banded with bronze: pillars framed in it, their edges beaten into long curves and loops. Fire burned in it. Broad bronze bowls stood down the middle with flames standing up out of them, and grates set into the floor glowed red from underneath. Nobody tended any of it. It burned anyway.
 

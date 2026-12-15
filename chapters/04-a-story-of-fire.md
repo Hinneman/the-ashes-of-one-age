@@ -74,7 +74,7 @@ It was a mad thought, and it stayed with her all the way back along the cliff an
 
 The wood was all old trees, wide apart, with grass between them and the light coming down in long slants, gold and dusty. It was past noon. The clearing opened in front of her without warning, and the stone was in it.
 
-It was taller than three men, and dark, almost black: a single slab with one corner broken away at the top and a crack running down its face. It stood on a stone platform gone green with ivy, a step up from the grass. At its foot the makers had set bronze: an arched plate against the base of the slab, like a door that was never meant to open, and round plates laid flat on the platform beside it, overlapping, and a bronze urn with its lid still on. The same bronze, the same loops and curves, as the bands on the walls of her vault. She knew the work before she knew the stone.
+It was three times her own height, and dark, almost black: a single slab with one corner broken away at the top and a crack running down its face. It stood on a stone platform gone green with ivy, a step up from the grass. At its foot the makers had set bronze: an arched plate against the base of the slab, like a door that was never meant to open, and round plates laid flat on the platform beside it, overlapping, and a bronze urn with its lid still on. The same bronze, the same loops and curves, as the bands on the walls of her vault. She knew the work before she knew the stone.
 
 On its face, set in ranks down the dark, there were signs.
 

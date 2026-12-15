@@ -60,7 +60,7 @@ Carts lay along the road where they had stopped, tipped into the ditches, wheels
 
 Then, ahead of her in the blue, a light came on.
 
-There had been nothing there to see. Now there was a glow, small and warm and orange, the colour of the altar, hanging at the height of a tall man's head twenty paces up the road. In the same moment she felt something leave her: a spark, quick and bright, jumping from her chest out into the fog. Only when she came closer did the glow grow a shape around it: a lantern of dark metal, hung from a leaning post. Further on, another bloomed out of the fog before she could see what it hung from, and another spark leapt from her to meet it, and then another. Looking back, there was a line of them lit along the old road behind her, the only warm things in the whole blue valley.
+There had been nothing there to see. Now there was a glow, small and warm and orange, the colour of the altar, hanging a little higher than her own head, twenty paces up the road. In the same moment she felt something leave her: a spark, quick and bright, jumping from her chest out into the fog. Only when she came closer did the glow grow a shape around it: a lantern of dark metal, hung from a leaning post. Further on, another bloomed out of the fog before she could see what it hung from, and another spark leapt from her to meet it, and then another. Looking back, there was a line of them lit along the old road behind her, the only warm things in the whole blue valley.
 
 She had not asked them to. Nobody had asked her.
 

@@ -136,7 +136,7 @@ She stood at the edge of a cavern so wide she could not see its walls, only fog,
 
 The floor of the cavern was grass, or had been: dark and stiff and dead, knee-high, and here and there among it grew thin stalks with tips that glowed a soft yellow, the only warm colour since the brazier. They made a field of small lights going away from her toward the red. She walked through it. Halfway across, between her and the red, something got up.
 
-It had been kneeling. Standing, it was taller than any man she had seen and a head taller than Oswald, built like the ones on the slope, the same long arms and the same blue points for eyes; but where they had been starved, this one had been fed. It wore armour, plates of it, black and old, and on its head a helm with two horns curving up from it. In both hands it held a blade so long that the point rested in the grass a man's length in front of its feet. And through a gap in the plates over its chest, small and hard, something glowed blue.
+It had been kneeling. Standing, it was taller than any man she had seen and a head taller than Oswald, built like the ones on the slope, the same long arms and the same blue points for eyes; but where they had been starved, this one had been fed. It wore armour, plates of it, black and old, and on its head a helm with two horns curving up from it. In both hands it held a blade so long that the point rested in the grass two full steps in front of its feet. And through a gap in the plates over its chest, small and hard, something glowed blue.
 
 It looked at her. Then it lifted the blade, all that length of it, and swept.
 

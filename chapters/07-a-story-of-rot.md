@@ -100,11 +100,11 @@ The stone stood in the open.
 
 From what the Flame had said, she had thought it would be down in the fog, and she was glad to be wrong. The grass was long and full of seed heads, and there were dead trees round the edge of the meadow, and living ones, together, with cliffs behind them. The light was gold, and pink near the stone. The stone stood at the far side, on a platform of stone, with bronze at its foot.
 
-It was the same make as the other. Dark, taller than three men, one corner broken. And on its face, in ranks, the signs, glowing pink, the pink of the light in the Sanctum. As she came nearer, the pink began to run. It came down off the signs and down the face of the stone in long soft sheets, like water down a window, and lay round the bronze at its foot, and did not go out.
+It was the same make as the other: dark, with one corner broken. And on its face, in ranks, the signs, glowing pink, the pink of the light in the Sanctum. As she came nearer, the pink began to run. It came down off the signs and down the face of the stone in long soft sheets, like water down a window, and lay round the bronze at its foot, and did not go out.
 
 There was no one lying against this one. She had been afraid there would be. There was only a flat stone at the foot of the platform, and under the stone, folded, a sheet of paper, gone brown at the edges.
 
-Whoever wrote this one had been very much alive: the note was brisk, and annoyed, and in a small upright hand. The writer had studied the stones, and was sure now that they had a proper system of writing: some signs stood for words and some for sounds. Some came again and again, so often that either the stones all said the same thing, or whoever wrote them had not had many words. *As per usual,* she had written, *I cannot decipher the language. I am disappointed but not surprised.* Loraine Crim. Yearwake, five hundred and five.
+Whoever wrote this one had been very much alive: the note was brisk, and annoyed, and in a small upright hand. The writer had studied the stones, which she called obelisks, and was sure now that they had a proper system of writing: some signs stood for words and some for sounds. Some came again and again, so often that either the obelisks all said the same thing, or whoever wrote them had not had many words. *As per usual,* she had written, *I cannot decipher the language. I am disappointed but not surprised.* Loraine Crim. Yearwake, five hundred and five.
 
 A laugh came out of her before she could stop it, short, in the quiet meadow, and she put her hand over her mouth.
 
@@ -124,7 +124,7 @@ The first sign went out.
 
 *Humanity is ephemeral.* Another sign. It went on in that voice about how brief they were: a breath, a moment, *the blink of an eye.*
 
-She stood with her hands at her sides. It was the other stone again: the same voice, the same coldness, the same small brief people. She waited for the rest of it, for the fading and the dust.
+She stood with her hands at her sides. It was the other obelisk again: the same voice, the same coldness, the same small brief people. She waited for the rest of it, for the fading and the dust.
 
 *Yet.*
 
@@ -142,7 +142,7 @@ The last sign went out, and the stone was dark, and the meadow was very quiet.
 
 Then the cold points came.
 
-It was the night at the first stone again: behind her eyes, the land folding open. But that night the points had been warm, and these were not. These were cold. Here and there across the land she could feel, down in the ground, under the blue, the same cold as the count in her chest. Places where something was rooted, deep, and fed, and breathed. One to the north and east of where she stood. Two across the valley. One far off in the south. Others, further. She could point to every one.
+It was the night at the first obelisk again: behind her eyes, the land folding open. But that night the points had been warm, and these were not. These were cold. Here and there across the land she could feel, down in the ground, under the blue, the same cold as the count in her chest. Places where something was rooted, deep, and fed, and breathed. One to the north and east of where she stood. Two across the valley. One far off in the south. Others, further. She could point to every one.
 
 And one, near home, that had gone quiet, like a coal that has gone out.
 

@@ -10,7 +10,7 @@ Present-day chapters follow her. Between them, past chapters follow the people w
 
 ## Status
 
-Planning is done; drafting has begun. Chapters 1 to 8 are written and have been revised against the game; chapter 5 is the first Elixir Well, chapter 6 the first Flame Sanctum, chapter 7 the second obelisk, and chapter 8 the first chapter in the past (Jezmina at the ball, 492). The novel reads like playing an RPG without the interface: the Flameborn levels like a melee character, felt in her body, never shown as numbers.
+Planning is done; drafting has begun. Chapters 1 to 8 are written and have been revised against the game; chapter 5 is the first Elixir Well, chapter 6 the first Flame Sanctum, chapter 7 the second obelisk, and chapter 8 the first chapter in the past (Jezmina at the ball, 492). Chapter 9, the Ancient Spire and three more sleepers, is a first draft with two details still to be checked in the game. The novel reads like playing an RPG without the interface: the Flameborn levels like a melee character, felt in her body, never shown as numbers.
 
 ## The experiment
 
