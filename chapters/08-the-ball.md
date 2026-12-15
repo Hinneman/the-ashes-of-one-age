@@ -22,11 +22,13 @@ Gormander met her at the top of the great stairs, in green velvet and gold, with
 
 "Not tonight." He tucked her hand under his arm. "Tonight there's quail."
 
+She had left her own people on the ship, as she did every year. She had never needed an escort in her mother's house.
+
 The great hall had been dressed for the ball. Candles burned in the iron rings that hung on chains from the roof beams, and in the tall branched candlesticks along the walls, and the light ran warm over the dark wood panelling and lost itself up among the beams. The long table ran down one side of the hall, and musicians played at the far end, and the rest of the floor was full of Meldore's nobility turning in pairs on the stone. Above them, high in the walls, the narrow leaded windows had gone violet with the evening.
 
 Jezmina stopped in the doorway with Gormander talking at her elbow, and saw the colours. The green of the banners, a good deep green, with the gold beast's head on each and the four-pointed star. The blue of the cushions on the two thrones at the head of the hall. The faded red and cream of the great hunting tapestry, where riders and hounds ran for ever after a white deer through a field of flowers. She had sat under that tapestry as a child with a slate on her knees and tried to copy the deer, and had never got its legs right.
 
-The two thrones were empty. They had been empty since Mother died. On either side of the dais stood a hooded stone figure, its sword held point-down before it and its hands folded on the hilt. Between them the two carved chairs stood side by side, their amber stones dull in the candlelight, and nobody sat in them. Gormander sat at the table below, with everyone else. He had never said why. Jezmina had never asked, because she thought she knew, and liked him better for it than for most things.
+The two thrones were empty. They had been empty since Mother died. On either side of the dais stood a hooded stone figure, its sword held point-down before it and its hands folded on the hilt. Between them the two carved chairs stood side by side, their amber stones dull in the candlelight, and nobody sat in them. Mother's realm was three kingdoms now. Vorgoth ruled Rimgard in the north, Jezmina was queen of Orindell, and Gormander was king here, in Meldore. But he sat at the table below, with everyone else. He had never said why. Jezmina had never asked, because she thought she knew, and liked him better for it than for most things.
 
 "You're looking at the deer," Gormander said.
 
@@ -52,9 +54,9 @@ She looked at him. He looked back, smiling.
 
 Vorgoth came in at the last possible moment.
 
-The music did not stop for him, but the dancing went ragged. Heads turned toward the doors. He came through them alone, without his guard, in the steel of the North, as he always did: the only man in Meldore who would come to his sister's ball in armour. Jezmina had long ago given up minding it. It was what Rimgard was. Mother had called him her Guard of the North when he was fifteen, as a joke, and he had never taken it as one.
+The music did not stop for him, but the dancing went ragged. Heads turned toward the doors. He came through them alone, without his guard, in the steel of the North from his throat to his fingertips, as he always did: the only man in Meldore who would come to his sister's ball in armour. Jezmina had long ago given up minding it. It was what Rimgard was. Mother had called him her Guard of the North when he was fifteen, as a joke, and he had never taken it as one.
 
-The sword at his hip was the bright one, the old one, with a pale shine on the blade that people in Rimgard called the North Star. He had carried it for as long as she could remember.
+The great two-handed sword on his back was the old one. People in Rimgard called it the North Star, for the pale shine of its blade. He had carried it for as long as she could remember.
 
 She watched him cross the floor, and something in her looked at the picture and found it wrong.
 
@@ -76,19 +78,19 @@ And his eyes. When he reached them and bent to kiss her cheek, she saw his eyes 
 
 "I've had something," Vorgoth said, and smiled.
 
-It was a small smile, and he did not hold it long. Jezmina did not like it, and was ashamed of not liking it. He was her brother. He had carried her on his shoulders through these halls when she was too small to see over the table. She put her hand on his arm, on the cold steel of his vambrace, and felt it shiver very slightly under her palm, and took her hand away.
+It was a small smile, and he did not hold it long. Jezmina did not like it, and was ashamed of not liking it. He was her brother. He had carried her on his shoulders through these halls when she was too small to see over the table. She put her hand on his arm, on the cold steel, and felt it shiver very slightly under her palm, and took her hand away.
 
-His hands were shaking. Only a little. He closed them, and they stopped.
+His hands were shaking. Only a little, but the steel fingers of his gauntlets clicked against each other. He closed them, and they stopped.
 
 ---
 
-They ate at midnight, as they always did, when the guests had been fed and the dancing had thinned, the three of them at the head of the long table under the empty thrones, with the servants coming and going and the musicians playing softer, older songs.
+They ate at midnight, as they always did, when the guests had been fed and most of them had gone home. The three of them had the top of the long table to themselves. Vorgoth sat at its head, because he was the eldest, with the empty thrones behind him and his sword leaning against his chair. Jezmina sat at his right hand and Gormander at his left, facing her. Servants came and went. At the far end of the hall the last dozen guests were still dancing, and the musicians played them softer, older songs.
 
 It was pleasant, at first.
 
 Gormander talked. He talked about the new gardens, which he was going to have terraced, and the coffee he had discovered, which came by sea from somewhere hot, and which he drank black, and which made him feel he could read three letters at once. He talked about the Night Sanctums: Meldore had built two more since last Midyear, and filled them with books and letters for the Ancients, and the Scholars said the Ancients were pleased, although of course nobody had seen one in a while. He talked about the price of grain.
 
-Vorgoth said very little, and ate less. He cut his meat into pieces, and moved the pieces about the plate, and drank. Every so often his eyes went up to the windows, where the violet had long since gone to black.
+Vorgoth said very little, and ate less. He had not taken off his gauntlets. He cut his meat into pieces, and moved the pieces about the plate, and drank. Every so often his eyes went up to the windows, where the violet had long since gone to black.
 
 "You've built more Sanctums," he said at last, into a gap.
 
@@ -104,9 +106,9 @@ Vorgoth said very little, and ate less. He cut his meat into pieces, and moved t
 
 "You know against whom."
 
-"The Ancients?" Gormander laughed. "Brother. They hardly come down the mountain any more. You'd be shooting at clouds."
+"The Ancients?" Gormander laughed. "Brother. They hardly come to the Sanctums any more. You'd be shooting at clouds."
 
-"They don't come down," Vorgoth said, "because they don't need to. They have what they want. They have our books. They have our knowledge, carried up to their temples by our own Scholars, with candles, and reading glasses. And in return they give us—" He spread his hands on the table. "Nothing. Riddles. Doors we can't open, and traps in the tombs that drown my men when they try."
+"They don't come," Vorgoth said, "because they don't need to. They have what they want. They have our books. They have our knowledge, carried up to their temples by our own Scholars, with candles, and reading glasses. And in return they give us—" He spread his hands on the table. "Nothing. Riddles. Doors we can't open, and traps in the tombs that drown my men when they try."
 
 "They have never done us harm," Jezmina said.
 
@@ -122,7 +124,7 @@ It was cold, the way he said it. Gormander laughed again, too loudly, and called
 
 Vorgoth poured it himself.
 
-Jezmina saw it happen, and did not understand what she had seen until long after. A servant came with the jug, and Vorgoth took it from him, which he had never done in his life, and filled his own cup, and then reached across and filled Gormander's. He did it with his left hand. His right hand was closed on the table beside the cup, loosely, and something in it caught the candlelight for an instant between the fingers: a glint of glass, very small.
+Jezmina watched him do it. A servant came with the jug, and Vorgoth took it from him, which he had never done in his life, and filled his own cup, and then reached across and filled Gormander's. He did it with his left hand. His right hand was closed on the table beside the cup, loosely, and something in it caught the candlelight for an instant between the steel fingers: a glint of glass, very small.
 
 He tipped the jug back. As he did, his right hand passed over Gormander's cup, and opened a little, and closed.
 
@@ -132,7 +134,7 @@ She saw it fall. From across the table, with her own cup halfway to her mouth, s
 
 Afterwards, she would paint that colour many times, and never get it right.
 
-At the time, she thought it was the candle. A reflection, or a spark, or her eyes, which were tired from the sea and the dancing. Perhaps a moth. She did not think *poison*, because he was their brother, and because Gormander lifted the cup and drank and did not fall down. Her own wine she drank too, and said nothing.
+At the time, she thought it was the candle. A reflection, or a spark, or her eyes, which were tired from the sea and the dancing. Perhaps a moth. She did not think *poison*, because he was their brother, and because Gormander lifted the cup and drank and did not fall down. She drank her own wine too, and said nothing.
 
 She would think about that for the rest of her life: that she said nothing.
 
@@ -162,7 +164,7 @@ Vorgoth leaned forward too. Their heads were close together over the candied fru
 
 Gormander stood up. His chair went over behind him, and he did not look round at it. He turned to the nearest servant. "My engineers. Wake them. All of them, and the masters of the guilds, and the man who did the aqueduct, what's his name. Tonight. In my rooms. Go."
 
-The servant went. The musicians, at the far end of the hall, stopped playing.
+The servant went. At the far end of the hall the musicians stopped playing, and the last of the dancers stood still and looked toward the table.
 
 "Gormander," Jezmina said. "Sit down."
 
@@ -188,35 +190,35 @@ Vorgoth did not move.
 
 "*Ask them,*" Vorgoth said, and stood up.
 
-The blow she did not see coming. She saw him stand, tall in the candlelight, with the empty thrones behind him and the stone figures with their swords. Then his right hand came up, the gauntlet, dark steel, and she thought, foolishly, that he was going to point at something.
+She did not see the blow coming. She saw him stand, tall in the candlelight, with the empty thrones behind him and the stone figures with their swords. Then his right hand came up in its dark steel, and she thought, foolishly, that he was going to point at something.
 
 Then the side of her face went white.
 
-There was no pain at first. Only white, and a great ringing noise, and the floor coming up. It came up very hard. She lay on it with her cheek against the stone, and the stone was cold and pale and smooth, and for the rest of her life she would remember it as alabaster. Along it lay the legs of the table, and the fallen chair, and a single candied plum that had rolled there, and none of it made sense.
+There was no pain at first. Only white, and a great ringing noise, and the floor coming up. It came up very hard. She lay on it with her cheek against the stone, and the stone was as cold and pale and smooth as alabaster. Along it lay the legs of the table, and the fallen chair, and a single candied plum that had rolled there, and none of it made sense.
 
 Then the pain came, all down one side of her head, so large that it seemed to be the room. Something warm ran out of her nose and over her lip and into her mouth. She tasted it. Iron, salt. She saw it on the stone in front of her eyes, a little pool of it, spreading, and some part of her that would not stop, not even now, looked at the colour and named it. Not crimson, not rose. Scarlet: the hot, clean red of new paint before it dries, bright against the pale floor.
 
 She was weeping. Nobody had decided that; it simply came out of her with the blood.
 
+Far down the hall a woman cried out, and was hushed. Then Jezmina heard footsteps, a great many of them, quick and quiet on the stone. She thought they were coming to help her. They were going to the doors.
+
 ---
 
 A hand closed on her jaw and turned her face up.
 
-He had knelt down beside her. Steel creaked. His gauntlet was cold on her skin, and he held her face the way a man holds a dog's head to look at its teeth, and with his other thumb he pulled her eyelid up, so that she had to look at him. She tried to close her eyes. He did not let her.
+He had knelt down beside her. Steel creaked. His gauntlet was cold on her skin, and he held her face the way a man holds a dog's head to look at its teeth, and with the thumb of his other hand he pulled her eyelid up, so that she had to look at him. She tried to close her eyes. He did not let her.
 
 "Listen," Vorgoth said. "Look at me and listen."
 
 His eyes were very close. Bright. And deep in them, where the black was, she thought she saw the same blue she had seen fall into the wine, moving, the way the Wisps had moved under the ship. Then she was not sure. Then she was.
 
-"They hid it," he said. "Do you understand? The Ancients *hid* it. From us. From Mother. From her mother, and hers, back to the first fire. They came down from their mountain and gave us candles and riddles and let us kneel to them, and all the while it was under our feet, and they knew. They are not gods. They are not friends. They are thieves with a long memory, and we have been feeding them."
+"They hid it," he said. "Do you understand? The Ancients *hid* it. From us. From Mother. From her mother, and hers, back to the first fire. They came into our temples and gave us candles and riddles and let us kneel to them, and all the while it was under our feet, and they knew. They are not gods. They are not friends. They are thieves with a long memory, and we have been feeding them."
 
-She said something. What, she did not know; it came out wet and broken through the blood.
+She said something. She did not know what; it came out wet and broken through the blood.
 
 "Meldore will dig," he said. "Rimgard will dig. And Orindell will dig, little sister. You can build the wells yourself, or you can stand aside, and a contractor will build them for you, and you will pay him. One way or the other, they will be built. Do you understand?"
 
-That was not his voice.
-
-It was. It was his voice, the same dry, level voice that had read her stories when she was sick, that had told her the names of the northern stars from the castle roof. But there was something under it now, or behind it, something that had not been there last Midyear. It was unkind. Angry, she had known him, and cold. Never unkind. It was as though somebody else had learned to speak with his mouth, and was very good at it, and not quite good enough.
+It was the same dry, level voice that had read her stories when she was sick, that had told her the names of the northern stars from the castle roof. But it was unkind. She had known him angry, and she had known him cold, but never unkind. It was as though somebody else had learned to speak with his mouth, and was very good at it, and not quite good enough.
 
 "Do you understand?"
 
@@ -232,21 +234,25 @@ He looked at Vorgoth.
 
 "Yes," Gormander said. "Yes, of course." And he went out, quickly, almost at a run, with his velvet sleeves flapping, toward his rooms and his engineers and the wells.
 
-Vorgoth went after him. He crossed the hall lightly, the way he had come in, and his heels hardly touched the stone.
+Vorgoth took up his sword and went after him. He crossed the hall lightly, the way he had come in, and his heels hardly touched the stone.
 
 ---
 
-Nobody came for some time.
+Nobody came back.
 
-The servants had gone, and the musicians, and the last of the guests. The candles were burning down in their rings. She lay where she had fallen until the ringing in her head went down and she could hear the hall around her: the drip of wax, the wind at the high windows. Then she sat up, very slowly, and leaned her back against the leg of the table.
+They had all seen it, the guests and the musicians and the servants, and they had all gone. The candles were burning down in their rings. She lay where she had fallen until the ringing in her head went down and she could hear the hall around her: the drip of wax, the wind at the high windows. Then she sat up, very slowly, and leaned her back against the leg of the table.
 
 The blood had stopped. She wiped her mouth with her sleeve and looked at the sleeve. Her lip was split, and her nose might be broken, and one eye was closing. Her cheek, under her fingers, was hot and swollen and strange.
 
 Above her, at the head of the hall, the two thrones stood empty between the stone guards, exactly as they had stood all evening, and all the years since Mother died. She looked at them for a long time.
 
-When she was very small, before Mother died, Valory had taught her the lyre. Jezmina had been impatient, and had pulled too hard, and the middle string had snapped. It had cut both their fingers. She remembered Valory laughing and pressing their two cut fingertips together, so the blood met, and calling it an oath. And then she remembered how the lyre had sounded afterwards, when she tried to play it with only the two strings on either side. It still made music. But every song went wrong in the middle, where the missing note should have been, and you could hear the hole.
+When she was very small, before Mother died, Valory had taught her the lyre. Jezmina had been impatient, and had pulled too hard, and the middle string had snapped, and she had cried. Valory forgave her. But that was not enough for Jezmina. She wanted a promise that they would be friends for ever, and she wanted it sealed with blood, so Valory made a shallow cut in each of their palms and pressed them together.
 
-Three children, the song said. Three babes on the queen's arm.
+And then, before there was a new string, Jezmina had tried to play the song she was learning, the one about the queen and her children, with only the two strings on either side. It still made music. But the song went wrong in the middle, where the missing note should have been, and you could hear the hole.
+
+Valory had mended the lyre that same day.
+
+*Three children*, the song said. *Three babes on the queen's arm.*
 
 She got up. It took two tries. The rooms that had been made ready for her were upstairs, and she did not go to them. Holding the rail, alone, she went down the great stairs and through the empty corridors. The iron baskets in the gardens had burned down to embers. She walked past Mother's statue without looking up at it, and on down through the sleeping city to the harbour.
 
