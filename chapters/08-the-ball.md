@@ -22,7 +22,7 @@ Gormander met her at the top of the great stairs, in green velvet and gold, with
 
 "Not tonight." He tucked her hand under his arm. "Tonight there's quail."
 
-She had left her own people on the ship, as she did every year. She had never needed an escort in her mother's house.
+Her own people had stayed on the ship, as they did every year. She had never needed an escort in her mother's house.
 
 The great hall had been dressed for the ball. Candles burned in the iron rings that hung on chains from the roof beams, and in the tall branched candlesticks along the walls, and the light ran warm over the dark wood panelling and lost itself up among the beams. The long table ran down one side of the hall, and musicians played at the far end, and the rest of the floor was full of Meldore's nobility turning in pairs on the stone. Above them, high in the walls, the narrow leaded windows had gone violet with the evening.
 
@@ -134,7 +134,7 @@ She saw it fall. From across the table, with her own cup halfway to her mouth, s
 
 Afterwards, she would paint that colour many times, and never get it right.
 
-At the time, she thought it was the candle. A reflection, or a spark, or her eyes, which were tired from the sea and the dancing. Perhaps a moth. She did not think *poison*, because he was their brother, and because Gormander lifted the cup and drank and did not fall down. She drank her own wine too, and said nothing.
+At the time, she thought it was the candle. A reflection, or a spark, or her eyes, which were tired from the sea and the dancing. Perhaps a moth. She did not think *poison*, because he was their brother, and because Gormander lifted the cup and drank and did not fall down. Then she drank her own wine, and said nothing.
 
 She would think about that for the rest of her life: that she said nothing.
 
@@ -190,7 +190,7 @@ Vorgoth did not move.
 
 "*Ask them,*" Vorgoth said, and stood up.
 
-She did not see the blow coming. She saw him stand, tall in the candlelight, with the empty thrones behind him and the stone figures with their swords. Then his right hand came up in its dark steel, and she thought, foolishly, that he was going to point at something.
+She did not see the blow coming. He stood tall in the candlelight, with the empty thrones behind him and the stone figures with their swords. Then his right hand came up in its dark steel, and she thought, foolishly, that he was going to point at something.
 
 Then the side of her face went white.
 
@@ -214,7 +214,7 @@ His eyes were very close. Bright. And deep in them, where the black was, she tho
 
 "They hid it," he said. "Do you understand? The Ancients *hid* it. From us. From Mother. From her mother, and hers, back to the first fire. They came into our temples and gave us candles and riddles and let us kneel to them, and all the while it was under our feet, and they knew. They are not gods. They are not friends. They are thieves with a long memory, and we have been feeding them."
 
-She said something. She did not know what; it came out wet and broken through the blood.
+She said something, and did not know what; it came out wet and broken through the blood.
 
 "Meldore will dig," he said. "Rimgard will dig. And Orindell will dig, little sister. You can build the wells yourself, or you can stand aside, and a contractor will build them for you, and you will pay him. One way or the other, they will be built. Do you understand?"
 
