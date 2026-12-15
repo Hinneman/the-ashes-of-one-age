@@ -88,7 +88,7 @@ They ate at midnight, as they always did, when the guests had been fed and most 
 
 It was pleasant, at first.
 
-Gormander talked. He talked about the new gardens, which he was going to have terraced, and the coffee he had discovered, which came by sea from somewhere hot, and which he drank black, and which made him feel he could read three letters at once. He talked about the Night Sanctums: Meldore had built two more since last Midyear, and filled them with books and letters for the Ancients, and the Scholars said the Ancients were pleased, although of course nobody had seen one in a while. He talked about the price of grain.
+Gormander talked. He talked about the new gardens, which he was going to have terraced, and the coffee he had discovered, which came by sea from somewhere hot, and which he drank black, and which made him feel he could read three letters at once. He talked about the Night Sanctums: Meldore had built two more since last Midyear, on the old pattern, and filled them with books and letters for the Ancients, and the Scholars said the Ancients were pleased, although of course nobody had seen one in a while. He talked about the price of grain.
 
 Vorgoth said very little, and ate less. He had not taken off his gauntlets. He cut his meat into pieces, and moved the pieces about the plate, and drank. Every so often his eyes went up to the windows, where the violet had long since gone to black.
 
