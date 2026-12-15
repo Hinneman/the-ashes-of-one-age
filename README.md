@@ -10,11 +10,13 @@ Present-day chapters follow her. Between them, past chapters follow the people w
 
 ## Status
 
-Planning is done; drafting has begun. Chapters 1 to 7 are written and have been revised against the game; chapter 5 is the first Elixir Well, chapter 6 the first Flame Sanctum, chapter 7 the second obelisk. The novel reads like playing an RPG without the interface: the Flameborn levels like a melee character, felt in her body, never shown as numbers.
+Planning is done; drafting has begun. Chapters 1 to 7 are written and have been revised against the game; chapter 5 is the first Elixir Well, chapter 6 the first Flame Sanctum, chapter 7 the second obelisk. Chapter 8, the first chapter in the past (Jezmina at the ball, 492), is drafted and awaiting review. The novel reads like playing an RPG without the interface: the Flameborn levels like a melee character, felt in her body, never shown as numbers.
 
 ## The experiment
 
 This is an experiment: how creative can I be, as a non-writer, writing a novel with a given background story and its lore, using Claude? I want to drive the narrative based on the player's experience, but give the novel a personal touch beyond the content of the game.
+
+I played the game during Early Access and again after 1.0. I can't say I remember everything that happened; there is just so much. So for the novel I asked Claude to guide me: What screenshots do you need? What should we focus on? We can't possibly fit all that content into a novel.
 
 Findings so far:
 
