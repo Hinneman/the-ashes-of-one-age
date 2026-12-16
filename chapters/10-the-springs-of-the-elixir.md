@@ -284,4 +284,4 @@ His new notebook was lying open on the table. Balthazar looked down its margins,
 
 ---
 
-[← 9. The Spire](09-the-spire.md) · [Contents](README.md)
+[← 9. The Spire](09-the-spire.md) · [Contents](README.md) · [11. Longkeep →](11-longkeep.md)

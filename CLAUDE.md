@@ -9,6 +9,7 @@ An unofficial fan-fiction novel based on the game Enshrouded (Keen Games), writt
 | Rules to check a chapter against | [planning/checklist.md](planning/checklist.md) (read this first when drafting or revising) |
 | What happens in each chapter | [planning/outline.md](planning/outline.md) |
 | World rules, cast, decisions, style sheet, progression ledger | [planning/bible.md](planning/bible.md) (large; read the sections you need, by § number) |
+| Open questions for the user to check in the game, by chapter | [planning/game-checks.md](planning/game-checks.md) (add new ones when drafting or reviewing; tick them off when answered) |
 | Premise and theme | [planning/premise.md](planning/premise.md) |
 | The game's lore, retold | [source/chronicle-of-embervale.md](source/chronicle-of-embervale.md) (large; search it, don't read it whole) |
 | User's screenshots from the game | `reference/images/` (git-ignored, local only) |

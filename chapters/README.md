@@ -16,5 +16,6 @@ A novel set in Embervale. A woman with no memory wakes in a Cinder Vault with an
 8. [The Ball](08-the-ball.md)
 9. [The Spire](09-the-spire.md)
 10. [The Springs of the Elixir](10-the-springs-of-the-elixir.md)
+11. [Longkeep](11-longkeep.md)
 
 *The novel is being written; more chapters will follow.*
