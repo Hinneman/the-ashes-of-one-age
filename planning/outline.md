@@ -144,6 +144,7 @@ Chapters 1–8 are drafted (29,338 words, about 3,670 a chapter, above plan), an
 
 ### Balthazar's notes I
 **Dateline:** *Day 34.* One page, his hand. "Subject: the Flameborn." Breath in the Shroud by his glass, Day 25 against Day 34; the beam she lifts alone; roots counted off her tally on the doorframe (one so far; the second well was cut from Ch. 11) (bible §11).
+**As drafted** (about 400 words, `chapters/11b-balthazars-notes-1.md`): he knows her name and cannot write it above a page of figures, so it stays "the Flameborn" (the name is saved for the last note). Breath by the sand-glass: eight minutes on Day 25; eight and a half on the morning of Day 34, eight again without his ring. The beam weighs as much as two grown men. One root. Five flasks brewed since the mortar came home: one for Oswald's burnt thumb, one for Ada's elbow and knee after the bridge, closed before supper was over, which the flask alone does not explain. Her first memory, which she told him about; she asked if there would be more, and he said he did not know. Turn: he never wrote down what Igni was like before the vessel, and he has no figure from before for her either.
 
 ---
 

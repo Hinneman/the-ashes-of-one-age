@@ -12,11 +12,13 @@ Everything the sources don't settle, one section per chapter. Tick a question wh
 
 - [ ] How does the Thunderbrute attack? Now: it kneels until Ada comes, sweeps low with the long blade, then strikes down from above and the blade sticks in the ground.
 - [ ] 📷 What does a Shroud Core look like? Now: a cold blue glow, the size of a heart.
-- [ ] How does the root disappear when it is cut (does it fade, burn, fall apart)?
+- [x] How does the root disappear when it is cut (does it fade, burn, fall apart)?
+  **Answer:** it fades away in one go (Ch. 5 and bible §1 updated)
 
 ### Ch. 6: The Sanctum
 
-- [ ] 📷 The bats outside the Sanctum: is there green under the red? How does the shock leave them (from the mouth, the wings, all round)?
+- [x] 📷 The bats outside the Sanctum: is there green under the red? How does the shock leave them (from the mouth, the wings, all round)?
+  **Answer:** only red, hard to see where it comes from (Ch. 6 and bible §1 updated)
 - [ ] Is there a column of pink light above the brazier inside? Now: yes.
 
 ### Ch. 9: The Spire

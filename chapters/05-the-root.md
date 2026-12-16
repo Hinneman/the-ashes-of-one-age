@@ -178,7 +178,7 @@ The first blow went in a hand's depth and stuck. She wrenched the axe free. The 
 
 The root parted.
 
-For a moment nothing happened. Then the red went out, all at once. And then the root was gone, arms and all, and where it had stood there was nothing. Down in the rock, the listening stopped. It had not ended. It had stopped, like a dog hearing its name from very far away, lifting its head, and waiting.
+For a moment nothing happened. Then the root faded, trunk and arms and red light together, all in one go, and where it had stood there was nothing. Down in the rock, the listening stopped. It had not ended. It had stopped, like a dog hearing its name from very far away, lifting its head, and waiting.
 
 Then the fog went.
 

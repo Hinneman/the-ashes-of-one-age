@@ -320,4 +320,4 @@ That night Ada Hale slept in her own bed.
 
 ---
 
-[← 10. The Springs of the Elixir](10-the-springs-of-the-elixir.md) · [Contents](README.md)
+[← 10. The Springs of the Elixir](10-the-springs-of-the-elixir.md) · [Contents](README.md) · [Balthazar's Notes →](11b-balthazars-notes-1.md)

@@ -88,7 +88,7 @@ Not hurt. Gone. From the elbow down there was nothing, no hand, no fingers, only
 
 Her right hand had the axe out. She had not told it to.
 
-The first one came at her low, wings beating, and she stepped to meet it, and the axe went up and across. It was a small axe, after the felling axe, and it was quick, much quicker than she was used to, and it took the bat in the wing as it turned and threw it down into the grass. The second spat light at her and missed, and the thread of it struck the bronze column at the corner and ran crackling round the bands of it like water round a wheel, and went out. She was under it by then. One blow, and the bat came down.
+The first one came at her low, wings beating, and she stepped to meet it, and the axe went up and across. It was a small axe, after the felling axe, and it was quick, much quicker than she was used to, and it took the bat in the wing as it turned and threw it down into the grass. Light cracked out from the second and missed her, and the thread of it struck the bronze column at the corner and ran crackling round the bands of it like water round a wheel, and went out. She was under it by then. One blow, and the bat came down.
 
 Then it was quiet in front of the doors, and she stood there breathing, with her left arm hanging and starting, slowly, to come back, in pins and needles that went all the way down into the nails. The bracer on that arm had kept none of it out. Leather and fur and scrap iron were for teeth and blades; the light had not cared what she wore.
 
