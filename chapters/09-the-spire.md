@@ -72,11 +72,11 @@ It took the two of them two days, and they quarrelled through both. Balthazar dr
 
 When it was done it looked like a kite for a very large child. He hung it on her back and pulled at each strap in turn until she staggered.
 
-"Flame doesn't give you wings, kid. I do. So bring them back." Then he reached behind him and put a hook into her hand, a bar of iron as long as her forearm, bent over and ground to a point, with a rope through the eye. "And that's for getting up. You can't jump off a thing till you're on top of it."
+"Flame doesn't give you wings, kid. I do. So bring them back." Then he reached behind him and put something heavy into her hands: an iron hook, bent over and ground to a point, with a rope through its eye, and a grip to shoot it from. "And that's for getting up. It shoots out, and it holds, and when you land it comes back to you. You can't jump off a thing till you're on top of it."
 
 "On top of what?"
 
-"The Spire," said Balthazar. "North of here. The Ancients kept all they knew of the land in those towers. If there are others still asleep, it will show you where." He looked down at the charcoal on his hands. "It will show *you*. There is a plate in front of it. I stood on that plate for a whole afternoon, once. I *jumped* on it."
+"The Spire," said Balthazar. "North of here. The Ancients kept all they knew of the land in those towers. If there are others still asleep, it will show you where." He looked down at the charcoal on his hands. "It will show *you*. There is a glowing star in the floor of the hall, at the foot of it. I stood on that star for a whole afternoon, once. I *jumped* on it."
 
 Others. She said nothing about it to either of them, but she thought of her old jacket, and the patch where the badge had been. *Ask a soldier,* Oswald had told her. One of them might be a soldier.
 
@@ -84,49 +84,95 @@ Others. She said nothing about it to either of them, but she thought of her old 
 
 Balthazar walked with her to the last house, and stopped there. His back would go no further, he said, and somebody had to see her come home. He let himself down on the garden wall, facing north.
 
-"I have waited for this since five hundred and three," he said. "I can wait until the evening."
+"Take the bridge," he said. "It is a magnificent bridge. The man who built it never talked about anything else."
 
-She went round the fog and through the woods, and it took her the whole morning. The Spire was not the broken tower she had seen from the arch of rock. This one went straight up, and her eyes kept climbing and did not arrive. In the ground in front of it lay the plate, broad and metal, worked all over with patterns. Beside it a folded paper was wedged in a crack of the stone. *Nothing occurs,* he had written. *What a shame.*
+"And you'll sit here?"
 
-She put one boot on the plate, and then the other.
+"I have waited for this since five hundred and three. I can wait until the evening."
 
-The heat went down through her, out of her chest and along her legs and through the soles of Vettel's boots, so fast that it left her dizzy. Under her feet the patterns in the metal filled with light. In front of her, the tower opened.
+It was a short walk through the trees to the bridge, though she had never had a reason to go that way. It had been magnificent. Gateways of black stone stood up out of the fog, one behind another, all the way across the valley. Between them, half of the road was gone. The broken stones were thrown outward on both sides. Somebody had done this on purpose.
 
-"Sorry," she said to the paper, and went in.
+Planks had been laid over some of the gaps. Over the worst of them there was only a beam, with a thick iron handle fixed to it. Her first shot rang off the iron, and the hook came back and nearly took her ear. The second held. She looked at the blue, a long way down, and swung. When her boots hit the stones, the hook let go of the handle and flew back to her. This time she ducked.
+
+On the next piece of the road lay a cart without its wheels, and a wall of sandbags, and a row of sharpened stakes, all leaning north. She would have set them a little further back. The stakes were well behind her before she wondered who had taught her that.
+
+The other gaps took her until noon. Then there was grass under her boots, and the Spire in front of her. The tower she had seen from the arch of rock was broken, but this one was whole. It went straight up, and her eyes kept climbing and did not arrive.
+
+The road climbed toward it, and the Scavengers had built a camp right across the road. There were rows of stakes, and torches burning in daylight, and a black flag with something white and sharp painted on it. High on the rocks, above all that, stood a platform of old planks, with another of the iron handles at its edge.
+
+If she could get up there, she might get round them.
+
+This time the first shot held, but the iron rang. The rope pulled her up the rock, with her boots kicking at the stone, and onto the planks, and the hook snapped back into its grip.
+
+They had heard it. The whole camp lay below her, tents of brown hide and the faces between them, all turned up. And there was no way round. Past the end of the planks there was only air. Two of them were already climbing toward her.
+
+She could see how it would go. They would come over the edge one at a time, with both hands busy holding on, and she would be standing there. It would not even be hard. The axe was out of her belt already.
+
+The last one had been young. She had closed his eyes herself.
+
+*They come,* said the Flame.
+
+"I know," she said. "I'm not staying."
+
+She put the axe away, and took hold of the frame. Nobody had tried it yet. Balthazar had drawn it and Oswald had pulled at the straps, and that was all that anybody knew about it. Past the end of the planks, a long way down, the ground looked very hard. Her legs would not move.
+
+A hand came over the edge behind her, and then another. She ran, and the planks stopped, and she was still running.
+
+The hide snapped open over her head. Tents went by under her boots, and a man with his mouth open, and then the stakes, much too close. She was falling, and only Oswald's stitches were arguing against it. The road came up, and then a bush, and she went through the bush.
+
+Behind her somebody was howling with rage, and somebody else was cheering. She ran until she could hear neither of them. There was a twig in her mouth, and a scratch across her nose, and nobody was dead.
 
 ---
 
-> **[To check in the game: the inside of the Springlands Spire. Is it one open shaft? Are there ledges, levers or traps? What do the hook's anchors look like there? The climb below keeps to what the hook has to do.]**
+Broad steps went up to the foot of the Spire, between walls hung with vines and purple flowers. The tower was nearly black, and thin lines of bronze ran all over it, ring crossing ring. There was no door, only a tall gap in the wall, and through it she could see the hills on the other side.
 
-Inside, it was hollow, and there were no stairs. There were ledges, one above another on opposite walls, and over each ledge a metal plate with a heavy ring standing out from it.
+A book lay on a stone bench by the way in, beside the stub of a candle. She knew the quick, slanted hand. *Nothing occurs,* he had written. *What a shame.*
 
-Her first throw rang off the wall, and the hook came back down and nearly took her ear. The second went through the ring and held. Then it was hand over hand up the wall, boots against the stone, and onto the ledge. That was one.
+"Sorry," she said to the book, and went in.
 
-After the fourth ledge she stopped looking down. After the seventh she stopped counting, which was harder.
+The glowing star lay in the middle of the hall, as Balthazar had said. Its heart was round and worked all over with patterns, and long points of metal ran out from it across the floor. Light rose out of it, the same pink as the signs on the stones. She put one boot on it, and then the other.
 
-It went wrong near the top. The next ring was on the far side of the shaft, and the only way across was to swing. She hooked it, took up the rope, and stepped off. The far wall came at her fast. Her boots met the edge of the ledge, and the edge broke.
+The heat went down through her, out of her chest and along her legs and through the soles of Vettel's boots, so fast that it left her dizzy. The light closed over her head. There was a step, though she had not taken one.
 
-She dropped. The rope ran through her hands and took the skin with it, until her hands closed and stopped it. Then she was hanging in the middle of the tower, turning slowly, over all the height she had climbed. There was no room in there for wings. Far below, the broken stone reached the bottom. It had taken a long time to get there.
+Then somebody was standing on a glowing star in another room, and did not know who it was.
 
-*Hold,* said the Flame.
+"Me," she said aloud, when she had found the word.
 
-Above her the hook creaked in its ring. She got one boot round the rope, and then the other, and pushed, and gained the width of a hand. Then she did it again. When her elbows came over the edge at last, she stayed there with her cheek against the stone until the stone stopped moving.
-
-After that there was daylight above her, and wind.
+*Us,* said the Flame.
 
 ---
 
-> **[To check in the game: the top of the Spire. What does the platform look like, and what does the fire burn in?]**
+Yellow lamps were burning on the walls, and there was nobody who could have lit them. The stone was carved in scales from the floor to the ceiling. Great jars of green bronze stood along the sides, and there were benches, for people who had sat here and talked. Through the bars of a window she looked down on the tops of the trees.
 
-At the top, open to the sky, lay a second plate, the twin of the first. She walked out onto it with her torn hands held under her arms, and a fire stood up in front of her where there had been none.
+So that was the way up: a glowing star, and a hall, and another star. Between each one and the next, the Ancients had put something in the way. At first it was only doors. Each had a square of light above it, blue for shut and yellow for open, and she pushed at everything in reach until the blue ones changed.
+
+Then came a hall where the floor was full of holes, row after row of them, each as wide as her hand. The next star was shining on a high ledge at the far side, and at the edge of the ledge was a thick metal handle. From here it was too far for the hook. She already had one boot in the air when the spikes came up.
+
+They were as long as her arm. They stood there, thin and bright, and then they sank back into the floor, and the ones in the far half of the hall came up instead. Then those sank, and the near ones rose again. It never stopped, and it never changed.
+
+So it could be counted. She stood at the edge and counted it, up and down, near and far, until her own breath was keeping time with it. There was one moment when the two halves changed places, and she would have to be halfway across when it came. If she was early, the far spikes would still be up. If she was late, the near ones would come up under her.
+
+*Now,* said the Flame, but she had already jumped.
+
+She ran with the holes going by on both sides of her boots. In front of her the far spikes were still standing. She ran straight at them, and they sank, and behind her she heard the near ones rise. Now the handle was close enough. She shot the hook at it without slowing down. It held, and the rope pulled her off the floor, and something hard tapped the sole of her boot from below.
+
+Then she was over the edge, and the hook was back in its grip. She lay on the ledge with her cheek against the stone and listened to the spikes go down, and come up, and go down.
+
+In the hall after that one, the floor was melted rock. It was red and it crawled, and a few square blocks stood up out of it, a long stride apart. She crossed them without stopping, because stopping was worse. Outside the bars of the window, the light had begun to turn gold.
+
+After the next star there was wind.
+
+---
+
+She was at the top. Huge pillars stood round her and held up a roof, high overhead, and between the pillars there was nothing but sky. In the middle of the floor was a round platform, wider than any of the stars, and on it stood a low hearth of bronze, with a rim that rose and fell in waves. A fire was burning there, with no wood under it. She walked up to it.
 
 *Look beyond thyself,* said the Flame. *Into the fire. All shall be shown thee.*
 
-She looked, and the land unfolded behind her eyes, as it had at the first obelisk and at the second. But those had each given her one kind of thing, and the Spire gave her everything. There was the village, and a man in it, swearing at a rafter. And much further out than she had ever felt anything, there were other towers. They stood far apart in the dark country, each with its own light, like windows lit in houses a day's walk from one another.
+She looked, and the land unfolded behind her eyes, as it had at the first obelisk and at the second. But those had each given her one kind of thing, and the Spire gave her everything: the hills, and the roads, and the ruins beside them. And much further out than she had ever felt anything, there were other towers. They stood far apart in the dark country, each with its own light, like windows lit in houses a day's walk from one another.
 
-The heat that had left her at the door came back now, up through the second plate, and there was more of it than before. It went into her chest, to the place where the count was kept, and made room there.
+The heat that had left her in the first hall came back now, up through the platform, and there was more of it than before. It went into her chest, to the place where the count was kept, and made room there.
 
-Then she found the sleepers. They were not warm, and they were not cold. They were only still: a breath drawn in and not yet let out.
+Then she felt the sleepers, far out in the land, and knew where they lay. The shrines had been warm points in her head, and the wells cold ones. These were still: a breath drawn in and not yet let out.
 
 "Two," she said.
 
@@ -136,17 +182,19 @@ Then she found the sleepers. They were not warm, and they were not cold. They we
 
 *They are two,* said the Flame.
 
-That was no help at all. But two and three made five, and she counted it twice, because she liked it.
+That was no help at all. But Oswald and Balthazar were waiting at home.
 
-Then she went to the edge. Far off to the south, past the woods and the fog, stood a grey cliff, and at the foot of it, too small to see, was a garden wall with a man sitting on it. The wind came up the side of the tower and pulled at the hide on her back.
+"Two more, and we would be five," she said. She counted it twice, because she liked it.
 
-There had been a bird once, at the lookout on the cliff. It had not flown so much as let go.
+Then she went to the edge, at a place where the railing stopped. The sun was low. One of the towers she had felt was really there, with an orange light in its crown. All round it the fog lay blue in the low ground, and further out it was red, as far as she could see. To the south, past the woods, stood a grey cliff. The garden wall at the foot of it was much too far away to see, but she knew that Balthazar was sitting there, looking north. The wind came up the side of the tower and pulled at the hide on her back.
 
-She took hold of the frame with her sore hands, and let go.
+The brown bird she had seen on the cliff had simply let go.
 
-For the length of one breath she simply fell. Then the air took the hide with a crack, and the straps bit into her shoulders, and the ground stopped coming up and began to slide. This was not falling. She was going *along*. The shadow of the thing ran ahead of her over the treetops, with her own shadow hanging in the middle of it.
+She took hold of the frame, and leaned out, until there was nothing under her.
 
-She leaned, and it turned south. The woods that had taken her all morning went by underneath. Then came the valley, full of fog, and she went out over the edge of it with her teeth shut, waiting for the cold and the count. Neither came. The dead trees passed beneath her boots, and the lovely blue, and it could not reach her. A noise was coming out of her. It was some time before she understood that she was shouting, and that there were no words in it, and that she was not afraid.
+For the length of one breath she fell. Then the air took the hide with a crack, and the straps bit into her shoulders, and the ground stopped coming up and began to slide. She was going *along*. The shadow of the thing ran beside her over the treetops, long in the low sun, with her own shadow hanging in the middle of it.
+
+She leaned, and it turned south. The Scavengers' camp went by underneath, and nobody in it looked up. Then came the valley, full of fog, and she went out over the edge of it with her teeth shut, waiting for the cold and the count. Neither came. The bridge that had cost her a whole morning lay below her, small and black, and then it was behind her. The dead trees passed beneath her boots, and the blue that had tried so often to choke her, and it could not reach her. A noise was coming out of her. It was some time before she understood that she was shouting, and that there were no words in it, and that she was not afraid.
 
 *This,* said the Flame, *we have not done before.*
 
@@ -156,7 +204,7 @@ It was always going down, a little, however she leaned, and her arms had begun t
 
 When she had got the frame off her face, Balthazar was there. He had run, with his back, and he could not speak. He was looking at the two birds. They went away over the roofs, each in its own crooked line.
 
-"Bluejays," he said at last. "I swore that I would land among the bluejays. There were hundreds of them then." He wiped his eyes with both hands. "And they flew straight. What was it like?"
+"Bluejays," he said at last. "I swore once that I would build wings, and fly, and land among the bluejays. And now you have done it for me. There were hundreds of them then." He wiped his eyes with both hands. "And they flew straight. What was it like?"
 
 She lay on her back in the grass and thought about how to tell him, because he would want it right.
 
@@ -166,7 +214,7 @@ At supper he told Oswald all of it, twice, as if he had been the one up there.
 
 ---
 
-By morning there was new skin on her palms, and she set out for the nearer of the two sleepers.
+In the morning she set out for the nearer of the two sleepers.
 
 This one said nothing about miracles. She stood in the open vessel in a brown hood with two dark feathers at its side, pale fur round her neck and a string of small skulls and teeth across her chest. Her eyes went to the doorway, and the roof, and the axe, and last of all to the person holding it.
 
@@ -256,7 +304,7 @@ Outside, in the sun, she stood and looked at the empty country.
 
 "Is there nobody else?"
 
-"There's five. With you."
+"There are five of us, with you."
 
 Emily nodded. Her eyes went slowly along the line of the trees and back again, looking for someone. Then she wiped her face with her sleeve.
 
@@ -288,7 +336,7 @@ The mortar was behind the door, as he had promised, and in the bottom of it, und
 
 ---
 
-It was the evening of the twenty-ninth day when she came up the last slope, and she could smell thyme.
+It was the evening of the twenty-ninth day when she came up the last slope, and she could smell mushrooms roasting.
 
 The workshop had its roof now, and beds under it. Along the sunny side of the well someone had dug a strip of earth and planted it in rows, with a little stick at the head of each. Emily put a bowl into her hands before she had the pack off.
 
@@ -342,7 +390,7 @@ Oswald put in a thick piece of oak. His jaw worked under the beard, but he did n
 
 Then it was quiet, and they were waiting for her.
 
-She had brought a stick, as the rest of them had. Now she stood in front of the fire with it and looked for a name. There was the guard at the door. There was Vettel, and the smith on his anvil, and the boy with the two blades. She had buried them, or closed their eyes, or left them where they sat. But they were not hers. They were only the ones she had found. Somewhere there had been people who were hers, and one of them might have said her name like that, low, with their back turned. She could not even miss them.
+She had brought a stick, as the rest of them had. Now she stood in front of the fire with it and looked for a name. There was the guard at the door. There was Vettel, and the smith on his anvil, and the boy with the two blades. She had buried them, or closed their eyes, or left them where they sat. But those were only the ones she had found. Somewhere there had been people who were hers, and one of them might have said her name like that, low, with their back turned. She could not even miss them.
 
 "I haven't got anybody," she said.
 
@@ -390,4 +438,4 @@ The fire in the middle of the square had burned down to red. She moved along the
 
 ---
 
-[← 8. The Ball](08-the-ball.md) · [Contents](README.md)
+[← 8. The Ball](08-the-ball.md) · [Contents](README.md) · [10. The Springs of the Elixir →](10-the-springs-of-the-elixir.md)
