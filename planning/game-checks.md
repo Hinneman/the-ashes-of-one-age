@@ -46,13 +46,17 @@ Everything the sources don't settle, one section per chapter. Tick a question wh
 
 ## Coming chapters
 
-### Ch. 12: Dig
+### Ch. 12: Dig (drafted)
 
-- [ ] 📷 The way from the Springlands into the Revelwood, and the first view of it.
-- [ ] 📷 One Revelwood Elixir Well, from outside and at the bottom, with its root.
-- [ ] 📷 Highcross, and the pillar that Sameth was tied to.
-- [ ] 📷 The Gem Forge in the Springlands. What is the place called?
-- [ ] 📷 The Shroud Lair, and the Fell Banshee. How does it move and attack?
+- [ ] 📷 The way from the Springlands into the Revelwood, and the first view of it. Now: huge mossy trunks and mist (wiki picture).
+- [ ] 📷 One Revelwood Elixir Well, from outside and at the bottom, with its root. Is there a tavern beside one? Now: square stairs, right behind a ruined tavern.
+- [ ] 📷 Highcross. Now: high on a ridge, empty, with a cellar.
+- [ ] 📷 The mine called the Mark of Sameth: the mycelium pillar, and where the crucible lies. Now: the pillar stands in the first big cave, the crucible beside an anvil at the back.
+- [ ] 📷 The Gem Forge in the Springlands: what is around it, and is it inside the Shroud? Now: a small dark hall with broken jars, free of Shroud.
+- [ ] 📷 The Shroud Lair: the entrance, and what it looks like inside. Now: a hole in the rock and a winding cave.
+- [x] 📷 What does the Fell Banshee look like?
+  **Answer:** from your screenshot of 14 December (bible §4).
+- [ ] How does the Fell Banshee fight? Now: it floats out of reach and throws two lights that follow Ada if she runs, but stop at rock.
 
 ### Ch. 13: Munchkin
 

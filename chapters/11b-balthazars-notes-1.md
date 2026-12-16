@@ -16,7 +16,7 @@ I then asked her to take off my ring and go in again. Eight. So the half minute 
 
 I do not enjoy the eight minutes. I have stood at the edge of the fog before, waiting for somebody to come out.
 
-**Strength.** On Day 6, she and Master Anders carried an oak beam across the square. They stopped twice to rest. On Day 30 she carried its twin out of the long house alone, before breakfast. I have measured the beam. It weighs as much as two grown men. Master Anders asks me not to write down what he said.
+**Strength.** Before my time, on Day 6, she and Master Anders carried an oak beam across the square. He tells me that they stopped twice to rest. On Day 30 she carried its twin out of the long house alone, before breakfast. I have measured the beam. It weighs as much as two grown men. Master Anders asks me not to write down what else he said.
 
 **Flight.** Day 23, from the top of the Spire to the grass below the last house. I had the sand-glass in my hand the whole time. I forgot to turn it. ~~I was~~ I had something in my eye.
 
@@ -38,4 +38,4 @@ She is asleep now. I have not measured that.
 
 ---
 
-[← 11. Longkeep](11-longkeep.md) · [Contents](README.md)
+[← 11. Longkeep](11-longkeep.md) · [Contents](README.md) · [12. Dig →](12-dig.md)

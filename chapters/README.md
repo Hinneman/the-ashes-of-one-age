@@ -18,5 +18,6 @@ A novel set in Embervale. A woman with no memory wakes in a Cinder Vault with an
 10. [The Springs of the Elixir](10-the-springs-of-the-elixir.md)
 11. [Longkeep](11-longkeep.md)
     - [Balthazar's Notes: Day 34](11b-balthazars-notes-1.md)
+12. [Dig](12-dig.md) (WIP)
 
 *The novel is being written; more chapters will follow.*
