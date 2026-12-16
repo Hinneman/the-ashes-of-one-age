@@ -326,7 +326,7 @@ The way there led twice through the fog. The cold was slow to find her. Since th
 
 She got soot on her to the shoulder, and skinned her knuckles, and somewhere below her a door ground open.
 
-The tower stood above the fog, but the dark was inside it. Something had been scratching in the basement. Now the scratching stopped, all at once. Two points of light came up the steps toward her, low down, and she had the axe up before she saw that they were green.
+The top of the tower stood clear of the fog, but the basement was deep in it, and dark as well. Something had been scratching down there. Now the scratching stopped, all at once. Two points of light came up the steps toward her, low down, and she had the axe up before she saw that they were green.
 
 A cat walked past her boots with a rat in its jaws. It gave her one look and went on up the stairs.
 
