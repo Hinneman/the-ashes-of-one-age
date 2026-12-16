@@ -18,6 +18,10 @@ I do not enjoy the eight minutes. I have stood at the edge of the fog before, wa
 
 **Strength.** On Day 6, she and Master Anders carried an oak beam across the square. They stopped twice to rest. On Day 30 she carried its twin out of the long house alone, before breakfast. I have measured the beam. It weighs as much as two grown men. Master Anders asks me not to write down what he said.
 
+**Flight.** Day 23, from the top of the Spire to the grass below the last house. I had the sand-glass in my hand the whole time. I forgot to turn it. ~~I was~~ I had something in my eye.
+
+Her arms shook for an hour afterwards. I have that only from Master Anders. I was talking.
+
 **Roots cut.** One. She keeps the count herself, on a doorframe, with the end of her sword. She says that her arms were stronger the same day. She did not ask for it. She was not asked, either.
 
 **Flasks.** Brewed since my mortar came home: five. One to Master Anders, for a burnt thumb. He says that it tastes of boots. One to the subject, this evening, for an elbow and a knee. "I'm not hurt," she said, and bled on this page. (See stain.) Both had closed before supper was over. My flask did some of that. It did not do all of it.
