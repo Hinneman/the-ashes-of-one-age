@@ -106,12 +106,17 @@ Everything the sources don't settle, one section per chapter. Tick a question wh
 
 - [x] 📷 The "Maelstrom" construction site, the ward, and the spiral scratched into its wall.
   **Answer:** `Other/Springlands -  The maelstrom` (the site is in the Revelwood): a ruined stone fortress in the Shroud by the water, a broken arch, battlements, lanterns, wooden walkways over glowing blue water, blue Shroud growth on the walls, enemies on the battlements. The ward is a small makeshift room: wooden shelves, a plank table with a candle, a skeleton with a faint blue glow, barrels, fungus pods in the wall; the patient reports lie there. Broken stone stairs lead down past blue growth, Walker's notes on boards along them. No spiral on any wall: Walker only traced it with his finger (A.052). Ch. 14: the wall is bare (outline)
-- [ ] 📷 The tunnel below it, and what is at the bottom.a
+- [x] 📷 The tunnel below it, and what is at the bottom.
+  **Answer:** no tunnel below the Maelstrom. Below it is deadly Shroud, red even at the highest Flame level. Walker's tunnel is his vision. Ch. 14: Ada goes down the broken stairs to where the deadly Shroud begins and stops at its edge; the fused faces are something she sees in the fog, or thinks she does (outline, bible §4)
 
 ### Ch. 15: Blue Fire
 
-- [ ] 📷 Westcott: the square and the tavern.
-- [ ] 📷 The gates and walls of Pikemead's Reach, inner and outer.
+- [x] 📷 Westcott: the square and the tavern.
+  **Answer:** `Other/Westcott and Pikemans reach` (`…213235` to `…213415`): the square, the well and the houses (bible §4). The tavern isn't identified in the screenshots.
+- [ ] 📷 Which building in Westcott is Martha's inn (where her diary lies)?
+- [x] 📷 The gates and walls of Pikemead's Reach, inner and outer.
+  **Answer:** the outer gate and walls, same folder (`…213628` to `…213903`; bible §4). The inner gates are still open, below.
+- [ ] 📷 The inner gates of Pikemead's Reach, the ones Gormander shut on the poor.
 
 ### Ch. 16: The Pike
 
