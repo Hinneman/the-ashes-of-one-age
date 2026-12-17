@@ -1,5 +1,5 @@
 # The Ashes of One Age
 
-A novel of Embervale
+An Enshrouded story
 
 Hinneman

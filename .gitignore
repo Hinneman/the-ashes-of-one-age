@@ -8,3 +8,4 @@ time-report.py
 
 # Built PDF and its intermediate HTML.
 book/out/
+__pycache__/
