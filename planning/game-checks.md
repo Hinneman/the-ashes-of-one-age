@@ -23,7 +23,8 @@ Everything the sources don't settle, one section per chapter. Tick a question wh
   **Answer:** three red, one green or yellow; the shock comes from the eyes, `Other/Chapter 6 - The Sanctum` (Ch. 6 and bible §1 updated; the chapter keeps two, both red)
 - [x] Is there a column of pink light above the brazier inside?
   **Answer:** no: an orange flame, pink higher up, then violet smoke (Ch. 6 and bible §1 updated; the fireflies and the night Fell are in bible §1)
-- [ ] What colour is the bats' shock when it leaves the eyes? Now: a blue-white thread, like lightning.
+- [x] 📷 What colour is the bats' shock when it leaves the eyes? Now: a blue-white thread, like lightning.
+  **Answer:** red, and shaped like a slash: three curved strokes, like claw marks, `Other/Bats` (Ch. 6 and bible §1 updated)
 
 ### Ch. 9: The Spire
 
@@ -70,24 +71,42 @@ Everything the sources don't settle, one section per chapter. Tick a question wh
 
 ### Ch. 12: Dig (drafted)
 
-- [ ] 📷 The way from the Springlands into the Revelwood, and the first view of it. Now: huge mossy trunks and mist (wiki picture).
-- [ ] 📷 One Revelwood Elixir Well, from outside and at the bottom, with its root. Is there a tavern beside one? Now: square stairs, right behind a ruined tavern.
-- [ ] 📷 Highcross. Now: high on a ridge, empty, with a cellar.
-- [ ] 📷 The mine called the Mark of Sameth: the mycelium pillar, and where the crucible lies. Now: the pillar stands in the first big cave, the crucible beside an anvil at the back.
-- [ ] 📷 The Gem Forge in the Springlands: what is around it, and is it inside the Shroud? Now: a small dark hall with broken jars, free of Shroud.
-- [ ] 📷 The Shroud Lair: the entrance, and what it looks like inside. Now: a hole in the rock and a winding cave.
+- [x] 📷 The way from the Springlands into the Revelwood, and the first view of it. Now: huge mossy trunks and mist (wiki picture).
+  **Answer:** `Other/Revelwood - Mark of Sameth`: a rocky gorge, a Dire Wolf under an overhang, then sunny broadleaf woods with boars and an Ancient ruin (bible §4; Ch. 12 has no journey, so nothing changed)
+- [x] 📷 One Revelwood Elixir Well, from outside and at the bottom, with its root. Now: square stairs, right behind a ruined tavern.
+  **Answer:** `Other/Revelwood Elixir Well`: much like the Springlands wells; wooden stairs and platforms down the sides, the red root at the bottom (Ch. 12: the stairs are wooden now; bible §4)
+- [x] Is there a tavern beside a Revelwood Elixir Well? Now: the third well is right behind a ruined tavern.
+  **Answer:** no, at none of them; well 2 has a windmill (`Other/Revelwood Elixir Well 2`). Well 3, the one closest to the Springlands, is `Other/Revelwood Elixir Well`. Ch. 12: the tavern keeper's page now lies at the third well itself, as in the game (found near `deepforest_ElixirWell_03`); the ruined tavern and the two mugs are cut (bible §4, outline)
+- [x] 📷 The Revelwood Spire. **Answer:** `Other/Revelwood Spire`: like the Springlands Spire, with lightning and rolling fire in the halls (bible §4; the climb stays offstage)
+- [x] 📷 Highcross. Now: high on a ridge, empty, with a cellar.
+  **Answer:** not a place in the game, only an internal label; dropped. Ch. 12: Samuel's letters lie together on the way to the mine, no village described (bible §4)
+- [x] 📷 The mine called the Mark of Sameth: the mycelium pillar, and where the crucible lies. Now: the pillar stands in the first big cave, the crucible beside an anvil at the back.
+  **Answer:** the quarry and its camp, `Other/Revelwood - Mark of Sameth`. No mycelium pillar (only in the Shroud, and there is none there); the crucible has to be dug out; the Scavengers are awake (no enemy sleeps), with red barrels to blow up. Ch. 12 rewritten: barrels, a fight, the green Scavenger, the papers at the anvil, the crucible dug out of a spoil heap (bible §4, §6)
+- [x] What is the green Scavenger with two blades called (Mark of Sameth)?
+  **Answer:** no name, and players hate them, so Ada names him: "Twice" (Ch. 12, told to Oswald)
+- [x] 📷 The Gem Forge in the Springlands: what is around it, and is it inside the Shroud? Now: a small dark hall with broken jars, free of Shroud.
+  **Answer:** all Gem Forges are in the Shroud; any of the Springlands ones will do. Ch. 12: the forge stands in the fog north-east of Longkeep, its fuel gone, gold drops along the Fell's track; no jars (bible §11, Gems)
+- [x] 📷 If you pass a Gem Forge: what stands around it (ruins, rock, open ground)? Now: only the forge and its two pillars, in the fog.
+  **Answer:** `Other/Springlands - Gem Forge`: inside an Ancient building with columns and barred bronze doors, Fell outside, a lamp inside, a red light in the forge. Ch. 12 updated (bible §11, Gems)
+- [x] 📷 Inside the Mark of Sameth, and the crucible. **Answer:** `Other/Revelwood - Mark of Sameth` (`200007` on): tunnels, copper, rats, the anvil with the note; the crucible buried in a small room behind a wall of loose rock. Ch. 12 updated (bible §4)
+- [x] 📷 The Shroud Lair: the entrance, and what it looks like inside. Now: a hole in the rock and a winding cave.
+  **Answer:** `Other/Springlands - Shroud lair`: a fungus-grown crack in a rock wall, inside the Shroud, north-east of Longkeep; inside net-like fungus domes, and Archaic Essence growing in glowing pods. Ch. 12: the Fell fed the forge's fuel to the pods, and Ada cuts them to fuel the forge (bible §11, Gems)
+- [x] Birds in the sky (same folder, `201708`, `201719`): small, dark, high, scattered in loose flocks, hard to see. Bible §7's rule (rare and single, never a flock) is corrected; the text needed no change.
 - [x] 📷 What does the Fell Banshee look like?
   **Answer:** from your screenshot of 14 December (bible §4).
-- [ ] How does the Fell Banshee fight? Now: it floats out of reach and throws two lights that follow Ada if she runs, but stop at rock.
+- [x] How does the Fell Banshee fight? Now: it floats out of reach and throws two lights that follow Ada if she runs, but stop at rock.
+  **Answer:** exactly like that (as written)
 
 ### Ch. 13: Munchkin
 
-- [ ] 📷 A Rimgard army camp or tent, if one is left standing: colours, banner.
+- [x] 📷 A Rimgard army camp or tent, if one is left standing: colours, banner.
+  **Answer:** none in the game. The chapter is set in Rimgard, which is off the map, and the game text names no Rimgard camp. The camp is the novel's own [N]; ask the user for its colours and banner before writing them (Vorgoth's armour may show Rimgard's colours)
 
 ### Ch. 14: The Spiral
 
-- [ ] 📷 The "Maelstrom" construction site, the ward, and the spiral scratched into its wall.
-- [ ] 📷 The tunnel below it, and what is at the bottom.
+- [x] 📷 The "Maelstrom" construction site, the ward, and the spiral scratched into its wall.
+  **Answer:** `Other/Springlands -  The maelstrom` (the site is in the Revelwood): a ruined stone fortress in the Shroud by the water, a broken arch, battlements, lanterns, wooden walkways over glowing blue water, blue Shroud growth on the walls, enemies on the battlements. The ward is a small makeshift room: wooden shelves, a plank table with a candle, a skeleton with a faint blue glow, barrels, fungus pods in the wall; the patient reports lie there. Broken stone stairs lead down past blue growth, Walker's notes on boards along them. No spiral on any wall: Walker only traced it with his finger (A.052). Ch. 14: the wall is bare (outline)
+- [ ] 📷 The tunnel below it, and what is at the bottom.a
 
 ### Ch. 15: Blue Fire
 
