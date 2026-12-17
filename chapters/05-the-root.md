@@ -134,15 +134,15 @@ At the foot of the last stair a tunnel went on into the rock. Twenty paces, and 
 
 She stood at the edge of a cavern so wide she could not see its walls, only fog, and far off across it, hanging in the blue like a coal held up in a dark room, a red light.
 
-The floor of the cavern was grass, or had been: dark and stiff and dead, knee-high, and here and there among it grew thin stalks with tips that glowed a soft yellow, the only warm colour since the brazier. They made a field of small lights going away from her toward the red. She walked through it. Halfway across, between her and the red, something got up.
+The floor of the cavern was grass, or had been: dark and stiff and dead, knee-high, and here and there among it grew thin stalks with tips that glowed a soft yellow, the only warm colour since the brazier. They made a field of small lights going away from her toward the red. She walked through it. Halfway across, between her and the red, something turned round.
 
-It had been kneeling. Standing, it was taller than any man she had seen and a head taller than Oswald, built like the ones on the slope, the same long arms and the same blue points for eyes; but where they had been starved, this one had been fed. It wore armour, plates of it, black and old, and on its head a helm with two horns curving up from it. In both hands it held a blade so long that the point rested in the grass two full steps in front of its feet. And through a gap in the plates over its chest, small and hard, something glowed blue.
+It was taller than any man she had seen and a head taller than Oswald, built like the ones on the slope, the same long arms and the same blue points for eyes; but where they had been starved, this one had been fed. Scraps of old armour hung on its arms and shins. Its chest was bare, and from its head two horns stood up, thick and ragged. In both hands, across its body, it held a blade longer than it was tall. And low in its chest, small and hard, something glowed blue.
 
-It looked at her. Then it lifted the blade, all that length of it, and swept.
+It had seen her, and it came straight on. The blade went up over its head, all that length of it, and came down.
 
-She was not there. Her legs had thrown her flat before she thought of it, and the blade went over her with a sound like a sheet tearing, and behind it the yellow-tipped stalks fell all together in a long swathe, their lights going out as they fell, like sparks off a hammer.
+She was not there. Her legs had thrown her aside before she thought of it, and the blade hit the turf so hard that she felt it in her teeth. It went up again at once, and came down again, and she went back, and back.
 
-She came up with the sword in her hand. Her feet set themselves, left foot forward, weight low, as feet set that have stood in a line before and been shouted at until they got it right, and with the feet came something her knees knew and she did not. Big ones are slow. Don't be where it's going. Be where it's been.
+She had the sword in her hand. Her feet set themselves, left foot forward, weight low, as feet set that have stood in a line before and been shouted at until they got it right, and with the feet came something her knees knew and she did not. Big ones are slow. Don't be where it's going. Be where it's been.
 
 *Wait,* said the Flame.
 
@@ -150,11 +150,11 @@ The count said otherwise. The count said she had not got long, down here, and ev
 
 *Wait.*
 
-It came round again, overhead this time, and the blade came down where she had been and went into the turf a forearm deep, and for the space of one breath the thing leaned on it, dragging it free.
+Once more the blade came down where she had been. This time it did not go up again. It swept, low and wide, and she threw herself flat, and it went over her with a sound like a sheet tearing, and behind it the yellow-tipped stalks fell all together in a long swathe, their lights going out as they fell, like sparks off a hammer. The weight of the blade dragged the thing half round after it, and for the space of one breath it had its back to her.
 
 *Now.*
 
-She went in. Past the great arm, under the horns, round to the back of it where the plates did not reach, and the sword in both hands, at the backs of its knees, where in a man the cords would be.
+She went in. Past the great arm, under the horns, and the sword in both hands, at the backs of its knees, where in a man the cords would be.
 
 After that it was the same thing, again and again, and each time it was a little slower to turn. She never remembered all of it. The smell of it, like a cellar where something has died. Grass seed in her mouth. One blow she did not get clear of, that turned on the scrap plates over her chest and threw her down in the dead grass, the hinge-knuckle of the top plate bent in and the breath knocked out of her, the count going faster for it. In the old jacket it would have opened her. She got up. By then it was down on one knee, the blade dragging, and she did not wait for it to rise.
 
@@ -190,11 +190,11 @@ Something came up the haft of the axe into her hands then, or up out of the rock
 
 ---
 
-Of the lights left in the cavern, one was colder than the rest. It came from the great thing in the grass, from the gap in the plates over its chest: the blue, small and hard.
+Of the lights left in the cavern, one was colder than the rest. It came from the great thing in the grass, from low in its chest: the blue, small and hard.
 
 *Take it,* said the Flame.
 
-She would not have touched it otherwise. She knelt and put her hand in through the gap and drew it out. It was the size of a heart and heavy as a stone, and cold, and it did not beat. The heat in her chest drew away from it and would not come near.
+She would not have touched it otherwise. She knelt and put her hand in where the light was, and drew it out. It was a ball of blue light, nearly white in the middle, with pale threads that curled off it like hair under water. It was the size of a heart and heavy as a stone, and cold, and it did not beat. The heat in her chest drew away from it and would not come near.
 
 *The head also.*
 
@@ -202,11 +202,11 @@ She would not have touched it otherwise. She knelt and put her hand in through t
 
 *For the fire. Both of them.*
 
-The helm came off first, and the horns came with it; they had been the helm's, not the head's. Under it the head was crusted thick with growth, pale and hard, standing up from the skull in a crest of spikes like salt dried on a rock, and below the crest was a face. It had set long ago into a look of bitter disappointment, and nothing in it moved. It took the axe, and longer than she wanted, and she did not look at the face while she did it. When it came free it was heavier than any head had a right to be, and something inside it sloshed when she lifted it. She put it in Oswald's pack with the cold thing, and did not look at that either.
+Up close, the horns were not horns. The head was crusted thick with growth, pale and hard, standing up from the skull in spikes like salt dried on a rock, and on either side it had grown highest. Below it was a face. It had set long ago into a look of bitter disappointment, and nothing in it moved. It took the axe, and longer than she wanted, and she did not look at the face while she did it. When it came free it was heavier than any head had a right to be, and something inside it sloshed when she lifted it. She put it in Oswald's pack with the cold thing, and did not look at that either.
 
 Then the body went.
 
-It went as the one on the slope had gone, only slowly, as a big fire is slower to die than a small one. The blue came up off it like steam off hot iron dropped in water, and thinned, and drifted away into the clean air, and took the body with it, the plates and the long arms and all, until there was nothing in the grass but a heap of rust and old leather, and the long blade gone dull, and in among the rust, an axe.
+It went as the one on the slope had gone, only slowly, as a big fire is slower to die than a small one. The blue came up off it like steam off hot iron dropped in water, and thinned, and drifted away into the clean air, and took the body with it, the long arms and all, until there was nothing in the grass but a heap of rust and old leather, and the long blade gone dull, and in among the rust, an axe.
 
 It was a fighting axe, not a woodsman's, made for one hand, with a square head of grey steel and a square hole cut clean through the middle of the blade, and the haft wound tight with leather. She had not seen the brute carry it. Her hand closed on it anyway, and lifted it, and the weight was so exactly right that she stood there a moment with it raised, not sure whose idea that had been.
 

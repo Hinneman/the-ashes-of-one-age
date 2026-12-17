@@ -72,7 +72,7 @@ It took the two of them two days, and they quarrelled through both. Balthazar dr
 
 When it was done it looked like a kite for a very large child. He hung it on her back and pulled at each strap in turn until she staggered.
 
-"Flame doesn't give you wings, kid. I do. So bring them back." Then he reached behind him and put something heavy into her hands: an iron hook, bent over and ground to a point, with a rope through its eye, and a grip to shoot it from. "And that's for getting up. It shoots out, and it holds, and when you land it comes back to you. You can't jump off a thing till you're on top of it."
+"Flame doesn't give you wings, kid. I do. So bring them back." Then he reached behind him and put something heavy into her hands: an iron hook, bent over and ground to a point, with a rope through its eye. The rest of it he strapped to her forearm, under the bracer, where it hardly showed. "And that's for getting up. It shoots out, and it holds, and when you land it comes back to you. You can't jump off a thing till you're on top of it."
 
 "On top of what?"
 
@@ -102,7 +102,7 @@ The road climbed toward it, and the Scavengers had built a camp right across the
 
 If she could get up there, she might get round them.
 
-This time the first shot held, but the iron rang. The rope pulled her up the rock, with her boots kicking at the stone, and onto the planks, and the hook snapped back into its grip.
+This time the first shot held, but the iron rang. The rope pulled her up the rock, with her boots kicking at the stone, and onto the planks, and the hook snapped back to her arm.
 
 They had heard it. The whole camp lay below her, tents of brown hide and the faces between them, all turned up. And there was no way round. Past the end of the planks there was only air. Two of them were already climbing toward her.
 
@@ -156,7 +156,7 @@ So it could be counted. She stood at the edge and counted it, up and down, near 
 
 She ran with the holes going by on both sides of her boots. In front of her the far spikes were still standing. She ran straight at them, and they sank, and behind her she heard the near ones rise. Now the handle was close enough. She shot the hook at it without slowing down. It held, and the rope pulled her off the floor, and something hard tapped the sole of her boot from below.
 
-Then she was over the edge, and the hook was back in its grip. She lay on the ledge with her cheek against the stone and listened to the spikes go down, and come up, and go down.
+Then she was over the edge, and the hook was back on her arm. She lay on the ledge with her cheek against the stone and listened to the spikes go down, and come up, and go down.
 
 In the hall after that one, the floor was melted rock. It was red and it crawled, and a few square blocks stood up out of it, a long stride apart. She crossed them without stopping, because stopping was worse. Outside the bars of the window, the light had begun to turn gold.
 
@@ -200,9 +200,9 @@ She leaned, and it turned south. The Scavengers' camp went by underneath, and no
 
 "No!" she shouted. "Nor have I!"
 
-It was always going down, a little, however she leaned, and her arms had begun to shake. Ahead of her the cliff grew, and then there were roofs at the foot of it, and a thread of smoke. On the slope below the last house something small and dark was standing with its arms in the air. She steered for that. The grass came up much faster than it had looked from above. She hit it with both feet, and then with her knees, and then with most of the rest of her. Two birds went up out of the grass beside her, blue ones.
+It went wherever she leaned, but it was always going down, and faster than she wanted, and her arms had begun to shake. Ahead of her the cliff grew, and then there were roofs at the foot of it, and a thread of smoke. On the slope below the last house something small and dark was standing with its arms in the air. She steered for that. The grass came up much faster than it had looked from above. Her feet touched, and then she was rolling, over one shoulder and round, as smoothly as if she had planned it. Two birds went up out of the grass beside her, blue ones.
 
-When she had got the frame off her face, Balthazar was there. He had run, with his back, and he could not speak. He was looking at the two birds. They went away over the roofs, each in its own crooked line.
+When she had got the frame off her back, Balthazar was there. He had run, with his back, and he could not speak. He was looking at the two birds. They went away over the roofs, each in its own crooked line.
 
 "Bluejays," he said at last. "I swore once that I would build wings, and fly, and land among the bluejays. And now you have done it for me. There were hundreds of them then." He wiped his eyes with both hands. "And they flew straight. What was it like?"
 
@@ -332,7 +332,7 @@ A cat walked past her boots with a rat in its jaws. It gave her one look and wen
 
 "Evening," she said, when she could.
 
-The mortar was behind the door, as he had promised, and in the bottom of it, under the pestle, lay a ring. Writing ran round the metal, and the writing glowed: violet, the same violet that hung about a vessel while there was somebody asleep in it. She read it by its own light. Then she put it back where it had been and carried the whole thing home.
+The mortar was behind the door, as he had promised, and in the bottom of it, under the pestle, lay a ring. Writing ran round the metal, and the writing glowed: violet, the same violet that hung about a vessel while there was somebody asleep in it. She read it by its own light. By then the cold had begun to find her, so she put the ring back where it had been, and carried the whole thing up the stairs and home.
 
 ---
 

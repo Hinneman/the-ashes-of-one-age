@@ -80,7 +80,7 @@ The cleft opened out into old trees, and the trees stood back, and behind them t
 
 Something moved on the ledge above the doors.
 
-It came down off the stone into the air and hung there, wings out, and she saw that it was a bat: red in the body, red as a wound, on wide dark wings. It looked at her with its head on one side. Then the air around it crackled, and something came off it.
+It came down off the stone into the air and hung there, wings out, and she saw that it was a bat: red as a wound, on wide dark wings, and glowing, so that the grass under it was red too. It looked at her with its head on one side. Then its eyes flared, and the air crackled, and something came out of them.
 
 Light. A thread of it, blue-white, snapping across the space between them faster than an arrow, and it took her on the left forearm, and the arm was gone.
 
@@ -92,7 +92,7 @@ The first one came at her low, wings beating, and she stepped to meet it, and th
 
 Then it was quiet in front of the doors, and she stood there breathing, with her left arm hanging and starting, slowly, to come back, in pins and needles that went all the way down into the nails. The bracer on that arm had kept none of it out. Leather and fur and scrap iron were for teeth and blades; the light had not cared what she wore.
 
-The two of them lay in the grass, red and dark, smaller on the ground than they had looked in the air, and the smell of the storm hung over them and thinned.
+The two of them lay in the grass. The red had gone out of them, and they were only grey, and smaller on the ground than they had looked in the air, and the smell of the storm hung over them and thinned.
 
 She looked at the axe. There was nothing on it to speak of; it had gone through as if the bone of the wing were not there. The sword would have wanted two cuts for that, and she would not have had time for the second. Oswald had been right. It was good steel. Whoever had had it before had known that too, and it had not helped them.
 
@@ -106,7 +106,7 @@ It was one great hall. The walls went up and up into the cliff, dark stone bande
 
 And in the middle of the floor, on a stepped plinth of its own, a thing she knew.
 
-A round brazier of bronze, squat as a pot, pierced all over with holes, the holes glowing yellow. The same as the one in the ruins at the bottom of the hollow, burning in the blue where nothing should have burned. Out of the mouth of this one went up a column of light, straight up, pink and soft-edged and slowly turning, all the way up into the dark of the roof where she could not see it end.
+A round brazier of bronze, squat as a pot, pierced all over with holes, the holes glowing yellow. The same as the one in the ruins at the bottom of the hollow, burning in the blue where nothing should have burned. But the fire in the mouth of this one was orange only at the bottom. Higher up it turned pink, and above that it was hardly fire any more, only a violet smoke with small bright sparks in it, climbing toward the dark of the roof and fading before it got there.
 
 Beyond it, steps went up on the far side of the hall to an opening between two square pillars, and there a second fire burned, low down, in a dark bowl of bronze. It was not orange. It was rose and violet, and she felt it as well as saw it: a second warmth inside the first, like a coin of sun on a cold floor. Lower down on the steps, a small book lay open on a stand.
 
@@ -164,7 +164,7 @@ She looked at the thing in her hand. It turned, slowly, violet and white.
 
 *Then it is us.*
 
-The hall was very quiet. The lamps burned on their chains. Somewhere up in the dark of the roof the pink light went on turning, and she stood high on the steps of a temple full of fires that nobody fed, holding a soul in her palm, and the voice in her chest that called itself *we* had just told her what *we* was made of.
+The hall was very quiet. The lamps burned on their chains. Behind her the violet smoke went on climbing toward the dark of the roof, and she stood high on the steps of a temple full of fires that nobody fed, holding a soul in her palm, and the voice in her chest that called itself *we* had just told her what *we* was made of.
 
 "Is that what I am?" she said. "Some of it?"
 
@@ -180,7 +180,7 @@ She read it twice, and left it where it lay. It was not hers. Somewhere near, th
 
 She lay down on the lowest step, in the dip that other people's feet had worn, with the pack against her chest and the new axe beside her. The lamps burned on their chains all night. Nothing came.
 
-In the morning she went out through the bronze doors into the daylight, past the two red shapes in the grass, and did not look back.
+In the morning she went out through the bronze doors into the daylight, past the two grey shapes in the grass, and did not look back.
 
 ---
 

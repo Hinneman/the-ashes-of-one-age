@@ -10,39 +10,61 @@ Everything the sources don't settle, one section per chapter. Tick a question wh
 
 ### Ch. 5: The Root
 
-- [ ] How does the Thunderbrute attack? Now: it kneels until Ada comes, sweeps low with the long blade, then strikes down from above and the blade sticks in the ground.
-- [ ] 📷 What does a Shroud Core look like? Now: a cold blue glow, the size of a heart.
+- [x] How does the Thunderbrute attack?
+  **Answer:** it doesn't kneel; it turns to Ada as soon as it sees her, strikes several times from above, then sweeps (Ch. 5 and bible §1 updated; the screenshots also show that it wears no helm: the horns are fungus)
+- [x] 📷 What does a Shroud Core look like?
+  **Answer:** a ball of bright blue light with pale curling threads, `Other/Chapter 5 - The Root` (Ch. 5 and bible §1 updated)
 - [x] How does the root disappear when it is cut (does it fade, burn, fall apart)?
   **Answer:** it fades away in one go (Ch. 5 and bible §1 updated)
 
 ### Ch. 6: The Sanctum
 
 - [x] 📷 The bats outside the Sanctum: is there green under the red? How does the shock leave them (from the mouth, the wings, all round)?
-  **Answer:** only red, hard to see where it comes from (Ch. 6 and bible §1 updated)
-- [ ] Is there a column of pink light above the brazier inside? Now: yes.
+  **Answer:** three red, one green or yellow; the shock comes from the eyes, `Other/Chapter 6 - The Sanctum` (Ch. 6 and bible §1 updated; the chapter keeps two, both red)
+- [x] Is there a column of pink light above the brazier inside?
+  **Answer:** no: an orange flame, pink higher up, then violet smoke (Ch. 6 and bible §1 updated; the fireflies and the night Fell are in bible §1)
+- [ ] What colour is the bats' shock when it leaves the eyes? Now: a blue-white thread, like lightning.
 
 ### Ch. 9: The Spire
 
-- [ ] How does the glider handle: how fast does it sink, and how does it land?
-- [ ] 📷 What is the grappling hook shot from? Now: only "a grip".
-- [ ] 📷 The hall with the spikes: do they fill the whole floor, or only a strip? Now: the whole floor.
-- [ ] Can some of the Spire's switches be pushed by hand, or must they all be shot? Now: pushed by hand.
-- [ ] What colour is the writing on Balthazar's ring, if it can be seen?
+- [x] How does the glider handle: how fast does it sink, and how does it land?
+  **Answer:** it handles well, but sinks faster than you want; the landing becomes a smooth roll (Ch. 9 and bible §11 updated)
+- [x] 📷 What is the grappling hook shot from?
+  **Answer:** from the arm, though nothing can be seen there (Ch. 9 and bible §1 updated: strapped on under the bracer)
+- [x] 📷 The hall with the spikes: do they fill the whole floor, or only a strip?
+  **Answer:** the whole floor (as written)
+- [x] Can some of the Spire's switches be pushed by hand, or must they all be shot?
+  **Answer:** some can or must be pushed by hand (as written)
+- [x] What colour is the writing on Balthazar's ring, if it can be seen?
+  **Answer:** it can't be seen, so the violet glow stays as the novel's own (bible §11)
+- Balthazar and his vault: screenshots in `Other/Chapter 9 - The Alchemist` (bible, Balthazar)
 
 ### Ch. 10: The Springs of the Elixir
 
-- [ ] 📷 The entrance of the Egerton Salt Mines, with its timbers. Now: Balthazar's page hangs on them.
-- [ ] 📷 The view from the hill above the first Elixir Well: can the Braelyn Bridge be seen from there?
-- [ ] 📷 The view to the north from the last house in Longkeep's lane.
+- [x] 📷 The entrance of the Egerton Salt Mines, with its timbers.
+  **Answer:** `Other/Chapter 10`: posts and plank platforms at the way in (fits the text; bible §4)
+- [x] 📷 The view from the hill above the first Elixir Well: can the Braelyn Bridge be seen from there?
+  **Answer:** yes, its pillars stand in the fog to the west (bible §1; not mentioned in Ch. 10)
+- [x] 📷 The view to the north from the last house in Longkeep's lane.
+  **Answer:** road, ruined gateways, firs, and the Spire on its cliffs (bible §4)
 - [ ] Do bluejays fly in flocks?
+Answer: Birds are just heard, never seen
 
 ### Ch. 11: Longkeep
 
-- [ ] 📷 Cade: which hand is missing, left or right? Now: not said.
-- [ ] 📷 Cade's vault: where is it, seen from Longkeep (direction, how far), and what is around it? Now: a day's walk, no direction.
-- [ ] 📷 The house in Longkeep where the ration note lies, inside and outside. Is the captain's journal in the same house? Now: both in one long house across from the well.
-- [ ] 📷 The middle of the Braelyn Bridge: are there red barrels, and are there Scavengers? Now: one barrel under an arch; the Scavengers come from the north.
-- [ ] 📷 The middle pillar of the bridge, with its iron handle: can it be reached from both sides with the hook? Where is Cade's chest?
+- [x] 📷 Cade: which hand is missing, left or right?
+  **Answer:** the left, with a leather cuff and a clamp in its place, as far as `Other/the carpenter/232303` shows (Ch. 11 and bible §6 updated)
+- [x] 📷 Cade's vault: where is it, seen from Longkeep (direction, how far), and what is around it?
+  **Answer:** due east, down in the Shroud, with Fell in front of it, `Other/the carpenter` (Ch. 11 and bible §6 updated)
+- [x] 📷 The house in Longkeep where the ration note lies, inside and outside. Is the captain's journal in the same house?
+  **Answer:** the ration note is inside; the journal's place is not known, so the long house keeps both (as written)
+- [x] Are there Scavengers in the middle of the Braelyn Bridge?
+  **Answer:** maybe two, waiting when the player arrives (bible §4; the chapter keeps its dozen from the north)
+- [ ] Are there red barrels on or under the bridge? Now: one barrel under an arch.
+- [x] 📷 The middle pillar of the bridge, with its iron handle: can it be reached from both sides with the hook? Where is Cade's chest?
+  **Answer:** yes, from both sides; the chest is at the foot of the pillar, down in the Shroud, behind stone (bible §4)
+- [ ] 📷 What is the floating thing with the blue ring for an eye near Cade's vault (`Other/the carpenter/230959`), and how does it attack? Not in the text yet.
+Answer: check the Wiki, but it usually is behind a Fell spawn point, it casts a beam of blue light
 
 ## Coming chapters
 

@@ -168,11 +168,11 @@ It did not say why it had not told her, and it did not say that it was sorry. Bu
 
 ---
 
-There was one more sleeper, further away than the others. Balthazar had built that vessel too, and the next morning he told her where it stood. This time he did not wait for the right moment. It was a day out and a day back.
+There was one more sleeper, further away than the others. Balthazar had built that vessel too, and the next morning he told her where it stood: in the east, at the bottom of a valley full of fog. This time he did not wait for the right moment. It was a day out and a day back.
 
 "What do I spy with my little eye?" said the man in the vessel. "And it *is* little, and I've only the one, so don't be standing too far off!"
 
-There was a black patch over the other. The top of his head was bald and shining, and from the sides of it red hair stuck out in all directions and ran down his cheeks into an enormous red moustache. He wore a leather apron with great iron rings at the shoulders. He held out an arm for her to shake, and there was no hand on the end of it.
+There was a black patch over the other. The top of his head was bald and shining, and from the sides of it red hair stuck out in all directions and ran down his cheeks into an enormous red moustache. He wore a leather apron with great iron rings at the shoulders. He held out his left arm for her to shake, and there was no hand on the end of it, only a leather cuff with an iron clamp.
 
 "Ah. Wrong one," he said, and gave her the other. "I do that every time. The great Cade Hawthorn! Carpenter. Artist, if ye ask me, and ye should. And who are ye?"
 
@@ -180,7 +180,7 @@ There was a black patch over the other. The top of his head was bald and shining
 
 It was the first time she had been asked since she had an answer. She walked the first mile home without feeling her feet.
 
-He talked the whole way. He had seven aunts, and the finest was called Braelyn. When he was grown he had built a bridge and put her name on it.
+That mile was uphill and through the fog, wide of the Fell, and she made him hold a wet cloth over his nose and mouth. He talked through the cloth, and when it was off he went on talking. He had seven aunts, and the finest was called Braelyn. When he was grown he had built a bridge and put her name on it.
 
 "And ye'll have been over it!" said Cade. "Black stone, and gateways all the way across? It's the best thing I ever made. Did ye stop in the middle? Everybody stops in the middle."
 

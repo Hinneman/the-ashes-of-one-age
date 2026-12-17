@@ -42,7 +42,7 @@ Today's sheet was as beautiful as the others. The lines were fine and black and 
 
 "We noticed that. It was the same with the gate."
 
-They both looked down at the gate. That was only what the men called it, for it led nowhere. Two dark pillars stood in the hollow, higher than any house in Meldore had a need to be. An axle hung with chains ran from one to the other. Above the axle, great spikes of blue-green metal curved in from both sides, like claws, and did not quite meet.
+They both looked down at the gate. That was only what the men called it, for it led nowhere. Two dark pillars stood in the hollow, higher than any house in Meldore had a need to be. An axle hung with ropes ran from one to the other. Above the axle, great spikes of blue-green metal curved in from both sides, like claws, and did not quite meet.
 
 "Five days, that took us," said Walker. "I've known a pigsty take longer."
 
@@ -270,7 +270,7 @@ Balthazar sat down on an empty cart and ate his bread. When he looked up again, 
 
 ---
 
-He was home two evenings later. From the top of the tower he could see a long way south, and in every valley lay the fog, shining softly, with the dead trees standing up out of it. It made no sound. Once there would have been birds at this hour.
+He was home two evenings later. From the top of the tower he looked out at the cliffs and the green woods. In all the low ground between them lay the fog, shining softly, with the dead trees standing up out of it. It made no sound. Once there would have been birds at this hour.
 
 Something hit the wall beneath the window.
 
