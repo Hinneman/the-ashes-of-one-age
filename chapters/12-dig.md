@@ -2,7 +2,7 @@
 
 *The Revelwood. Fifty-one days since waking.*
 
-The trees were so old that the village well at Longkeep would have fitted inside one of them. Moss grew up their trunks, higher than Ada could reach, and the mist hung between them all day. It was only mist. She had needed two days to believe that. The Shroud lay lower down, round the wells, and since the Flame had been fed again it was blue for her here, and not red.
+The trees were so old that the village well at Longkeep would have fitted inside one of them. Moss grew up their trunks, higher than Ada could reach, and the mist hung between them all day. It was only mist. She had needed two days to believe that. The Shroud lay lower down, round the wells, and since the Flame had been strengthened again it was blue for her here, and not red.
 
 This was the third well. She had found the first two by the cold points in her head, and cut what grew at the bottom of them. At each of them somebody had left a page.
 
@@ -10,11 +10,11 @@ The man at the first well had been one of the builders. One night there was a st
 
 The page at the second well was from a father. His little boy had a new friend, who came at night and wanted the two of them to dig. So the father changed the locks, and nailed boards over the window. Two weeks later the friend was floating at the end of the father's own bed. He had a sick, broken face, and he said one word. After that the father went and helped to build the well.
 
-The third page was in a tavern. The roof was gone, but two mugs still stood on the table by the hearth, across from each other. One was clean inside. The other had a dark ring near the top, and more rings below it, all the way down, where the ale had dried up a little at a time. Nobody had ever drunk it.
+The third page lay here, at the edge of this well, under a stone so that the wind would not take it. A man who kept a tavern had written it. The builders from this well had been his best customers, until the work was nearly done and they had no time to come in. Then on a slow evening, just as he was closing, a stranger came in who looked ill. He wanted to share a pint, and he talked for hours about the power that lay under the ground. When he was gone, the tavern keeper saw that he had not touched his own ale, and that his heart was racing. So he had come here, to see the well finished.
 
-She found the page behind the bar. A stranger had come in on a slow evening, just before closing, and he had looked ill. He had talked for hours about the power that lay under the ground. When he was gone, the tavern keeper saw that he had not touched his own ale, and that his heart was racing. From that day on he could think only about the well.
+Of his tavern there was nothing left that she could see.
 
-Ada laid the three pages side by side on the bar.
+Ada laid the three pages side by side on the stone.
 
 "It's the same man," she said. "Balthazar saw him too, by the well at home. He never spoke to Balthazar."
 
@@ -34,7 +34,7 @@ The Flame was silent for some time.
 
 ---
 
-The well was behind the tavern. Square stairs went down round the sides of the shaft, and at the bottom the Fell were waiting, as they had waited at the other two.
+The way into the well was a few steps off. Wooden stairs went down round the sides of the shaft, from one platform to the next, and at the bottom the Fell were waiting, as they had waited at the other two.
 
 She had noticed something at the second well. When one of the Fell died, down there in the blue, it burst into light as they always did, and the light drifted past her. And each time the cold in her chest drew back a little. It was one breath, no more than that. But it was a whole breath, and it was hers.
 
@@ -58,11 +58,11 @@ She did not answer. But she walked the rest of the way up more slowly, and she k
 
 ---
 
-The village of Highcross stood high on a ridge, and it was empty. Oswald had sent her that way. He wanted his crucible, the big pot that he used for melting iron. He had left it behind when he went into the vessel, and he would bet his beard, he said, that the Scavengers had it now. "And they'll be using it for soup." There was a mine near Highcross, and that was where they were.
+Oswald had sent her north. He wanted his crucible, the big pot that he used for melting iron. He had left it behind when he went into the vessel, and he would bet his beard, he said, that the Scavengers had it now. "And they'll be using it for soup." The Scavengers had a mine in the Revelwood, and that was where they were.
 
-In a cellar under one of the houses there were bottles on the floor, dozens of them, all empty, and two letters. They were from a man called Samuel to his brother. In the first one he had stolen a little Elixir from the village. Nobody would miss it, and his brother must come and drink it with him. In the second he felt like a new man, and they should go and steal the rest tonight. *If you have a shred of loyalty to me,* he wrote.
+On the way she found three letters, lying together. They were from a man called Samuel to his brother. In the first one he had stolen a little Elixir from the village still. Nobody would miss it, and his brother must come and drink it with him. In the second he felt like a new man, and they should go and steal the rest tonight. *If you have a shred of loyalty to me,* he wrote, and he would wait in his secret cellar at midnight.
 
-A third letter lay in the house upstairs, on the brother's table. The brother had not come. So Samuel was going to dig his own wells, and have all the Elixir in the world. He was finished with the old ways, and with the old names. He was not Samuel any more. He was Sameth.
+The brother had not come. In the third letter Samuel was going to dig his own wells, and have all the Elixir in the world. He was finished with the old ways, and with the old names. He was not Samuel any more. He was Sameth.
 
 Ada read that twice.
 
@@ -72,21 +72,39 @@ Ada read that twice.
 
 "You called me Flameborn for a month."
 
-The Flame did not say anything to that, and she was a little ashamed of it. She put the letter back on the brother's table.
+The Flame did not say anything to that, and she was a little ashamed of it. She put the letters back where she had found them.
 
-She reached the mine before sunrise. There were Scavengers everywhere, round the entrance and inside it, asleep among their blue flasks. The only guard had his chin on his chest. She looked at him for a while. He was snoring. Then she stepped over his legs.
+She reached the mine in the grey before sunrise, and lay for a long time on the rock above it, looking down. It was a pit, cut deep into dark stone, with scaffolding that climbed its walls in tiers and holes that went into the rock from every level. Sharpened stakes stood round the way in, with fires burning among them. Down below, round a great fire of leaning timbers, the Scavengers were awake. They were always awake. In all the weeks since the bridge she had never once found one asleep.
 
-In the first big cave the threads of the fungus had grown together into a pillar, pale and thick, from the floor to the roof. A man had been tied to it once. Most of him had gone into the pillar by now, and the rest was bones and rope. Three papers hung beside him on a nail. The first gave an order: Sameth wanted more wells, so they must dig. On the second the diggers had answered him. He had promised Elixir for everybody, and he had kept it for himself, while they died in his tunnels. The third said that Sameth was dead, and that he would hang here as a warning. From now on they would have a good leader, and an honest one.
+There were too many to fight one at a time. But there were barrels down there as well, red and fat and bound with iron: one by the fire, one at the foot of a ladder, two under a walkway.
 
-Somebody turned over in the dark, and muttered, and slept on. They were still here, and they were still digging.
+She strung the bow. Her hands knew a little more about it than they had at the bridge. Not much more.
 
-The crucible stood beside an old anvil, at the back. It did have soup in it. She poured it out, slowly, so that it made no noise, and tied the pot on her back. On the way out she stopped once more at the pillar.
+The first arrow hit the barrel by the fire. The noise came back off every wall of the pit at once, and she knew it, as she had known it at the bridge, and then there was no time to know anything. Fire went up into the scaffolding. Men were running, and some of them were not. She missed the barrel at the ladder. The next arrow found the two under the walkway, and the walkway came down, with what had been on it.
+
+Then she went down the ladder with the sword in her hand.
+
+The ones who were left came at her one at a time, with their ears still ringing, and she took them one at a time. Then a man came out of a hole in the rock who was not like the others. He was grown over with green, like crystal, and there was a green light in his face, and he had a blade in each hand. He was fast. He was faster than she was. The first blade opened her sleeve and the skin under it while she was still lifting the sword, and the second was already coming. She got the sword in its way, and the blow went up her arm to the shoulder. He did not stop. Left, right, left, and each one hit like Oswald's hammer, and she gave ground, and gave ground, until there was a post of the scaffolding at her back.
+
+He drew both arms back at once. It was the only opening he had given her, and she saw it a moment before it came. She went in under the blades.
+
+Afterwards she sat on a crate, and held her arm, and waited for her hands to stop shaking.
+
+The tunnels went into the rock under frames of timber, with rails for the carts along the floor and a lantern here and there. The walls were knobbed with copper, red-brown, like a scab. Rats as big as dogs lived down there, and she killed two. In the first side tunnel there was an old anvil against the rock, and on it and beside it lay three papers. The first gave an order: Sameth wanted more wells, so they must dig. On the second the diggers had answered him. He had promised Elixir for everybody, and he had kept it for himself, while they died in his tunnels. The third said that Sameth was dead, and that they had tied up his body as a warning. From now on they would have a good leader, and an honest one.
+
+She did not go and look for the body.
+
+The crucible was not by the anvil. At the end of the tunnel the rock had been walled up, badly, with loose stone, and there was a draught coming through it. She broke it open with a pick that somebody had dropped. Behind it was a little room that somebody had made his own: crates, a candle, broken boards, and a pot on a small fire, with something in it that steamed. In the middle of the floor the earth had been dug and stamped flat again. She dug where it was softest, and it took a long time, and then the pick rang on iron. The crucible was dark and round, with a band of iron about its neck, and it was full of earth to the brim.
+
+Nobody had made soup in it. The soup was in the other pot.
+
+She tied the pot on her back. On the way out she stopped once more at the anvil.
 
 Every paper said Sameth. Nobody had written down the other one.
 
-"Samuel," she said, very quietly, because somebody ought to.
+"Samuel," she said, because somebody ought to.
 
-Then she stepped over the guard's legs again.
+Then she climbed out of the pit, past the fire, which was still burning.
 
 ---
 
@@ -114,7 +132,15 @@ She stepped onto it. There was light, and there was one step, and somebody was s
 
 ---
 
-"Soup," said Oswald. He had his whole head inside the crucible. "I *told* you. Twenty years I looked after this pot." He held it up to the light and turned it round, and his voice was not quite steady. "Well. It's cleaner than I left it. Now I can build a smelter, kid, and then you'll see some iron."
+"Dirt," said Oswald. He had his whole head inside the crucible. "They *buried* it. Twenty years I looked after this pot." He held it up to the light and turned it round, and his voice was not quite steady. "Well. Not a crack in it. Now I can build a smelter, kid, and then you'll see some iron."
+
+Then he saw her sleeve. "And what did that?"
+
+"A green man with two blades. He did everything twice." She thought about it. "I called him Twice."
+
+"Did he answer to it?"
+
+"Not for long."
 
 Before she did anything else, Ada had gone to the house with the notches and cut three new marks into the doorframe. Now there were four.
 
@@ -164,7 +190,7 @@ She got up, and took her bow from the wall, and went down the lane with the arro
 
 "You want to give her something to do," Balthazar said to Ada the next morning. "So do I. But I have nothing for her. I have something for *you*."
 
-He had been reading again. The Ancients had powered their tools with gems, he said, stones from very deep down, which hold on to whatever power passes by them. He had wondered for years if a person could carry such a thing. "The answer is no. Please never ask me how I know. But a *sword*, my friend!" There was an old forge for it, an Ancient one, a day to the south, past the wood that was called Moth's Grove. And it needed a fuel, which the Ancients had kept there in jars.
+He had been reading again. The Ancients had powered their tools with gems, he said, stones from very deep down, which hold on to whatever power passes by them. He had wondered for years if a person could carry such a thing. "The answer is no. Please never ask me how I know. But a *sword*, my friend!" There was an old forge for it, an Ancient one, north-east of the village, down in the fog. And it needed a fuel, a light that the Ancients had called essence. "The Fell are fond of it, I am told. I would go soon."
 
 "There's nothing more I can do for that sword," Oswald said. "It's scrap. It's the best scrap in Embervale. But I can't make it into something else."
 
@@ -176,11 +202,11 @@ So Ada went. She passed Athalan at the last house. Athalan was sitting on the ga
 
 Somebody had been at the forge before her.
 
-It stood in a small hall of dark stone, between two pillars hung with bronze rings. It was an arch of bronze on a round base, and at the top of the arch hung a great bronze gourd with one bright light in it. Nobody had touched that. But all along the walls the jars had been pulled down and broken open. In one of them, at the very bottom, there was still a little of what they had held. It was gold, and it was made only of light. It turned round and round in the broken jar like water going down a drain.
+It stood in the blue, in an Ancient house of dark stone between the rocks, with round columns at its corners and tall doors of bronze bars, and she had been counting since the edge of the fog. Two Fell stood at the doors. She took her breath back from them, and went in. A lamp still burned on the wall inside, and pale threads of fungus hung from the beams. The forge was an arch of bronze over a round basin, and in the top of the arch hung a great bronze gourd with one red light in it. Nobody had touched that. But the basin, where the fuel should have been, was empty, and a few drops of something gold lay spilled on the stone. It was made only of light. It turned round and round on itself like water going down a drain, and then it went out.
 
-In the dust on the floor were footprints. There were a great many of them, all from bare feet. The Fell had come in the night, and they had all gone home the same way.
+All round the basin were footprints, a great many of them, all from bare feet. The Fell had been here, and they had all gone home the same way, and here and there along their track another drop of gold was going out.
 
-She tied a cloth over the jar with the gold in it, to keep it for later, and followed them. They led across the hill, into a hollow, and up to a hole in the rock. Blue fog was lying in it.
+She followed them. They led across the slope, between fungus as big as barrels, to a crack in a wall of rock that was grown all over with it. There was a blue light inside.
 
 *There is not breath enough,* said the Flame. *Not to go to the end of it and return.*
 
@@ -196,13 +222,13 @@ The Flame did not like that. She could feel it, close and hot behind her ribs. B
 
 ---
 
-The cave turned left, and then right, and then left and down. She counted, as she always did, but it had never been like this before. Every turn took some breath away, and then there was something crouching in the blue ahead of her, and the sword went out, and some of it came back. Once there was nobody for a long way. The cold climbed up into her throat, and she began to run. It was not to get away from them. She was looking for one.
+The cave turned left, and then right, and then left and down. In places the fungus had grown up into great domes, like nets of blue rope, taller than a house. She counted, as she always did, but it had never been like this before. Every turn took some breath away, and then there was something crouching in the blue ahead of her, and the sword went out, and some of it came back. Once there was nobody for a long way. The cold climbed up into her throat, and she began to run. It was not to get away from them. She was looking for one.
 
 She found it. The light went past her, and she stood there with her mouth open and breathed, and it was the best thing that she had ever tasted.
 
 Nobody said anything about being glad.
 
-At the end, the walls went back and the roof went up. Broken jars lay all over the floor, and the gold had run out of them, and it lay in a pool, turning slowly. Something was hanging in the air above it, with its back to her. It was drinking the light out of the pool through its hands.
+At the end, the walls went back and the roof went up. Pale pods stood all over the floor on dark stalks, as big as a man's head, and every one of them glowed gold from inside. So that was where the light from the forge had gone. They had fed it to these. Something was hanging in the air above them, with its back to her, and it was drinking the light out of the nearest pods through its hands.
 
 It turned round.
 
@@ -228,7 +254,7 @@ Her breath was nearly finished. There was nobody else in this cave to take it fr
 
 She stepped out again. This time she did not look at the eyes, or at the hands that were opening. She looked only at the blue light in the middle, and let the arrow go, and then, because there was no time to hide, another one.
 
-The smoke went out from under it, and it came down, slowly at first, and then all at once, into the gold. Ada was there before it could get up. The sword knew where to go.
+The smoke went out from under it, and it came down, slowly at first, and then all at once, among the pods. Ada was there before it could get up. The sword knew where to go.
 
 Then the light came. It was not one breath. It was all of them. It came up round her, blue and gold together, and went on and on, and filled her down to the soles of her feet. She stood in it with her eyes shut, and her arms had opened by themselves.
 
@@ -236,9 +262,11 @@ When it was over, her face was wet. She wiped it, and did not think about why.
 
 In the middle of the floor lay a red stone, as big as the top of her thumb, in a ring of dark metal. It was still warm.
 
+She cut the pods from their stalks, as many as her pack would hold. They were warm too, and lighter than they looked, and the gold moved inside them when she walked.
+
 ---
 
-She did at the forge what Balthazar had told her. The gold went in at the bottom, and the sword lay across the middle, and the stone went on the sword, just above the grip. The bright light shone down on it. Something inside the arch began to hum. There was a smell like a struck flint, and then the stone and the sword were one thing, and she could not find the place where they met.
+She did at the forge what Balthazar had told her. The gold went into the basin, out of the pods, and the sword lay across the middle, and the stone went on the sword, just above the grip. The red light shone down on it. Something inside the arch began to hum. There was a smell like a struck flint, and then the stone and the sword were one thing, and she could not find the place where they met.
 
 She lifted it. It weighed no more than before. But it was still humming, so low that only her hand could hear it, and she knew that this sword would never break. She ran her thumb along the edge, to see if it was sharper.
 
