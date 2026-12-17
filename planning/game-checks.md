@@ -47,8 +47,8 @@ Everything the sources don't settle, one section per chapter. Tick a question wh
   **Answer:** yes, its pillars stand in the fog to the west (bible §1; not mentioned in Ch. 10)
 - [x] 📷 The view to the north from the last house in Longkeep's lane.
   **Answer:** road, ruined gateways, firs, and the Spire on its cliffs (bible §4)
-- [ ] Do bluejays fly in flocks?
-Answer: Birds are just heard, never seen
+- [x] Do bluejays fly in flocks?
+  **Answer:** in the game birds are only heard, never seen. The game's own text does show them (a hunter shoots a bluejay carrying a letter, Ch. 12). The birds in the text stay; in the present they are rare and single, heard more than seen, never in flocks (bible §7, Bluejays)
 
 ### Ch. 11: Longkeep
 
@@ -63,8 +63,8 @@ Answer: Birds are just heard, never seen
 - [ ] Are there red barrels on or under the bridge? Now: one barrel under an arch.
 - [x] 📷 The middle pillar of the bridge, with its iron handle: can it be reached from both sides with the hook? Where is Cade's chest?
   **Answer:** yes, from both sides; the chest is at the foot of the pillar, down in the Shroud, behind stone (bible §4)
-- [ ] 📷 What is the floating thing with the blue ring for an eye near Cade's vault (`Other/the carpenter/230959`), and how does it attack? Not in the text yet.
-Answer: check the Wiki, but it usually is behind a Fell spawn point, it casts a beam of blue light
+- [x] 📷 What is the floating thing with the blue ring for an eye near Cade's vault (`Other/the carpenter/230959`), and how does it attack?
+  **Answer:** it usually hovers behind a Fell spawn point and casts a beam of blue light (bible §6, Cade). Its name is not on the wiki or gamevault; if you see a name in the game, add it here. Not in the text.
 
 ## Coming chapters
 
