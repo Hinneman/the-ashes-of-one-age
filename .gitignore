@@ -1,3 +1,10 @@
 # Local reference material, not for publication.
 reference/
 reviews/
+
+# Personal time report and its script.
+time-report.md
+time-report.py
+
+# Built PDF and its intermediate HTML.
+book/out/

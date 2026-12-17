@@ -29,6 +29,7 @@ After numerous iterations (check the git history), I found the chapters to work 
 | Path | What it is |
 | --- | --- |
 | [chapters/](chapters/README.md) | The novel, one chapter per file; its README is the title page and chapter list. |
+| [book/](book/) | Front matter (title page, disclaimer, foreword) and the script that builds the PDF: `python book/build_pdf.py` (add `--with-drafts` to include chapters marked WIP). Needs Chrome and `markdown-it-py`. |
 | [planning/premise.md](planning/premise.md) | Premise, theme, protagonist and structure. |
 | [planning/bible.md](planning/bible.md) | Story bible: world rules, timeline, places, cast, motifs, style sheet. |
 | [planning/outline.md](planning/outline.md) | Chapter-by-chapter outline with datelines and beats. |

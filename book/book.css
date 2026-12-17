@@ -1,0 +1,179 @@
+/* Print layout for the PDF: A5 pages, book typography. */
+
+@page {
+  size: 148mm 210mm;
+  margin: 18mm 16mm 20mm 16mm;
+  @bottom-center {
+    content: counter(page);
+    font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif;
+    font-size: 8.5pt;
+    color: #555;
+  }
+}
+
+/* No page numbers on the title page, the disclaimer, the foreword and part pages. */
+@page front {
+  @bottom-center { content: none; }
+}
+
+html {
+  font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  font-size: 10.5pt;
+  line-height: 1.45;
+  color: #111;
+}
+
+body { margin: 0; }
+
+p {
+  margin: 0;
+  text-align: justify;
+  hyphens: auto;
+  text-indent: 1.2em;
+  orphans: 2;
+  widows: 2;
+}
+
+h1 + p, .dateline + p, .break + p, .draft + p, h1 + .dateline { text-indent: 0; }
+
+section {
+  break-before: page;
+}
+
+section:first-child { break-before: auto; }
+
+.front { page: front; }
+
+/* Title page */
+.title-page {
+  height: 172mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.title-page h1 {
+  font-size: 26pt;
+  font-weight: normal;
+  letter-spacing: 0.03em;
+  line-height: 1.2;
+  margin: 0 0 6mm;
+}
+
+.title-page .subtitle {
+  text-align: center;
+  text-indent: 0;
+  font-style: italic;
+  font-size: 11pt;
+}
+
+.title-page .author {
+  text-align: center;
+  text-indent: 0;
+  margin-top: 40mm;
+  font-size: 11pt;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* Disclaimer: small print near the foot of the page */
+.disclaimer {
+  height: 172mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  font-size: 8.5pt;
+}
+
+.disclaimer p {
+  text-indent: 0;
+  text-align: left;
+  margin-bottom: 0.8em;
+}
+
+.disclaimer .edition { margin-top: 1.5em; color: #555; }
+
+/* Foreword */
+.foreword h1 {
+  font-size: 16pt;
+  font-weight: normal;
+  text-align: center;
+  margin: 20mm 0 10mm;
+}
+
+.foreword p { margin-bottom: 0; }
+.foreword h1 + p { text-indent: 0; }
+
+/* Part pages */
+.part {
+  height: 172mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.part .part-label {
+  text-align: center;
+  text-indent: 0;
+  font-size: 10pt;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 4mm;
+}
+
+.part h1 {
+  font-size: 24pt;
+  font-weight: normal;
+  margin: 0;
+}
+
+/* Chapters */
+.ch-num {
+  margin-top: 22mm;
+  text-align: center;
+  font-size: 22pt;
+  color: #444;
+}
+
+.chapter h1 {
+  text-align: center;
+  font-size: 15pt;
+  font-weight: normal;
+  font-style: italic;
+  margin: 2mm 0 6mm;
+}
+
+.chapter h1:first-child { margin-top: 30mm; }
+
+.dateline {
+  text-align: center;
+  text-indent: 0;
+  font-style: italic;
+  font-size: 9.5pt;
+  color: #444;
+  margin-bottom: 8mm;
+}
+
+.draft {
+  text-align: center;
+  text-indent: 0;
+  font-size: 8pt;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #a00;
+  margin: -3mm 0 6mm;
+}
+
+.break {
+  text-align: center;
+  text-indent: 0;
+  margin: 0.9em 0;
+  letter-spacing: 0.5em;
+}
+
+/* Strikethrough in Balthazar's notes */
+s { text-decoration-thickness: 0.07em; }
+
+strong { font-weight: bold; }
