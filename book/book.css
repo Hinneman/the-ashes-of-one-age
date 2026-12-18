@@ -5,7 +5,7 @@
   margin: 18mm 16mm 20mm 16mm;
   @bottom-center {
     content: counter(page);
-    font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif;
+    font-family: "Palatino Linotype", "Book Antiqua", "P052", Georgia, serif;
     font-size: 8.5pt;
     color: #555;
   }
@@ -17,7 +17,7 @@
 }
 
 html {
-  font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  font-family: "Palatino Linotype", "Book Antiqua", "P052", Georgia, serif;
   font-size: 10.5pt;
   line-height: 1.45;
   color: #111;

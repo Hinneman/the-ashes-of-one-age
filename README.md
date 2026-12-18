@@ -29,7 +29,7 @@ After numerous iterations (check the git history), I found the chapters to work 
 | Path | What it is |
 | --- | --- |
 | [chapters/](chapters/README.md) | The novel, one chapter per file; its README is the title page and chapter list. |
-| [book/](book/) | Front matter (title page, disclaimer, foreword) and the script that builds the PDF: `python book/build_pdf.py` (add `--with-drafts` to include chapters marked WIP). `python book/build_cover.py` builds the wrap-around cover (back text in `book/back-cover.md`); pass `--spine-mm` with the printer's spine width. Needs Chrome and `markdown-it-py`. |
+| [book/](book/) | Front matter (title page, disclaimer, foreword) and the script that builds the PDF: `python book/build_pdf.py` (add `--with-drafts` to include chapters marked WIP). `python book/build_cover.py` builds the wrap-around cover (back text in `book/back-cover.md`); pass `--spine-mm` with the printer's spine width, and `--size-mm WIDTH HEIGHT` when the printer gives the whole cover size (Lulu: "Dimensions"; also covers a hardcover's turn-in). Needs Chrome and `markdown-it-py`. GitHub Actions ([build-book.yml](.github/workflows/build-book.yml)) builds both on every push to `main` that touches the book, named by commit date and hash; a tag `v*` names them by the tag and attaches them to a release. |
 | [planning/premise.md](planning/premise.md) | Premise, theme, protagonist and structure. |
 | [planning/bible.md](planning/bible.md) | Story bible: world rules, timeline, places, cast, motifs, style sheet. |
 | [planning/outline.md](planning/outline.md) | Chapter-by-chapter outline with datelines and beats. |
