@@ -26,6 +26,7 @@ TRIM_W, TRIM_H = 148.0, 210.0  # A5, in mm
 STANDARD_BLEED = 3.175  # 0.125 in, a paperback's bleed
 MM_PER_PAGE = 0.0572  # rough thickness of one page of 80 g/m2 paper; check with the printer
 SPINE_TEXT_MIN = 6.0  # narrower spines carry no text
+AUTHOR_TOP = 112.0  # the author's name on the front, from the top of the trim: above the glow, so it needs no shadow
 
 
 def px_up(mm):
@@ -155,9 +156,8 @@ svg {{ position: absolute; left: 0; top: 0; }}
 .front .rule {{ width: 22mm; height: 0.3mm; margin: 8mm auto 6mm; background: #c9772f; }}
 .front .subtitle {{ font-style: italic; font-size: 11.5pt; color: #d9c9b0; letter-spacing: 0.03em; }}
 .front .author {{
-  position: absolute; left: 0; right: 0; bottom: 23mm;
+  position: absolute; left: 0; right: 0; top: {AUTHOR_TOP}mm; margin: 0;
   font-size: 11pt; letter-spacing: 0.3em; text-transform: uppercase; color: #f3ead9;
-  text-shadow: 0 0 2mm #0c0a09, 0 0 1mm #0c0a09;
 }}
 .back {{ position: absolute; left: {back_x0 + 18}mm; top: {bleed + 32}mm; width: {TRIM_W - 36}mm; }}
 .back p {{ margin: 0 0 4.5mm; font-size: 10.5pt; line-height: 1.5; color: #e6dccb; text-align: left; }}
@@ -176,7 +176,7 @@ svg {{ position: absolute; left: 0; top: 0; }}
 <radialGradient id="hot"><stop offset="0" stop-color="#fff1c4"/><stop offset="0.45" stop-color="#ffab45"/><stop offset="1" stop-color="#e2501a"/></radialGradient>
 <filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="0.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-{embers(width, front_x0, (height - bleed - 34, height - bleed - 20), bleed, rng)}
+{embers(width, front_x0, (bleed + AUTHOR_TOP - 6, bleed + AUTHOR_TOP + 10), bleed, rng)}
 </svg>
 <div class="back">{back}</div>
 {spine_html}
