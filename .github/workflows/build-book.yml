@@ -1,19 +1,13 @@
-# Builds the novel PDF and the wrap-around cover, named with a version:
-#   a tag v*        -> the tag (e.g. v1.0), and the PDFs are attached to a GitHub release
-#   anything else   -> the commit date and short hash (e.g. 2026-12-18-4feaf52)
-# The PDFs are always kept as a workflow artifact.
+# Builds the novel PDF and the wrap-around cover when a version tag v* is pushed
+# (e.g. v1.0): the PDFs are named by the tag and attached to a GitHub release.
+# Run by hand (Actions > Build book > Run workflow), they are named by the commit
+# date and short hash (e.g. 2026-12-18-4feaf52) and kept only as a workflow artifact.
 
 name: Build book
 
 on:
   push:
-    branches: [main]
     tags: ["v*"]
-    paths:
-      - "book/**"
-      - "chapters/**"
-      - "planning/outline.md"
-      - ".github/workflows/build-book.yml"
   workflow_dispatch:
     inputs:
       with_drafts:
