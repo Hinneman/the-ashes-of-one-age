@@ -1,4 +1,4 @@
-# Builds the novel PDF and the wrap-around cover when a version tag v* is pushed
+# Builds the novel PDF, the A4 booklet to print at home and the wrap-around cover when a version tag v* is pushed
 # (e.g. v1.0): the PDFs are named by the tag and attached to a GitHub release.
 # Run by hand (Actions > Build book > Run workflow), they are named by the commit
 # date and short hash (e.g. 2026-12-18-4feaf52) and kept only as a workflow artifact.
@@ -32,9 +32,9 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install markdown-it-py and the Palatino clone (P052)
+      - name: Install markdown-it-py, pypdf and the Palatino clone (P052)
         run: |
-          pip install markdown-it-py
+          pip install markdown-it-py pypdf
           sudo apt-get update
           sudo apt-get install -y fonts-urw-base35
 
@@ -51,8 +51,8 @@ jobs:
           fi
           echo "version=$version" >> "$GITHUB_OUTPUT"
 
-      - name: Build the novel
-        run: python book/build_pdf.py ${{ inputs.with_drafts && '--with-drafts' || '' }}
+      - name: Build the novel and the booklet
+        run: python book/build_pdf.py --booklet ${{ inputs.with_drafts && '--with-drafts' || '' }}
 
       - name: Build the cover
         env:
@@ -64,6 +64,7 @@ jobs:
           mkdir dist
           cp book/out/the-ashes-of-one-age.pdf "dist/the-ashes-of-one-age-${{ steps.version.outputs.version }}.pdf"
           cp book/out/cover.pdf "dist/the-ashes-of-one-age-cover-${{ steps.version.outputs.version }}.pdf"
+          cp book/out/the-ashes-of-one-age-booklet.pdf "dist/the-ashes-of-one-age-booklet-${{ steps.version.outputs.version }}.pdf"
 
       - uses: actions/upload-artifact@v4
         with:

@@ -1,13 +1,19 @@
 """Build the novel as a PDF: front matter from book/, chapters from chapters/.
 
-Usage:  python book/build_pdf.py [--with-drafts]
+Usage:  python book/build_pdf.py [--with-drafts] [--booklet [SHEETS]]
 
 Reading order comes from chapters/README.md; chapters marked (WIP) there are
 left out unless --with-drafts is given. Part divider pages come from the
 "## Part ..." headings in planning/outline.md. Needs Google Chrome (headless
 printing) and the markdown-it-py package.
+
+--booklet also writes the-ashes-of-one-age-booklet.pdf: the A5 pages two to an
+A4 side, in booklet order, in groups of SHEETS sheets (default 4, so 16 pages)
+to fold one inside the other. Print it double-sided, flip on short edge, at
+actual size; fold each group in the middle and stack the groups. Needs pypdf.
 """
 
+import argparse
 import datetime
 import html
 import re
@@ -165,8 +171,60 @@ def find_chrome():
     sys.exit("Chrome or Edge not found; it is needed to print the PDF.")
 
 
+A4_LANDSCAPE = (841.89, 595.28)  # in points
+
+
+def booklet_order(count, sheets):
+    """Page indices for each printed side, as (left, right); None is a blank.
+
+    The pages are cut into groups of `sheets` sheets (4 pages a sheet); the last
+    group is as small as the remaining pages allow, padded with blanks at its end.
+    Within a group, sheet i carries on its front the group's last page but 2i on
+    the left and page 2i on the right, and on its back page 2i+1 on the left and
+    the last page but 2i+1 on the right: the order for flipping on the short edge.
+    """
+    sides = []
+    for start in range(0, count, 4 * sheets):
+        size = min(4 * sheets, -(-(count - start) // 4) * 4)
+        page = lambda i: start + i if start + i < count else None
+        for i in range(size // 4):
+            sides.append((page(size - 1 - 2 * i), page(2 * i)))
+            sides.append((page(2 * i + 1), page(size - 2 - 2 * i)))
+    return sides
+
+
+def build_booklet(pdf_path, booklet_path, sheets):
+    from pypdf import PdfReader, PdfWriter, Transformation
+
+    pages = PdfReader(pdf_path).pages
+    w, h = A4_LANDSCAPE
+    pw = float(pages[0].mediabox.width)
+    ph = float(pages[0].mediabox.height)
+    if 2 * pw > w + 1 or ph > h + 1:
+        sys.exit(f"The book's pages ({pw:.0f} x {ph:.0f} pt) don't fit two to an A4 side.")
+    # The two pages meet at the fold in the middle; any spare paper goes to the outer edges.
+    x_left, y = w / 2 - pw, (h - ph) / 2
+    writer = PdfWriter()
+    for left, right in booklet_order(len(pages), sheets):
+        side = writer.add_blank_page(w, h)
+        for index, x in ((left, x_left), (right, w / 2)):
+            if index is not None:
+                side.merge_transformed_page(pages[index], Transformation().translate(x, y))
+    writer.write(booklet_path)
+    return len(pages)
+
+
 def main():
-    with_drafts = "--with-drafts" in sys.argv
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--with-drafts", action="store_true", help="include chapters marked (WIP)")
+    ap.add_argument(
+        "--booklet", type=int, nargs="?", const=4, metavar="SHEETS",
+        help="also write an A4 booklet to print double-sided, in groups of SHEETS sheets (default 4)",
+    )
+    args = ap.parse_args()
+    if args.booklet is not None and args.booklet < 1:
+        ap.error("--booklet needs at least 1 sheet a group")
+    with_drafts = args.with_drafts
     OUT.mkdir(exist_ok=True)
     html_path = OUT / "the-ashes-of-one-age.html"
     pdf_path = OUT / PDF_NAME
@@ -184,6 +242,14 @@ def main():
         capture_output=True,
     )
     print(f"Wrote {pdf_path}")
+    if args.booklet is not None:
+        booklet_path = OUT / PDF_NAME.replace(".pdf", "-booklet.pdf")
+        count = build_booklet(pdf_path, booklet_path, args.booklet)
+        groups = -(-count // (4 * args.booklet))
+        print(
+            f"Wrote {booklet_path} ({count} pages in {groups} groups of up to {args.booklet} sheets; "
+            "print double-sided, flip on short edge, actual size)"
+        )
 
 
 if __name__ == "__main__":
