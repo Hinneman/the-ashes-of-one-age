@@ -81,7 +81,7 @@ Everything the sources don't settle, one section per chapter. Tick a question wh
 - [x] 📷 Highcross. Now: high on a ridge, empty, with a cellar.
   **Answer:** not a place in the game, only an internal label; dropped. Ch. 12: Samuel's letters lie together on the way to the mine, no village described (bible §4)
 - [x] 📷 The mine called the Mark of Sameth: the mycelium pillar, and where the crucible lies. Now: the pillar stands in the first big cave, the crucible beside an anvil at the back.
-  **Answer:** the quarry and its camp, `Other/Revelwood - Mark of Sameth`. No mycelium pillar (only in the Shroud, and there is none there); the crucible has to be dug out; the Scavengers are awake (no enemy sleeps), with red barrels to blow up. Ch. 12 rewritten: barrels, a fight, the green Scavenger, the papers at the anvil, the crucible dug out of a spoil heap (bible §4, §6)
+  **Answer:** the quarry and its camp, `Other/Revelwood - Mark of Sameth`. No mycelium pillar (only in the Shroud, and there is none there); the crucible has to be dug out; the Scavengers are awake (no enemy sleeps), with red barrels to blow up. Ch. 12 rewritten: barrels, a fight, the green Scavenger, the papers at the anvil, the crucible in a small room behind a doorway filled with loose stone and earth, which she clears (bible §4, §6)
 - [x] What is the green Scavenger with two blades called (Mark of Sameth)?
   **Answer:** no name, and players hate them, so Ada names him: "Twice" (Ch. 12, told to Oswald)
 - [x] 📷 The Gem Forge in the Springlands: what is around it, and is it inside the Shroud? Now: a small dark hall with broken jars, free of Shroud.
@@ -96,6 +96,12 @@ Everything the sources don't settle, one section per chapter. Tick a question wh
   **Answer:** from your screenshot of 14 December (bible §4).
 - [x] How does the Fell Banshee fight? Now: it floats out of reach and throws two lights that follow Ada if she runs, but stop at rock.
   **Answer:** exactly like that (as written)
+- [x] Lanterns in the Mark of Sameth's tunnels: Flame lanterns or ordinary lamps? **Answer:** ordinary; the text says lamps
+- [x] The Banshee at the bottom of Revelwood well 3 (your screenshot): **Answer (revised):** she is Ada's first Banshee and drops the gem, so Ada has it before she hears of gems (user). The Lair has no Banshee in the novel
+- [x] Does a Gem Forge do anything for Ada's breath in the Shroud?
+  **Answer:** it resets the Shroud time (user). Ch. 14 (the gem errand moved there from Ch. 12): under the red light the cold goes out of her throat and the count starts again (bible §11, Gems)
+- [ ] Revelwood well 3: does the Banshee hover above the root, and is there a block of stone (or anything solid) on the floor of the bottom hall to hide behind from her lights? Now: she hovers over the root; Ada hides behind a block of fallen stone
+- [ ] The old checkpoint in the Revelwood where the bluejay letters lie: does a corner of it still have a roof, and is there a box? Now: one roofed corner, a tin box with the four pages
 
 ### Ch. 13: Munchkin
 
@@ -103,6 +109,11 @@ Everything the sources don't settle, one section per chapter. Tick a question wh
   **Answer:** none in the game. The chapter is set in Rimgard, which is off the map, and the game text names no Rimgard camp. The camp is the novel's own [N]; ask the user for its colours and banner before writing them (Vorgoth's armour may show Rimgard's colours)
 
 ### Ch. 14: The Spiral
+
+The Gem Forge and Shroud Lair answers under Ch. 12 above apply here now: the gem errand moved to Ch. 14's opening.
+
+- [ ] What guards the Archaic Essence pods in the Springlands Shroud Lair, besides its Banshee? Now: Fell crouch among the pods with their hands on them
+- [ ] The Gem Forge's Fell: are there any inside the building, or only at the doors? Now: two at the doors, none inside
 
 - [x] 📷 The "Maelstrom" construction site, the ward, and the spiral scratched into its wall.
   **Answer:** `Other/Springlands -  The maelstrom` (the site is in the Revelwood): a ruined stone fortress in the Shroud by the water, a broken arch, battlements, lanterns, wooden walkways over glowing blue water, blue Shroud growth on the walls, enemies on the battlements. The ward is a small makeshift room: wooden shelves, a plank table with a candle, a skeleton with a faint blue glow, barrels, fungus pods in the wall; the patient reports lie there. Broken stone stairs lead down past blue growth, Walker's notes on boards along them. No spiral on any wall: Walker only traced it with his finger (A.052). Ch. 14: the wall is bare (outline)

@@ -144,7 +144,7 @@ He held it out to her across the anvil, hilt first.
 
 A short sword. No ornament, a guard hardly wider than the grip, the grip wrapped in strips of hophare leather still smelling of the animal. The blade ran straight and ended square, cut off at a slant instead of coming to a point. It was the colour of rain on slate, patchy where the scraps had gone together, with a bright line along the edge.
 
-A man in a breastplate gone green at the rivets, sitting with his face to the doorway, a sword across his knees.
+She thought of the guard in the vault, in his breastplate gone green at the rivets, sitting with his face to the doorway, a sword across his knees.
 
 "It's yours, kid," Oswald said. "Don't make me regret it."
 

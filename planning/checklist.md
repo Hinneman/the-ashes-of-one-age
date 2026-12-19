@@ -60,6 +60,7 @@ Clear is not the same as explained. Say plainly what happens; leave what it mean
 - [ ] Sizes are measured by Ada's own body (or the viewpoint character's) or by something in the scene. "A man" is the measure only when a person is the point: the guard's tally marks, an opponent. §10
 - [ ] One image at a time: no stacked or mixed metaphors, no invented compounds ("root-glow", "fog-light").
 - [ ] Connections are on the page: cause and effect, jumps in time and place, and who is speaking are stated, not left for the reader to work out.
+- [ ] Never move from the story's present into the past (a lore note, a memory, a retold account) without a hint in the first sentence: "the page said", "long ago", "he wrote". People who appear in it must not read as if they were in the scene now; there are no living people out in the Shroud.
 - [ ] The Flame's archaic voice comes from old word order and a few old forms, not from obscure vocabulary.
 - [ ] The readability check of the counting script (run by the chapter-review skill): reading ease 70 or higher, and every sentence over 30 words and every rare word it lists has been looked at.
 
