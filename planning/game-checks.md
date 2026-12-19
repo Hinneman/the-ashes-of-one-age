@@ -137,7 +137,12 @@ The Gem Forge and Shroud Lair answers under Ch. 12 above apply here now: the gem
 - [ ] 📷 Which building in Westcott is Martha's inn (where her diary lies)?
 - [x] 📷 The gates and walls of Pikemead's Reach, inner and outer.
   **Answer:** the outer gate and walls, same folder (`…213628` to `…213903`; bible §4). The inner gates are still open, below.
-- [ ] 📷 The inner gates of Pikemead's Reach, the ones Gormander shut on the poor.
+- [ ] 📷 The inner gates of Pikemead's Reach, the ones Gormander shut on the poor. (Drafted without a look: only "the inner gates", the wall, a bell.)
+- [ ] 📷 What does a Fae Deer look like (size against Ada or Athalan, fur, antlers or not)? The wiki has only "passive", "flees", Revelwood and north; gamevault has no page (its `animal_catdeer` render is unlabelled). Drafted without a look: two Fae Deer at a stream north of Westcott, dragged by the hind legs, heavy enough that she rests on the way.
+- [ ] 📷 Vorgoth's look, for the siege: armour, helmet, colours, the gloves. The wiki pages give only the names of his two forms. Drafted with nothing but the gloves and the dead grey-blue hands (from the attic note).
+- [ ] 📷 The helmets of Rimgard's soldiers (the wiki shows "the helmet of soldiers led by Lord Vorgoth" without describing it). Drafted as "helmets" only, the eyes blue under their rims [N].
+- [ ] Is there a market square in the game's Reach that fits the attic note (a cobbled square on the road in from the outer gate, tall houses round it)? On the map, Huckster Square. Drafted as "the market square", unnamed, with the inner wall and its gate on the far side of it from the outer gate's road. Does the inner gate open onto a square like that in the game?
+- [ ] 📷 At the siege the cobbles of the market square tear open and something rises out of the ground (*The Invaders Have Taken The Square*). Is there a crack, hole or torn-up ground in or near Huckster Square in the game today? Ch. 16 takes Ada to the Reach, so whatever is there now has to fit.
 
 ### Ch. 16: The Pike
 

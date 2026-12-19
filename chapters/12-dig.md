@@ -152,7 +152,7 @@ Ada only wanted to see who had lost it. She looked for the name at the bottom, a
 
 She should have stopped there. But her eyes went on as far as *I miss you, munchkin,* and then she folded it along its old lines.
 
-The other two had never been folded at all. One was to the same brother, and after his name at the top the pen had made a hole in the paper. *Talion!* The other was to Lord Vorgoth. She did not read those.
+The other two had never been folded at all. One was to the same brother, and after his name at the top the pencil had gone through the paper. *Talion!* The other was to Lord Vorgoth. She did not read those.
 
 At the fire for the lost, Athalan had turned her back to them all and said one word. Ada thought that she knew now which word it was.
 

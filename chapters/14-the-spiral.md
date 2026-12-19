@@ -206,4 +206,4 @@ She was angry all the way out of the fog, and all the way home, and the anger wa
 
 ---
 
-[← 13. Munchkin](13-munchkin.md) · [Contents](README.md)
+[← 13. Munchkin](13-munchkin.md) · [Contents](README.md) · [15. Blue Fire →](15-blue-fire.md)
