@@ -137,7 +137,10 @@ The Gem Forge and Shroud Lair answers under Ch. 12 above apply here now: the gem
 - [ ] 📷 Which building in Westcott is Martha's inn (where her diary lies)?
 - [x] 📷 The gates and walls of Pikemead's Reach, inner and outer.
   **Answer:** the outer gate and walls, same folder (`…213628` to `…213903`; bible §4). The inner gates are still open, below.
-- [ ] 📷 The inner gates of Pikemead's Reach, the ones Gormander shut on the poor. (Drafted without a look: only "the inner gates", the wall, a bell.)
+- [ ] 📷 The inner gates of Pikemead's Reach, the ones Gormander shut on the poor. (Drafted without a look: an iron gate that comes down in an arch, from *Under Fire*'s "lowered" and "iron"; the wall, a bell.) Is it a portcullis?
+- [ ] *Under Fire* has the North break through first and the gate lowered after; *We're Locked Out* has the gate shut before the army arrives. The chapter follows the second (inner gate down, then the outer gate breaks). Fine as it is?
+- [ ] 📷 The outer gate's fall is drafted as rot from two strikes of blue fire [N]. The screenshots show a portcullis in the gatehouse: is there a wooden gate behind it that could rot?
+- [ ] Vorgoth is lost to sight in the fog at the square [N]. Does any note in the Reach say where he went, or show the North's soldiers (not yet Fell) going into Shroud? *The Invaders Have Taken The Square* has them only "marching to the harbor".
 - [ ] 📷 What does a Fae Deer look like (size against Ada or Athalan, fur, antlers or not)? The wiki has only "passive", "flees", Revelwood and north; gamevault has no page (its `animal_catdeer` render is unlabelled). Drafted without a look: two Fae Deer at a stream north of Westcott, dragged by the hind legs, heavy enough that she rests on the way.
 - [ ] 📷 Vorgoth's look, for the siege: armour, helmet, colours, the gloves. The wiki pages give only the names of his two forms. Drafted with nothing but the gloves and the dead grey-blue hands (from the attic note).
 - [ ] 📷 The helmets of Rimgard's soldiers (the wiki shows "the helmet of soldiers led by Lord Vorgoth" without describing it). Drafted as "helmets" only, the eyes blue under their rims [N].

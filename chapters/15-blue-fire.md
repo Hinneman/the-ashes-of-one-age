@@ -4,7 +4,7 @@
 
 Nobody in Westcott had eaten meat since the start of Midyear. Athalan had eaten nothing at all for three days. She came down out of the woods to the village in the evening, with her bow on her back and her belt pulled in to the last hole.
 
-All spring she had lived in the Revelwood, hunting and waiting for a bird. The mud there kept every footprint she made, and she hated it. Then, a week ago, something had begun to scream at night in the hills where the mines were, far off, and the game had gone quiet, and then it had gone.
+All spring she had lived in the Revelwood, hunting and waiting for word. The mud there kept every footprint she made, and she hated it. Then, a week ago, something had begun to scream at night in the hills where the mines were, far off, and the game had gone quiet, and then it had gone.
 
 Westcott stood on a wooded slope under grey cliffs: timber-framed houses with red tile roofs, a cobbled square, and a round stone well under a wooden winch. On one side the ground fell away, and down in the bottom of the valley the fog lay blue. Below the houses was a vegetable plot. Somebody had picked it down to the stalks.
 
@@ -48,7 +48,7 @@ The young one looked into the fire.
 
 "Whose men?"
 
-"The North's. Whose do you think?" He laughed, and it was not a laugh. "Fighting in that, as if it was nothing to them."
+"The North's. Whose do you think?" His mouth twisted. "Fighting in that, as if it was nothing to them."
 
 The older man set his cup down on the hearthstone, very carefully, and said nothing at all.
 
@@ -80,39 +80,39 @@ Athalan knew that. Every quartermaster she had ever served under had counted lik
 
 At noon Athalan went up onto the ridge.
 
-It was a shoulder of bare rock north of the village, above the next valley, where the fog lay. The valley ran north toward the bridge. If the North still marched in that, sooner or later it would come this way.
+It was a shoulder of bare rock north of the village, above the next valley, where the fog lay. The valley ran north, toward the bridge, she thought. If the North still marched in that, sooner or later it would come this way.
 
-Nothing moved down there. The fog lay blue and bright, and the tops of dead trees stood up out of it. She lay flat with her ear to the rock, which carried the sound of boots a long way, and listened until the cold of the stone made her ear ache. There was no sound of anything.
+The fog lay blue and bright, and the tops of dead trees stood up out of it. She lay flat with her ear to the rock, which carried the sound of boots a long way, and listened until the cold of the stone made her ear ache. There was no sound of anything.
 
 On the fourth day she took out her book and her pencil and wrote his name at the top of a page. *Talion!* She pressed too hard, and after the last letter the point went through the paper.
 
-There were no numbers this time. She wrote that he had been at the bridge, because his company had gone first, and that the North had fought on inside the fog. Had he breathed it in? Was he still in there, telling them every morning that it would be all right? If he was, he should give her a sign. She watched the valley at noon and listened for him in the rock, and she would come and carry him out on her back, as she had when he was six.
+There were no numbers this time. She wrote that he had been at the bridge, because his company had gone first, and that the North had fought on inside the fog. Had he breathed it in? Was he still in there, telling them every morning that it would be all right? She told him that she watched the valley at noon and listened for him in the rock. If he was in there, he should give her a sign, and she would come and carry him out on her back, as she had when he was six.
 
 At the foot she wrote *Your sister, Athalan.*
 
-There was no bird to send it with. The company's had gone north in Yearwake and never come back. She laid the page flat inside the back cover of the book, beside the one to the Lord. Down in the valley nothing moved.
+There was no bird to send it with. Talion's bluejay had flown home to his company in Yearwake, with the last letter she had sent. She laid the page flat inside the back cover of the book, beside the one to the Lord. Down in the valley nothing moved.
 
 ---
 
 *Pikemead's Reach, 21st of Yearfall, 503 D.A.*
 
-The seventeenth shot came over the wall a little after noon, and Athalan counted it from the roof.
+The seventeenth catapult shot came over the wall a little after noon, and Athalan counted it from the roof.
 
 She lay on the tiles behind a chimney stack, with her bow strung and twelve arrows laid out beside her, points toward the square. The shot came down two streets away. From far off it had looked like fire. Close to, it was blue, a bright, hazy, sickly blue, and where it landed a roof came apart in rags. Then the smell reached her: rot, meat gone bad in the heat. It was the third day of the siege, and the smell no longer blew away.
 
-Nobody was waiting for her count. She kept it anyway. Six years of reports for the North, and she had never learned how to stop.
+Nobody was waiting for her count. She kept it anyway. In all her years of reports for the North she had never learned how to stop.
 
 She had come to the Reach in the first week of Yearfall, when word came down the roads that the Lord was leading the North to the capital himself. This roof she had chosen soon after. The Reach had two walls: the outer one round the whole city, and the inner one round the castle and the rich streets. The house stood between them, on the corner of the market square, where the road from the outer gate came in. It had two ways down, one of them over the roofs. On the far side of the square rose the inner wall, with its gate.
 
 A year ago she had walked this city for four days and written down what she saw. Someone in the castle had changed every line. *Outer walls strengthened and manned. Inner gates shut at all hours.* Both had been lies. Now there was a man on every tower of the outer wall.
 
-Below her the square was full of people. They had been coming since first light, with bundles and children and handcarts, to be inside the inner wall when the North came in. Soon after the seventeenth shot, the bell over the inner gate began to ring, and the gate under it began to close.
+Below her the square was full of people. They had been coming since first light, with bundles and children and handcarts, to be inside the inner wall when the North came in. Soon after the seventeenth shot, the bell over the inner gate began to ring, and the iron gate in its arch began to come down.
 
-The crowd surged at it. The gap grew narrower, and then there was no gap. Somebody shouted down from the wall that it was the king's order: there was no more room. For a breath the crowd went quiet. Then it went at the wood with its fists.
+The crowd surged at it. The gap under the bars grew narrower, and then there was no gap. Somebody shouted down from the wall that it was the king's order: there was no more room. For a breath the crowd went quiet. Then it went at the iron with its fists.
 
 A woman knelt in front of the gate with her hands together, asking the Ancients to open it. From the roof Athalan could see her lips move. Nobody opened it.
 
-The outer gate went next. Blue fire had struck it twice since the siege began, and the wood had been rotting ever since. It was out of sight from her roof, but she heard it give way: a long, splitting crack. The crowd heard it too. It broke and ran for the side streets, and the woman at the gate stayed on her knees. Then came a sound Athalan knew from parade grounds and muddy roads and six years of her life. Boots, a great many of them, in step.
+The outer gate went next. Blue fire had struck it twice since the siege began, and it had been rotting ever since. It was out of sight from her roof, but she heard it give way: a long, splitting crack. The crowd heard it too. It broke and ran for the side streets, and the woman at the gate stayed on her knees. Then came a sound Athalan knew from parade grounds and muddy roads. Boots, a great many of them, in step.
 
 They came up the road into the square like water through a broken dam. The street was full of steel from one row of houses to the other, and it kept coming, and none of them shouted. That was the worst of it. The North she had marched with had always shouted, going in. These men came on with no sound but their boots, and under the rims of their helmets their eyes were blue.
 
@@ -122,7 +122,7 @@ Then the ranks opened in the middle of the square, and a man walked into the spa
 
 She had seen Lord Vorgoth once, six years ago, at a review, from the back of the ranks. Even without that, she would have known him now. Nobody stood near him. The soldiers had left a ring of bare cobbles round him, much wider than respect needed. None of them looked at him, and the ring did not grow smaller.
 
-Sixty paces, she judged. Downhill, and no wind to speak of. She had made harder shots for smaller reasons. But a walking man was a poor mark, so she waited for him to stand still.
+Sixty paces, she judged, a shot from above, with no wind to speak of. She had made harder shots for smaller reasons. But a walking man was a poor mark, so she waited for him to stand still.
 
 He stopped in the middle of the ring and began to speak. She could hear it under the boots, low and steady, in no tongue she had ever heard. Over the square the haze from the fires drew together into a veil. Strips of blue light moved in it, and went out, and came again somewhere else.
 
@@ -130,7 +130,7 @@ Athalan put an arrow on the string.
 
 *No army shall keep me from you,* she had written to him, under a hedge in Meldore. *When I find you, I will not miss.*
 
-She drew to her cheek. One breath to settle, hold the second, loose: she had taught it to every archer she had trained, and to Talion first. After the third breath the arm began to lie.
+She drew to her cheek. One breath to settle, hold the second, shoot: she had taught it to every archer she had trained, and to Talion first. After the third breath the arm could no longer be trusted.
 
 The first breath went out of her slowly, and the point of the arrow settled on the Lord. Her hand was steady.
 
@@ -138,25 +138,25 @@ Behind him the companies were still coming into the square. Each had its command
 
 Her eyes went to him. She had not meant them to.
 
-The second breath she held, and did not loose. The tall commander did not look up. His helmet came down low over his brow, and from this roof she could not see his eyes, or what colour they had become.
+The second breath she held, and did not shoot. The tall commander did not look up. His helmet came down low over his brow, and from this roof she could not see his eyes, or what colour they had become.
 
 *Give me a sign.*
 
-In the middle of the square the Lord had stopped speaking. He took off his gloves, slowly, one finger at a time. The hands under them were the grey-blue of meat kept too long in an ice cellar, and as dead. They looked frozen. He spread them, palms down, over the cobbles.
+In the middle of the square the cobbles tore open. They lifted along their joints round the Lord's feet and split, and the split ran away from him in a long, ragged line, and the soldiers nearest it did not step back. Out of the crack came a breath of air. She felt it on her face even up here, cold and sharp, with something in it that stung the inside of her nose.
 
-She let the breath go and took a third. The arrow was still on the Lord, and her eyes were still on the tall man.
+The Lord had stopped speaking. He took off his gloves, slowly, one finger at a time. The hands under them were the grey-blue of meat kept too long in an ice cellar, and as dead. They looked frozen. He spread them, palms down, over the crack.
 
-The square tore open. The cobbles lifted along their joints and split, and the split ran out from the Lord's feet across the square, and the soldiers nearest it did not step back. Out of the crack came a breath of air. She felt it on her face even up here, cold and sharp, with something in it that stung the inside of her nose. Something was moving down there, under the street. Something was coming up.
+She let the breath go and took a third. Down under the street something was moving. Something was coming up.
 
-What it was, she did not see. She was watching a tall man who had not looked up.
+What it was, she did not see. The arrow was still on the Lord, and her eyes were still on a tall man who had not looked up.
 
 Her arm began to shake.
 
 All his life, Talion's hands had shaken before a shot. Hers never had. Now they did. The shaking ran up her arm from the fingers on the string to the shoulder, and the point of the arrow wandered over the square and would not come back. She let the string down slowly, so that the arrow would not fall and give her away, and lay with her cheek on the cold tiles, and breathed.
 
-When she looked again, blue fog was pouring up out of the torn ground. Something dark was rising in it, and the fog closed over it before she could make it out. The fog spread across the cobbles and rose round the Lord's knees, and then his chest. For a moment he was a shape in it. Then he was not there at all.
+When she looked again, blue fog was pouring up out of the crack. Something dark was rising in it, and the fog closed over it before she could make it out. The fog spread across the cobbles and rose round the Lord's knees, and then his chest. For a moment he was a shape in it. Then she could not see him at all.
 
-The tall commander turned to his men and lifted a hand, and walked into the fog. They followed him without a sound. They believed him, because he went first. Behind them the next company went in, and the next, across the square and on down toward the harbour. The street kept bringing steel into the square, and the fog kept taking it.
+The tall commander turned to his men and lifted a hand, and walked into the fog. They followed him without a sound. They believed him, because he went first. Behind them the next company went in, and the next. Where the fog thinned, she saw the ranks part round the crack and close again beyond it. On the far side of the square she saw them come out of the fog, still in step, and go on down the street toward the harbour.
 
 The roof shook under her. Somewhere below the square something made a long, low sound, deeper than the boots, deeper than anything she had a name for. A tile slid past her and went over the edge.
 
@@ -166,7 +166,7 @@ She gathered the arrows and left by the second way, over the roofs.
 
 She never knew whether it had been him.
 
-At sixty paces she had had the Lord, and she had spent her breaths on a tall man in the ranks behind him. It was her brother's honour she had sworn on. She did not know whether that made it better or worse.
+She had sworn on her brother's honour, and she had let the Lord go for her brother's sake. Whether that made it better or worse, she did not know.
 
 In her book, inside the back cover, lay two letters that nobody would carry: one to a brother she could not find, and one to a man she had not shot.
 
