@@ -1,4 +1,5 @@
-# Builds the novel PDF, the A4 booklet to print at home and the wrap-around cover when a version tag v* is pushed
+# Builds the novel PDF, the A4 booklet to print at home, the wrap-around cover and
+# the same cover on an A3 sheet with crop marks when a version tag v* is pushed
 # (e.g. v1.0): the PDFs are named by the tag and attached to a GitHub release.
 # Run by hand (Actions > Build book > Run workflow), they are named by the commit
 # date and short hash (e.g. 2026-12-18-4feaf52) and kept only as a workflow artifact.
@@ -57,13 +58,14 @@ jobs:
       - name: Build the cover
         env:
           SPINE_MM: ${{ inputs.spine_mm }}
-        run: python book/build_cover.py ${SPINE_MM:+--spine-mm "$SPINE_MM"}
+        run: python book/build_cover.py --a3 ${SPINE_MM:+--spine-mm "$SPINE_MM"}
 
       - name: Name the PDFs with the version
         run: |
           mkdir dist
           cp book/out/the-ashes-of-one-age.pdf "dist/the-ashes-of-one-age-${{ steps.version.outputs.version }}.pdf"
           cp book/out/cover.pdf "dist/the-ashes-of-one-age-cover-${{ steps.version.outputs.version }}.pdf"
+          cp book/out/cover-a3.pdf "dist/the-ashes-of-one-age-cover-a3-${{ steps.version.outputs.version }}.pdf"
           cp book/out/the-ashes-of-one-age-booklet.pdf "dist/the-ashes-of-one-age-booklet-${{ steps.version.outputs.version }}.pdf"
 
       - uses: actions/upload-artifact@v4

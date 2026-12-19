@@ -11,6 +11,12 @@ For a printer that states the whole cover size (Lulu shows "Dimensions" and
 "Spine Width"), pass both: the edge allowance follows from them, which covers
 a hardcover's turn-in as well as a paperback's bleed.
 Needs Google Chrome and the markdown-it-py package, like build_pdf.py.
+
+--a3 also writes cover-a3.pdf: the cover at actual size in the middle of an
+A3 landscape sheet, with crop marks at the trim and fold marks at the spine,
+to print at home or at a copy shop (one-sided, actual size) and cut out. For a
+home-printed booklet, measure the stacked groups and pass that as --spine-mm.
+Needs pypdf.
 """
 
 import argparse
@@ -189,6 +195,73 @@ svg {{ position: absolute; left: 0; top: 0; }}
 </body></html>"""
 
 
+A3_LANDSCAPE = (420.0, 297.0)  # in mm
+MARK_GAP, MARK_LEN = 1.0, 8.0  # marks start this far outside the cover's edge, and are this long (mm)
+
+
+def pt(mm):
+    return mm / 25.4 * 72
+
+
+def on_a3(cover_pdf, a3_pdf, size, spine):
+    """Place the cover in the middle of an A3 landscape sheet, with crop and fold marks.
+
+    The cover PDF carries a little art past its MediaBox (see px_up), and pypdf
+    doesn't clip a merged page, so the sheet outside the cover's edge is painted
+    white again before the marks go on.
+    """
+    from pypdf import PageObject, PdfReader, PdfWriter, Transformation
+    from pypdf.generic import DecodedStreamObject
+
+    sheet_w, sheet_h = A3_LANDSCAPE
+    w, h = size
+    if w + 2 * (MARK_GAP + MARK_LEN) > sheet_w or h + 2 * (MARK_GAP + MARK_LEN) > sheet_h:
+        raise SystemExit(f"The cover ({w:.1f} x {h:.1f} mm) and its marks don't fit on A3; cover-a3.pdf not written.")
+    x0, y0 = (sheet_w - w) / 2, (sheet_h - h) / 2  # the cover's edge on the sheet, from the bottom left
+    x1, y1 = x0 + w, y0 + h
+    edge_x = (w - 2 * TRIM_W - spine) / 2  # edge allowance outside the trim, left and right
+    edge_y = (h - TRIM_H) / 2
+    trim_x = (x0 + edge_x, x1 - edge_x)
+    trim_y = (y0 + edge_y, y1 - edge_y)
+    folds = (sheet_w / 2 - spine / 2, sheet_w / 2 + spine / 2)
+
+    cover = PdfReader(cover_pdf).pages[0]
+    box = cover.mediabox
+    writer = PdfWriter()
+    sheet = writer.add_blank_page(pt(sheet_w), pt(sheet_h))
+    sheet.merge_transformed_page(
+        cover, Transformation().translate(pt(x0) - float(box.left), pt(y0) - float(box.bottom))
+    )
+
+    def rect(x, y, rw, rh):
+        return f"{pt(x):.2f} {pt(y):.2f} {pt(rw):.2f} {pt(rh):.2f} re"
+
+    def line(xa, ya, xb, yb):
+        return f"{pt(xa):.2f} {pt(ya):.2f} m {pt(xb):.2f} {pt(yb):.2f} l"
+
+    ops = ["1 g",
+           rect(0, 0, sheet_w, y0), rect(0, y1, sheet_w, sheet_h - y1),
+           rect(0, y0, x0, h), rect(x1, y0, sheet_w - x1, h), "f",
+           "0 G 0.25 w"]
+    near, far = MARK_GAP, MARK_GAP + MARK_LEN
+    for x in trim_x:  # crop marks: short vertical lines above and below each trim corner
+        ops += [line(x, y1 + near, x, y1 + far), line(x, y0 - near, x, y0 - far)]
+    for y in trim_y:  # and short horizontal lines beside them
+        ops += [line(x0 - near, y, x0 - far, y), line(x1 + near, y, x1 + far, y)]
+    ops.append("S")
+    if spine > 0:  # fold marks at the spine's edges, dashed so they don't read as cuts
+        ops.append("[2 2] 0 d")
+        for x in folds:
+            ops += [line(x, y1 + near, x, y1 + far), line(x, y0 - near, x, y0 - far)]
+        ops.append("S")
+    stream = DecodedStreamObject()
+    stream.set_data("\n".join(ops).encode())
+    marks = PageObject.create_blank_page(width=pt(sheet_w), height=pt(sheet_h))
+    marks.replace_contents(stream)
+    sheet.merge_page(marks)
+    writer.write(a3_pdf)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--spine-mm", type=float, help="spine width in mm, from the printer's cover calculator")
@@ -198,6 +271,7 @@ def main():
         help="whole cover size the printer asks for (e.g. Lulu's 'Dimensions'); needs --spine-mm. "
         "The edge allowance (bleed, plus the turn-in on a hardcover) is worked out from it.",
     )
+    ap.add_argument("--a3", action="store_true", help="also write cover-a3.pdf: the cover on an A3 sheet with crop marks, to print and cut out")
     args = ap.parse_args()
 
     if args.size_mm:
@@ -235,6 +309,10 @@ def main():
     )
     set_page_size(pdf_path, *size)
     print(f"Wrote {pdf_path} (spine {spine} mm, {note}; edge allowance {args.bleed_mm} mm)")
+    if args.a3:
+        a3_path = OUT / "cover-a3.pdf"
+        on_a3(pdf_path, a3_path, size, spine)
+        print(f"Wrote {a3_path} (print one-sided on A3 landscape at actual size; cut at the crop marks)")
 
 
 if __name__ == "__main__":
