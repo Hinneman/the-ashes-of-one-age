@@ -108,9 +108,9 @@ It was the book he kept about her. Her breath in the fog, by his sand-glass. The
 
 On the fourth morning she saw it from a ridge: a stone fortress at the edge of the water, down in the fog, its walls broken and its great arch fallen in the middle. Things moved on the battlements. She went down into the blue, and the count began.
 
-Lanterns woke along the old walls as she came near, one after another, a spark leaving her chest for each. They showed her the way in. They would show it to anybody who was watching, too. Up on the battlements the shapes turned their heads, and one of them came down the steps to meet her, on the wooden walkways that ran along the foot of the wall. The water under the planks glowed blue.
+Lanterns woke along the old walls as she came near, one after another, a spark leaving her chest for each. They showed her the way in. They would show it to anybody who was watching, too. Up on the battlements the shapes turned their heads. They were Fell, and they came down the steps to meet her, onto the wooden walkways that ran along the foot of the wall. The water under the planks glowed blue.
 
-There was one exchange. Its blade came down, and the axe met it, and went on through the blade and into the Fell that held it, and did not even hum louder. Light burst, and she breathed it in. The others watched her from above and did not come.
+The first one's blade came down, and the axe met it, and went on through the blade and into the Fell that held it, and did not even hum louder. The rest came one at a time, because the planks were narrow, and she met each of them there. Every burst of light gave her a breath back. When it was quiet, the walls above her were empty.
 
 Inside the gate a table stood under what was left of a roof, and on it lay a page in a careful hand. A surveyor had written it, long ago. He had never worked without knowing who the architect was, until he came here. The plans arrived in pieces, with no notes on them and no name. Many architects liked to be left alone, he wrote, and some did not want their name on a prison. But even a prison had a sick bay, and this place did not. Instead they had been sent a great many nurses, with orders to write down anything unusual. At the turn of the century, while the rest of the world was having a party, his men had turned the storeroom below into a ward. Then they had broken into a cave full of fog, and were told to go on. What were they building? What were they reaching for? He could not tell them.
 
@@ -132,7 +132,7 @@ The doctor would have sat at the table. So Walker had stood at the wall across f
 
 The wall was bare: damp stone and a little moss. He had left no mark at all. She put her hand flat on it, where his hand would have been. The stone was cold. Then her finger began to move, and she took her hand away.
 
-Above her, at the top of the short steps, something scraped on stone. The Fell on the battlements had stopped watching.
+Above her, at the top of the short steps, something scraped on stone. More of them had heard the fight.
 
 ---
 

@@ -117,7 +117,9 @@ The Gem Forge and Shroud Lair answers under Ch. 12 above apply here now: the gem
 - [ ] What guards the Archaic Essence pods in the Springlands Shroud Lair, besides its Banshee? Now: Fell crouch among the pods with their hands on them
 - [ ] The Gem Forge's Fell: are there any inside the building, or only at the doors? Now: two at the doors, none inside
 
-- [ ] The Maelstrom's battlements: what are the enemies there, and do they stay up or come down to fight? Now: Fell; one comes down to the walkways at once, the others watch, then come down into the ward while she is on the stairs (two wait for her there)
+- [x] The Maelstrom's battlements: do the enemies there stay up or come down to fight?
+  **Answer:** Fell always attack when they see or hear an enemy (user). Ch. 14: they all come down and fight her on the walkways; more come into the ward later, having heard the fight (bible §1, the Fell)
+- [ ] Are the enemies on the Maelstrom's battlements Fell? Now: yes
 - [ ] Where does the surveyor's note (*Ask Questions Only When You Can Handle The Answers*) lie? Now: on a table under a broken roof, just inside the gate
 - [ ] Is the ward down a short flight of steps from the gate, and do the broken stairs go down from a corner of the ward itself? Now: yes to both; the stairs are square, in short flights
 - [ ] Walker's notes on the stairs (*The Spiral* has four): where does each lie, and does the fog turn red right below the last? Now: all four on planks across the steps, each under a stone, the last (*We Are A Spiral*) on the step above the red; red four steps below it

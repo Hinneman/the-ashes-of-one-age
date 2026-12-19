@@ -194,7 +194,7 @@ It was far off, down in the valley, in the blue, where the fog lay deepest. A sc
 
 The light was going. She had not noticed; it went fast in the fog, faster than outside it. The dead trees had gone from grey to black against the sky, and down among them, low, something glowed. Two small points. Blue.
 
-She backed out. Not fast: they never hurried, and she had learned not to make them want to. Step, and step, the new axe in her hand, out from among the dark grey balls and onto the grass, and up the slope, and the count in her chest went on running until her boots were on clean turf. The points of blue did not follow. They stayed down in the valley, steady, and watched her go.
+She backed out. Not fast: they never hurried, and she had learned not to make them want to. Step, and step, the new axe in her hand, out from among the dark grey balls and onto the grass, and up the slope, and the count in her chest went on running until her boots were on clean turf. The points of blue did not follow. Down in the valley they turned away and were gone among the trees. Whatever they had been watching, it was not her any more.
 
 It was a long walk home in the dark. She kept to the high ground and did not stop, and twice she went wide of blue points moving on the slopes below.
 
