@@ -85,12 +85,12 @@ Everything the sources don't settle, one section per chapter. Tick a question wh
 - [x] What is the green Scavenger with two blades called (Mark of Sameth)?
   **Answer:** no name, and players hate them, so Ada names him: "Twice" (Ch. 12, told to Oswald)
 - [x] 📷 The Gem Forge in the Springlands: what is around it, and is it inside the Shroud? Now: a small dark hall with broken jars, free of Shroud.
-  **Answer:** all Gem Forges are in the Shroud; any of the Springlands ones will do. Ch. 12: the forge stands in the fog north-east of Longkeep, its fuel gone, gold drops along the Fell's track; no jars (bible §11, Gems)
+  **Answer:** all Gem Forges are in the Shroud; any of the Springlands ones will do. Ch. 12: the forge stands in the fog north-east of Longkeep, its fuel burned out long ago; no jars (bible §11, Gems)
 - [x] 📷 If you pass a Gem Forge: what stands around it (ruins, rock, open ground)? Now: only the forge and its two pillars, in the fog.
   **Answer:** `Other/Springlands - Gem Forge`: inside an Ancient building with columns and barred bronze doors, Fell outside, a lamp inside, a red light in the forge. Ch. 12 updated (bible §11, Gems)
 - [x] 📷 Inside the Mark of Sameth, and the crucible. **Answer:** `Other/Revelwood - Mark of Sameth` (`200007` on): tunnels, copper, rats, the anvil with the note; the crucible buried in a small room behind a wall of loose rock. Ch. 12 updated (bible §4)
 - [x] 📷 The Shroud Lair: the entrance, and what it looks like inside. Now: a hole in the rock and a winding cave.
-  **Answer:** `Other/Springlands - Shroud lair`: a fungus-grown crack in a rock wall, inside the Shroud, north-east of Longkeep; inside net-like fungus domes, and Archaic Essence growing in glowing pods. Ch. 12: the Fell fed the forge's fuel to the pods, and Ada cuts them to fuel the forge (bible §11, Gems)
+  **Answer:** `Other/Springlands - Shroud lair`: a fungus-grown crack in a rock wall, inside the Shroud, north-east of Longkeep; inside net-like fungus domes, and Archaic Essence growing in glowing pods. Ch. 14: the essence grows in the pods, and Ada cuts them to fuel the forge; the Fell don't carry the forge's fuel off (user) (bible §11, Gems)
 - [x] Birds in the sky (same folder, `201708`, `201719`): small, dark, high, scattered in loose flocks, hard to see. Bible §7's rule (rare and single, never a flock) is corrected; the text needed no change.
 - [x] 📷 What does the Fell Banshee look like?
   **Answer:** from your screenshot of 14 December (bible §4).
