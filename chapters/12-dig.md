@@ -244,4 +244,4 @@ After a while Athalan said, to nobody, "He hated that name."
 
 ---
 
-[← Balthazar's Notes](11b-balthazars-notes-1.md) · [Contents](README.md)
+[← Balthazar's Notes](11b-balthazars-notes-1.md) · [Contents](README.md) · [13. Munchkin →](13-munchkin.md)

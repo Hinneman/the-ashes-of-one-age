@@ -106,7 +106,9 @@ Everything the sources don't settle, one section per chapter. Tick a question wh
 ### Ch. 13: Munchkin
 
 - [x] 📷 A Rimgard army camp or tent, if one is left standing: colours, banner.
-  **Answer:** none in the game. The chapter is set in Rimgard, which is off the map, and the game text names no Rimgard camp. The camp is the novel's own [N]; ask the user for its colours and banner before writing them (Vorgoth's armour may show Rimgard's colours)
+  **Answer:** none in the game. The chapter is set in Rimgard, which is off the map, and the game text names no Rimgard camp. The camp is the novel's own [N]; ask the user for its colours and banner before writing them (Vorgoth's armour may show Rimgard's colours). Drafted without colours, banners or uniforms: tents, mud, a cookhouse, a post
+- [ ] The Veilwater Basin in Ch. 13 is "low green country" with drained fields, ditches and reeds (bible: warm, emerald lowlands; biome Wetland). Does that fit what you see there?
+- [ ] Talion's Bow and Athalan's own look in 502 are not described. If the bow's look matters later (Ch. 28), a screenshot of it helps.
 
 ### Ch. 14: The Spiral
 

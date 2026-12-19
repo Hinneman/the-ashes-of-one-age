@@ -19,5 +19,6 @@ A novel set in Embervale. A woman with no memory wakes in a Cinder Vault with an
 11. [Longkeep](11-longkeep.md)
     - [Balthazar's Notes: Day 34](11b-balthazars-notes-1.md)
 12. [Dig](12-dig.md) (WIP)
+13. [Munchkin](13-munchkin.md) (WIP)
 
 *The novel is being written; more chapters will follow.*
