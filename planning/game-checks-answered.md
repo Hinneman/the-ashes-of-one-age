@@ -64,6 +64,13 @@ Questions from [game-checks.md](game-checks.md) that are answered or settled, wi
 - [x] **Q22.** 📷 What is the floating thing with the blue ring for an eye near Cade's vault (`11-longkeep/the carpenter/230959`), and how does it attack?
   **Answer:** it usually hovers behind a Fell spawn point and casts a beam of blue light (bible §6, Cade). Its name is not on the wiki or gamevault; if you see a name in the game, add it here. Not in the text.
 
+### Interlude III: Hands
+
+- [x] **Q104.** 📷 What weapon does Vorgoth carry in the game's last fight? The item text of the *Guard Of The North Sword* says he threw that blade aside before the war for one "more befitting vile acts". Then: on the day the Reach falls (503, in the war) the North Star is in his fist for an hour.
+  **Answer:** not the North Star (user's screenshot, `16b-hands/vorgoth-last-fight.png`): in the Citadel he carries a huge single-edged sword, dark, its back a row of jagged spines, with blue light in the cracks along the blade. Bible §6, Vorgoth. Interlude III: "the sword", unnamed
+- [x] **Q105.** 📷 In the last fight (the Citadel, `16b-hands/vorgoth-last-fight.png`), are Vorgoth's hands bare, or in gauntlets? In that screenshot they look dark, with long, claw-like fingers. If bare, what colour are they up close? Then: grey, blue under the grey (Interlude III); grey-blue, "meat kept too long in an ice cellar" (Ch. 15).
+  **Answer:** take them as not bare (user): in the last fight he wears dark gauntlets with clawed fingers. The bare hands at the siege (Ch. 15, Interlude III: gloves off in the square) stay as written (bible §6, Vorgoth)
+
 ## Coming chapters
 
 ### Ch. 12: Dig (drafted)

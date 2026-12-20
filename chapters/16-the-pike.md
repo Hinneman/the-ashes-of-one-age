@@ -246,4 +246,4 @@ Ramone laughed, for the first time, and choked on his water.
 
 ---
 
-[← 15. Blue Fire](15-blue-fire.md) · [Contents](README.md)
+[← 15. Blue Fire](15-blue-fire.md) · [Contents](README.md) · [Hands →](16b-hands.md)
