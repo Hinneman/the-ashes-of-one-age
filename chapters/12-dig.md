@@ -140,7 +140,7 @@ Then she walked out of the tunnel, past the fire, which was still burning.
 
 ---
 
-She slept that night under the trees, with the crucible beside her. It was raining the next day, and in the afternoon the way went down into the fog. Dead trees stood in it, and among them stood a cabin of logs with its roof still whole. She went in out of the rain, with the cold of the fog already in her throat, and set the crucible down by the door.
+She slept that night under the trees, with the crucible beside her. It was raining the next day, and in the afternoon the way went down into the fog, past big mushrooms and the ruins of houses, and there was a cabin of logs in it with its roof still whole. She went in out of the rain, with the cold of the fog already in her throat, and set the crucible down by the door.
 
 There was a table with a mug on it, a stand for candles, a shelf of books gone soft with the damp, and a fireplace of stone. On a bedroll by the wall lay a skeleton, on its back, as if it had only lain down for a while. On the table lay three pages.
 
