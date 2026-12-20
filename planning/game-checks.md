@@ -11,7 +11,7 @@ Everything the sources don't settle that is still open, one section per chapter.
 
 ### Ch. 18: Soot
 
-- [ ] **Q84.** 📷 The Nomad Highlands: the first view, the Jasper Isles, and Fanning Ranch with its shed.
+- [ ] **Q84b.** Fanning Ranch: the room where Rochelle's bedding and *My Backup Plan* lie (`18-soot/Nomad Highlands - Fanning Ranch/…185756`, `…204436`, `…204448`): which building is it in? Inside the long barn, in the shed before it fell, or another one? Her note says she moved her bedding into the shed, but the shed in the game is the heap of rubble.
 
 ### Ch. 20: Rattlebleak
 

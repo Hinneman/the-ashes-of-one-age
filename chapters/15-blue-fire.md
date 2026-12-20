@@ -82,7 +82,7 @@ At noon Athalan went up onto the ridge.
 
 It was a shoulder of bare rock north of the village, above the next valley, where the fog lay. The valley ran north, toward the bridge, she thought. If the North still marched in that, sooner or later it would come this way.
 
-The fog lay blue and bright, and the tops of dead trees stood up out of it. She lay flat with her ear to the rock, which carried the sound of boots a long way, and listened until the cold of the stone made her ear ache. There was no sound of anything.
+The fog lay blue and bright from one side of the valley to the other. The broken top of a tower stood up out of it, and nearer, the low dark back of a mound of fungus. She lay flat with her ear to the rock, which carried the sound of boots a long way, and listened until the cold of the stone made her ear ache. There was no sound of anything.
 
 On the fourth day she took out her book and her pencil and wrote his name at the top of a page. *Talion!* She pressed too hard, and after the last letter the point went through the paper.
 

@@ -6,9 +6,9 @@ Ada had come for a kettle.
 
 Emily had asked for it by the fire. Now she lay on her stomach at the top of the cliffs and looked down at the capital.
 
-It filled a bowl in the land, with cliffs and woods all round it. Timber-framed houses with red tile roofs crowded down the slope, too many to count, and towers stood up among them, most of them broken off. On a spur of rock at one edge rose the castle, a tall dark keep. Blue fog lay over half the city.
+It filled a bowl in the land, with cliffs and woods all round it. Timber-framed houses with red tile roofs crowded down the slope, too many to count, and towers stood up among them, most of them broken off. On a high rock at one edge rose the castle, a tall dark keep. Blue fog lay over half the city.
 
-Where the harbour should have been, there was no water. There was lava, a whole field of it, glowing like coals seen through a grate, under a fog that was red going to pink. Fingers of black rock stood up out of it.
+Where the harbour should have been, there was no water. There was lava, a whole field of it, glowing like coals seen through a grate, under a red and pink fog. Fingers of black rock stood up out of it.
 
 Oswald had grown up down there. When she told him where she was going, he talked about the harbour for longer than she had ever heard him talk about anything. He told her about the ships, the fish market, the quay where he sat as a boy. At night there had been lights under the water. People said they were lucky.
 
@@ -28,17 +28,17 @@ Two Fell stood in the street beyond the gate, with their backs to her. They hear
 
 Nobody had cleared the city away, because nobody had been left to do it. Papers lay where people had put them down, on tables and steps and under stones. She read them as she went, quickly, between breaths.
 
-A merchant was worried about his barrels. They were stored in the caverns under the marketplace, and they leaked, and a film had formed on the cellar floor that made a man dizzy to walk on. He would need more room by next year. He had also sacked somebody called Remy for lapping the spilled Elixir up off the floor. Ada hoped that Remy had found other work.
+A merchant was worried about his barrels. They were stored in the caverns under the marketplace, and they leaked, and a film had formed on the cellar floor that made a man dizzy to walk on. He would need more room by next year. He had also sent somebody called Remy away for lapping the spilled Elixir up off the floor. Ada hoped that Remy had found other work.
 
 On the steps of a small shrine lay the last page of an old gravedigger. He had buried so many people, he wrote, that it had come to be a comfort to him, the last goodbyes. Today it was his turn. He wanted to lie beside his wife and his son, under the old oak. *Leave the headstone blank,* he had written. *I have nothing left to say.*
 
 Ada looked about for an oak. There were only houses.
 
-She did not know which square was the market, so she went round all of them. Over one hung a thing like the one at the bottom of the well, thin and dark, with smoke where its legs should have been. She went round that square by the back lanes, with houses between herself and its hands. In another, a root of the Shroud stood up out of the cobbles, glowing red. Beyond it a slope of rubble lay where a wall had come down. She went round that one widest of all.
+She did not know which square was the market, so she went round all of them. Over one hung a thing like the one at the bottom of the well, thin and dark, with smoke where its legs should have been. She went round that square by the back lanes, with houses between herself and its hands. In another, a root of the Shroud stood up out of the cobbles, glowing red. Beyond it a slope of rubble lay where a wall had come down. She had cut roots before, and she could cut this one. But if any square was the one Athalan had meant, it was this one. She left the root standing, and went round that square widest of all.
 
 ---
 
-The Imperial Gardens were above the fog. She came up into them by a long stone stair, out of the blue and into sunlight, and the count stopped. The gardens were built in terraces, one above another, held up by walls of big stones gone green with ivy. Stone railings ran along their edges, on rows of small turned posts. Pink flowers had seeded themselves everywhere. Above the top terrace stood a tall timber-framed house, with scaffolding along its front and a torn green banner hanging from the scaffolding.
+The Imperial Gardens were above the fog. She came up into them by a long stone stair, out of the blue and into sunlight, and the count stopped. The gardens were built in terraces, one above another, held up by walls of big stones gone green with ivy. Stone railings ran along their edges, on rows of short stone posts. Pink flowers had seeded themselves everywhere. Above the top terrace stood a tall timber-framed house, with scaffolding along its front and a torn green banner hanging from the scaffolding.
 
 In the middle of the gardens stood a statue, more than twice her height. It was a hooded figure, wrapped to the feet in a stone cloak. A long sword stood point-down in front of it, and both its hands were folded on the hilt, up under its chin. Under the hood was the face of a man with heavy brows. It looked down at nothing.
 
@@ -110,7 +110,7 @@ She put his letter inside her jerkin, and went up the stairs carefully, as if sh
 
 By evening the Flame had brought her to the city's Sanctum. It stood at the top of a flight of steps, a tall block of dark stone, and its doors were made of bars, with firelight behind them. She went in, and shut them behind her.
 
-A lamp hung on the wall. In the middle of the hall stood a round brazier on a plinth, the holes in it glowing, as in the Sanctum in the Springlands, and at the far end steps went up between shelves of books to a second fire in a bowl. Along the wall on one side lay the remains of several people. On the floor among them stood a kettle of black iron, on three short legs, with a lid and a loop of handle on top. Ada turned it over. Scratched into the bottom, in a round, careful hand, were the words *Keep safe, Raúl! — Emily Fray.*
+A lamp hung on the wall. In the middle of the hall stood a round brazier on a stone base, the holes in it glowing, as in the Sanctum in the Springlands, and at the far end steps went up between shelves of books to a second fire in a bowl. Along the wall on one side lay the remains of several people. On the floor among them stood a kettle of black iron, on three short legs, with a lid and a loop of handle on top. Ada turned it over. Scratched into the bottom, in a round, careful hand, were the words *Keep safe, Raúl! — Emily Fray.*
 
 Raúl's last page lay on the floor beside it, dated 508. His party had come to see what the North had left of the city, he wrote, and it was worse than they had expected. The rot had left no one alive, and no one even to bury. Then night came early, and the Fell came out of the mist and cut them off from Commander Cyrus. Casper had three arrows in him. Marcus's back was surely broken. They had carried him here through the rain of corruption, and here the Fell would not come near. It was the Flame's holy light, Raúl thought. Or perhaps it was Emily's blessing. He hoped her southern road was safer than theirs. He had to stop writing now, because Casper was crying.
 
@@ -130,7 +130,7 @@ She slept by the shut doors, with the warmth that was Ramone in her chest, small
 
 ---
 
-The castle stood at the top of the city, and the fog came right up to its walls. Oswald had asked about the lights, and the Flame said that something lived in the castle yard, something great, and that it had in it what the altar needed.
+The castle stood at the top of the city, and the fog came right up to its walls. That morning she had asked the Flame about Oswald's lights in the harbour. It did not answer that. It said only that something lived in the castle yard, something great, and that it had in it what the altar needed.
 
 On the way up Ada thought about the warmth in her chest. If she died in that yard, Ramone would die a second time, and this time there would be nobody to hear him. Broad steps went up to the castle gate, heaped with fallen stone, and torn green banners hung on the walls above. She took the bow off her back and strung it before she went through the arch.
 
@@ -140,7 +140,7 @@ It got up onto its hind legs, like a lizard standing upright, and it kept on get
 
 Ada threw herself behind the cart.
 
-The breath came across the yard as a bright blue stream, and where it touched her it went straight into her lungs. The count fell, a whole handful of breaths at once. She rolled out from behind the cart and ran.
+The breath came across the yard as a bright blue stream. It broke on the cart, but it came round both ends, and what reached her went straight into her lungs. The count fell, a whole handful of breaths at once. She rolled out from behind the cart and ran.
 
 It reared up and spat. Blue lumps came down round her and burst where they hit the stones. Then it went down on all fours, its back still higher than her head, and leapt, and landed on the place where she had been standing a breath before, so hard that the paving cracked under it. She learned that quickly. When it crouched, she moved, and it came down where she had been.
 
@@ -156,7 +156,7 @@ It did not fade. It stopped. Under her shirt the skin drew together, quickly, li
 
 She stood quite still for a breath, which was a breath too long, and the tail nearly had her again.
 
-It threw back its head and roared. The roar went on and on, and out of the fog at the sound came beetles, many of them, dark-shelled, flying low on wide wings, each with a blue light in its chest. Its jaws stood wide open, pointing at the sky.
+It threw back its head and roared. The roar went on and on, and out of the fog at the sound came beetles, many of them, dark-shelled, flying low on wide wings, each with a blue light in its chest. Above them the great jaws stood wide open, pointing at the sky.
 
 *Take more arrows,* Athalan had said.
 
@@ -164,7 +164,7 @@ Ada dropped the axe and drew. One breath to settle. Hold the second. She shot in
 
 The roar broke off. The great head came down, slowly, and hit the paving, and the whole thing lay there shaking, its eyes rolling. She picked up the axe and went to its neck, and did not stop until it was still. The beetles she killed afterwards, when she had a breath to spare.
 
-The blue light went out of the cracks in its hide, all of it at once, from the tail to the jaws. The glow was gone.
+The blue light went out of every crack in its hide at once. The glow was gone.
 
 Only deep in its chest three lights still burned, small and hard and cold. She knelt and cut them out, one after another. Each was a ball of blue light the size of a heart, as heavy as a stone. The heat in her drew back from them, as it had from the first one, but it did not tell her to leave them.
 
@@ -204,7 +204,7 @@ He coughed, and coughed again. Then he pushed himself up on one elbow and said, 
 
 Emily was there first, with the kettle. She had filled it at the well. He took the lid off and drank straight from the rim, with both hands round it, and water ran down his chin.
 
-When he could speak, he looked up at them all. He was younger than his letters, with a dark, young face and short twisted hair, and he wore a purple coat edged with gold over a white shirt laced at the neck.
+When he could speak, he looked up at them all. He was nothing like his letters, with a dark, young face and short hair in small twists, and he wore a purple coat edged with gold over a white shirt laced at the neck.
 
 "By Pikemead's honour, I've forgotten my manners. Ramone Jones. Writer, reporter, editor of *The Pike Weekly*, and a truth-teller falsely accused of treason." He coughed. "Maybe you've read my work?"
 
@@ -232,7 +232,7 @@ Later, when the others had gone to bed, Ramone came and sat beside her at the fi
 
 "Then it's short, and it starts at the right place." He waited. "Will you?"
 
-She thought about the gravedigger's blank stone, and the paper in Ramone's pocket that no living soul was supposed to read.
+She thought about the gravedigger's blank stone, and the page from the cellar that Ramone had thought no living soul would ever read.
 
 "Yes," said Ada.
 

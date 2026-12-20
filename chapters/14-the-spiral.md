@@ -150,7 +150,7 @@ She met them among the shelves, with the dead man watching. It was close and qui
 
 Walker had gone further down. That was all his report could tell her, and all Balthazar could. From the tower she had seen where the ground fell away below the fortress, into a hollow full of dead trees. She went down into it.
 
-Between the dead trees somebody had made a camp. Two posts stood in the ground with a cloth slung between them, sagging in the middle, and under it was a bench of planks on a floor of boards. A page lay on the bench with a stone on it. It was about the spiral, so she knew whose it was.
+Down among them somebody had made a camp. Two posts stood in the ground with a cloth slung between them, sagging in the middle, and under it was a bench of planks on a floor of boards. A page lay on the bench with a stone on it. It was about the spiral, so she knew whose it was.
 
 He had sat on this bench and written it, she thought, while his hand was still steady. It began with a cave: a mouth wide open, warm and dark, with a holy light promised somewhere inside it. People were children, he wrote, young and foolish and eager to see. They were moths to a blue flame. Who had ever let them in? Then the spiral pulled him inward, each turn more twisted than the last. It was a snake eating the world, and then itself, until there was nothing left to eat. He had pressed his hand against its wall as he went down, so that he would not lose himself, and the wall was wet. The deeper he went, the more alive it was. It breathed.
 
