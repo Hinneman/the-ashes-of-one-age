@@ -2,7 +2,7 @@
 
 *The Revelwood. Fifty-one days since waking.*
 
-The trees were so old that the village well at Longkeep would have fitted inside one of them. Moss grew up their trunks, higher than Ada could reach, and the mist hung between them all day. It was only mist. The Shroud lay lower down, round the wells, and since the Flame had been strengthened again it was blue for her here, and not red.
+The trees were so old that the village well at Longkeep would have fitted inside one of them. Moss grew up their trunks, higher than Ada could reach, and the mist hung between them all day. It was only mist. The Shroud kept to the hollows round the wells, and since the Flame had been strengthened again it was blue for her here, and not red.
 
 This was the third well, and it was seventeen days since the bridge. She had found the first two by the cold points in her head, and cut what grew at the bottom of them. At each of them somebody had left a page.
 
@@ -34,19 +34,19 @@ The Flame did not answer at once.
 
 ---
 
-Wooden stairs went down round the sides of the shaft, from one platform to the next. At the bottom the Fell were waiting, as they had waited at the other two.
+Wooden stairs went down the sides of the shaft in square turns, from one platform to the next. At the bottom the Fell were waiting, as they had waited at the other two.
 
 She had noticed something at the second well. When one of the Fell died, down there in the blue, it burst into light as they always did, and the light drifted past her. And each time the cold in her chest drew back a little. It was one breath, no more than that. But it was a whole breath, and it was hers.
 
 So now she did not go round them.
 
-The axe was quicker than it had been. It was already turning while she was still thinking about where to put it. Light burst, and she breathed, and turned, and there was another one, and she breathed again. They were slow, and there were a great many of them, and she was not afraid at all. Then the hall was quiet.
+The axe was quicker than it had been. It was already turning while she was still thinking about where to put it. Light burst, and she breathed, and turned, and there was another one, and she breathed again. They were slow, and there were many of them, and she was not afraid at all. Then the hall was quiet.
 
 The root stood at the far end, red through the fog, among lamps of blue fungus on their stalks. Something was floating in the air between her and the root, with its back to her.
 
 It turned round.
 
-It was thin and dark, with long arms and horns on its head. A blue light burned in the middle of its chest, and its eyes were the same blue. Below the waist there was nothing of it but smoke. It had been a woman once. Ada did not know how she knew that.
+It was thin and dark, with long arms and horns on its head. A blue light burned in the middle of its chest, and its eyes were the same blue. Below the waist there was nothing of it but smoke. It had been a woman once; that much was still in the shape of it.
 
 She went straight at it, with the axe. It rose. It did not hurry, it only went up, until the axe could not reach it, and from there it looked down at her. Then it opened its hands.
 
@@ -110,7 +110,7 @@ Ada read that twice.
 
 The Flame did not say anything to that, and she was a little ashamed of it. She put the letters back where she had found them.
 
-She reached the mine in the grey before sunrise, and lay for a long time on the rock above it, looking down. It was a pit, cut deep into dark stone, with scaffolding that climbed its walls row above row, and holes that went into the rock from every walkway. Down below, round a great fire of leaning timbers, the Scavengers were awake. They were always awake. In all the days since she woke she had never once found one asleep.
+She reached the mine in the grey before sunrise, and lay on the rock above it, looking down, until the light came. It was a pit, cut deep into dark stone, with scaffolding that climbed its walls row above row, and holes that went into the rock from every walkway. Down below, round a great fire of leaning timbers, the Scavengers were awake. They were always awake. In all the days since she woke she had never once found one asleep.
 
 There were too many to fight in the open. There were red barrels down there as well, one by the fire and two under a walkway, and she knew what one arrow would do to them. She had heard that noise twice already: at the bridge, and long ago, through the rock of the vault. The bow stayed where it was.
 
@@ -120,7 +120,7 @@ Then a man came out of a hole in the rock behind her who was not like the others
 
 He drew both arms back at once. It was the only opening he had given her, and she saw it a moment before it came. She went in under the blades.
 
-Afterwards she sat on the walkway, and held her arm, and waited for her hands to stop shaking. Then she went down.
+Afterwards she sat on the walkway and held her arm until her breath was her own again. Then she went down.
 
 The tunnels went into the rock under frames of timber, with rails for the carts along the floor and a lamp here and there. Copper showed in the walls, red-brown, like a scab. In the first side tunnel there was an old anvil against the rock, and on it and beside it lay three papers. The first gave an order: Sameth wanted more wells, so they must dig. On the second the diggers had answered him. He had promised Elixir for everybody, and he had kept it for himself, while they died in his tunnels. The third said that Sameth was dead, and that they had tied up his body as a warning. From now on they would have a good leader, and an honest one.
 
@@ -140,19 +140,19 @@ Then she walked out of the tunnel, past the fire, which was still burning.
 
 ---
 
-She slept that night under the trees, with the crucible beside her. It was raining the next day, and in the afternoon the way went down into the fog, past big mushrooms and the ruins of houses, and there was a cabin of logs in it with its roof still whole. She went in out of the rain, with the cold of the fog already in her throat, and set the crucible down by the door.
+She slept that night in the shell of a house by the road, inside its four walls, with the crucible beside her. It was raining the next day, and in the afternoon the way went down into the fog, past big mushrooms and the ruins of houses, and there was a cabin of logs in it with its roof still whole. She went in out of the rain, with the cold of the fog already in her throat, and set the crucible down by the door.
 
 There was a table with a mug on it, a stand for candles, a shelf of books gone soft with the damp, and a fireplace of stone. On a bedroll by the wall lay a skeleton, on its back, as if it had only lain down for a while. On the table lay three pages.
 
 The page on top was a hunter's, and it was cheerful. He had shot a bluejay, because it was a long time since he had eaten chicken stew. *What a shot!* And in its claws he had found this letter. Wasn't that unbelievable?
 
-Ada looked at the bedroll for a moment. Then she picked up the letter. It had been folded very small.
+Ada looked at the bedroll. Then she picked up the letter. It had been folded very small.
 
 *Dear little Brother,* it began.
 
 Ada only wanted to see who had lost it. She looked for the name at the bottom, and there it was. *Athalan.*
 
-She should have stopped there. But her eyes went on as far as *I miss you, munchkin,* and then she folded it along its old lines.
+She should have stopped there. But she had read as far as *I miss you, munchkin,* and then she folded it along its old lines.
 
 The third page had never been folded at all. It was to the same brother, and after his name at the top the pencil had gone through the paper. *Talion!* She did not read that one.
 
@@ -172,7 +172,7 @@ From the top she flew south, with the crucible hanging in front of her, and left
 
 Then he saw her sleeve. "And what did that?"
 
-"A green man with two blades. He did everything twice." She thought about it. "I called him Twice."
+"A green man with two blades. He did everything twice. I called him Twice."
 
 "Did he answer to it?"
 

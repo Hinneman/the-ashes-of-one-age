@@ -1,10 +1,10 @@
-# 13. Munchkin (WIP)
+# 13. Munchkin
 
 *The Veilwater Basin, Yearfall 502 D.A.*
 
 It was late in Yearfall, and it had rained for nine days, when Athalan Skree came back over the hills from Meldore.
 
-The camp lay where she had left it, on the slopes above one of the Veilwater's lakes: four hundred tents in rows, the smoke of the cookfires lying flat in the wet, and mud wherever men walked. Below it, along the shores and in the valley bottoms, the Shroud lay blue, as it had since the turn of the century, and the tents kept to the slopes above it. Sixteen days ago her boots had been dry. Now the mud went over the tops of them. The sentry on the south road knew her by her walk and did not ask for the word.
+The camp lay where she had left it, on the slopes above one of the Veilwater's lakes: four hundred tents in rows, the smoke of the cookfires lying flat in the wet, and mud wherever men walked. Below it, along the shores and in the valley bottoms, the Shroud had been blue since the turn of the century, and the tents kept to the slopes above it. Sixteen days ago her boots had been dry. Now the mud went over the tops of them. The sentry on the south road knew her by her walk and did not ask for the word.
 
 The cookfires could wait. She went straight to Colonel Hesk's tent, sat down on the box by his brazier with her wet cloak still on, and wrote while it was fresh.
 
@@ -74,7 +74,7 @@ The boy by the brazier stopped rubbing his hands. He looked at the margin, and t
 
 She gave him the rest of her bread, and he went.
 
-When Hesk came in, the copy lay on his table, face up, with her hand flat beside it.
+When Hesk came in, the copy lay on his table, face up, with her hand resting beside it.
 
 "That isn't what I wrote," she said.
 
@@ -96,7 +96,7 @@ She picked up his pen. Under her name, where the clerk had written it, she wrote
 
 Insolence to the Lord's word was twelve strokes. They gave them to her the next morning, at the post behind the cookhouse, with her company drawn up to watch.
 
-She had decided beforehand where to look. At the end of the row of tents one rope had worked loose, and the canvas flapped in the wind every few breaths. Somebody ought to see to that. She watched it through all twelve, and all the long way back to her own tent, and only there did she let her knees go.
+She had decided beforehand where to look. At the end of the row of tents one rope had worked loose, and the canvas flapped in the wind every few breaths. It wanted seeing to. She watched it through all twelve, and all the long way back to her own tent, and only there did she let her knees go.
 
 Afterwards she remembered the men who had not looked away. There were four of them. The rest had looked at their boots. She did not blame them, but she did not remember their faces either.
 
@@ -230,7 +230,7 @@ She sat on with the cage in her lap. When he was six, he had cut his foot on a s
 
 She left an hour before dawn, while his company slept, with her bow, her book, a bag of food and the bird under her coat.
 
-The border between Rimgard and Meldore was a line on Hesk's maps, and she had drawn half of that line herself. She knew where it was watched and where it was not. All that day she lay up in a thicket, and as soon as it was dark she walked on, keeping off the low ground, where the fog lay blue. Only once did she meet the Guard: three men and a dog on a track along the shore of a lake, in the grey hour before dawn.
+The border between Rimgard and Meldore was a line on Hesk's maps, and she had drawn half of that line herself. She knew where it was watched and where it was not. All that day she lay up in a thicket, and as soon as it was dark she walked on, keeping out of the valleys and their blue fog. Only once did she meet the Guard: three men and a dog on a track along the shore of a lake, in the grey hour before dawn.
 
 She was in the lake before they saw her, under a tree that leaned out over the water, with the cold water up to her chest and the cage held up among its low branches. The wind came to her from them. She could smell the dog, and the pipe of the man who held it. In the cage the bird moved once and went still. She held her breath as she had taught him to, before the shot, though there was no shot. The dog lifted its head, turned its nose to the wrong side of the track, huffed, and went on.
 

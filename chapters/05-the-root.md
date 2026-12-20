@@ -64,7 +64,7 @@ A jerkin of leather, dark and supple, cut close, with fur standing up thick at t
 
 "Put them on," Oswald said, "before I think of something to fix."
 
-The jerkin went over her head and settled on her shoulders with a weight that felt right at once, as the sword had. The cap went on. The bracers laced up her forearms and her fingers did the laces without being asked. The scrap plates sat cold over her breastbone, and for a moment the heat behind them shifted, as if something under there had turned over in its sleep to see what had been put on top of it, and then settled.
+The jerkin went over her head and settled on her shoulders with a weight that felt right at once, as the sword had. The cap went on. The bracers laced up her forearms, and she tied them off by feel, quick and tight, in a soldier's knot. The scrap plates sat cold over her breastbone, and for a moment the heat behind them shifted, as if something under there had turned over in its sleep to see what had been put on top of it, and then settled.
 
 She rolled her shoulders, and the plates moved with her. On the second day the wolves had come at her in a padded jacket that a good bite would have gone straight through. These they would have to work at. She would not have called it safe. But she felt, a little, less like something that could be opened.
 
@@ -92,7 +92,7 @@ Oswald said nothing more about them that morning, which was how she knew he was 
 
 "The well's fine. I drank from it last night."
 
-"Not that well." He pointed with a bone, north, past the end of the lane, to where the land went down between the hills and the fog lay in the low ground, blue in the morning light, and grey where dead trees stood in it. "In there. There's an Elixir Well in there, a fair way in. You can smell that fog from here, if you've a nose. I'd know that stink in my sleep." He threw the bone into the fire. "Where there's ash, kid, there's embers. My old master used to say that. And the other way round. That muck doesn't come up out of the ground by itself. There's roots under it, feeding it, and the wells go down to the roots. Cut the root, and you cut off the muck. Cut enough roots —" He shrugged his huge shoulders. "Maybe the land breathes again. Maybe not. But it's better than sitting here eating hophare."
+"Not that well." He pointed with a bone, north, past the end of the lane, to where the land went down between the hills and the fog filled the hollows, blue in the morning light, and grey where dead trees stood in it. "In there. There's an Elixir Well in there, a fair way in. You can smell that fog from here, if you've a nose. I'd know that stink in my sleep." He threw the bone into the fire. "Where there's ash, kid, there's embers. My old master used to say that. And the other way round. That muck doesn't come up out of the ground by itself. There's roots under it, feeding it, and the wells go down to the roots. Cut the root, and you cut off the muck. Cut enough roots —" He shrugged his huge shoulders. "Maybe the land breathes again. Maybe not. But it's better than sitting here eating hophare."
 
 *He speaketh truly,* said the Flame. *Go.*
 
@@ -206,7 +206,7 @@ Up close, the horns were not horns. The head was crusted thick with growth, pale
 
 Then the body went.
 
-It went as the one on the slope had gone, only slowly, as a big fire is slower to die than a small one. The blue came up off it like steam off hot iron dropped in water, and thinned, and drifted away into the clean air, and took the body with it, the long arms and all, until there was nothing in the grass but a heap of rust and old leather, and the long blade gone dull, and in among the rust, an axe.
+It went as the one on the slope had gone, only slowly, as a big fire is slower to die than a small one. The blue came up off it like steam off hot iron dropped in water, and the clean air took it, and took the body with it, the long arms and all, until there was nothing in the grass but a heap of rust and old leather, and the long blade gone dull, and in among the rust, an axe.
 
 It was a fighting axe, not a woodsman's, made for one hand, with a square head of grey steel and a square hole cut clean through the middle of the blade, and the haft wound tight with leather. She had not seen the brute carry it. Her hand closed on it anyway, and lifted it, and the weight was so exactly right that she stood there a moment with it raised, not sure whose idea that had been.
 
@@ -218,7 +218,7 @@ She took it. The long blade she left where it lay.
 
 Somewhere in the tunnel the cold came back behind her breastbone, and the count with it.
 
-At the top of the shaft the fog lay over the ruins as it had that morning, and the brazier burned orange on its plinth, and among the stakes the Fell stood with its back to her, where she had left it.
+At the top of the shaft the ruins were still under the fog, as they had been that morning, and the brazier burned orange on its plinth, and among the stakes the Fell stood with its back to her, where she had left it.
 
 She went round it the way she had come, and up out of the hollow, and walked home through the blue with the count running.
 
@@ -244,7 +244,7 @@ The listening, down in the rock. The lifted head, and the waiting.
 
 "Like waking something up," she said.
 
-Now he looked up, turning his head to bring the good eye round, and for a long moment he looked at her over the anvil, and the forge glow moved on his face, and she could not read what was in it.
+Now he looked up, turning his head to bring the good eye round, and he looked at her over the anvil, and the forge glow moved on his face, and she could not read what was in it.
 
 "Yeah," he said at last. "Thought it might." His eye went down to her belt. "What's that?"
 
@@ -274,7 +274,7 @@ The blue went out of the cold thing like water into sand, and the head went afte
 
 The hammer came down. "Room's good. I'll want a proper workshop."
 
-Then she went across the square to the house with the notches and, with the corner of the sword's square end, cut one short mark into the doorframe, low down, below the child's. She could not have said why. Counting things twice was a habit. Counting them at all was a beginning.
+Then she went across the square to the house with the notches and, with the corner of the sword's square end, cut one short mark into the doorframe, low down, below the child's. Counting things twice was a habit. Counting them at all was a beginning.
 
 The rain came at last, as the sky had been promising for days, and drummed on the roof, and the forge hissed and grumbled under it, and Oswald worked, and talked to the metal, and sometimes to her, and sometimes to nobody in particular. About charcoal. About the capital. About the right way to quench a blade and the wrong way and the ways in between. About boots.
 

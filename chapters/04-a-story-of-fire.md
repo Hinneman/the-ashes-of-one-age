@@ -8,7 +8,7 @@ For the first mile her hand kept going to the sword. Not to draw it; only to see
 
 The feet had fewer opinions, and more complaints. The track along the foot of the cliff was stony, and twice she trod on something that made her stop and stand on one leg and say a word she had heard Oswald use about the bellows.
 
-The land west of the village was kinder than the land east. There was no gorge of blue this side. The fog lay far off to the left, a pale band along the low ground where the valley ran down toward the south, and up here the cliffs came down in long grey steps furred with green, and between them the ground ran broad and grassy under trees as big as houses, all in full leaf. Bees worked in the clover. It was hard, in a place like that, to keep remembering to be careful, and she kept remembering anyway.
+The land west of the village was kinder than the land east. There was no gorge of blue this side. The fog was far off to the left, a pale band along the low ground where the valley ran down toward the south, and up here the cliffs came down in long grey steps furred with green, and between them the ground ran broad and grassy under trees as big as houses, all in full leaf. Bees worked in the clover. It was hard, in a place like that, to keep remembering to be careful, and she kept remembering anyway.
 
 ---
 
@@ -28,7 +28,7 @@ The first she met with a short chop, and that was all it took. The second went p
 
 She wiped the blade on a rag of curtain. Her sword's first blood, and it was rat. Oswald would have something to say about that.
 
-Light came down through a hole in the roof onto the table. She stood in the kitchen among the fallen plaster while her eyes went round the walls on their own, low down, at about the height of a child, looking for something. They did not find it. There were no notches on this doorframe. She went out again without knowing what she had been looking for, and did not ask.
+Light came down through a hole in the roof onto the table. She stood in the kitchen among the fallen plaster while her eyes went round the walls on their own, low down, at about the height of a child, looking for something. They did not find it. There were no notches on this doorframe. She went out again and left the question in the kitchen.
 
 ---
 
@@ -44,7 +44,7 @@ She walked.
 
 Not fast. Walk fast past a dog and it chases you. She walked the way a person walks who has somewhere to be and nothing to say to you, eyes forward, the hand easy on the pommel. The gate came level with her. Through it, the fire. Three of them were sitting round it, and one turned his head.
 
-Unlike the woman in the apron at the hollow, he was not big. He was thin, his face was flushed, and his eyes were too bright. He looked at her for a long moment, at the sword and the bare feet and the jacket that was too big, and then he lifted a flask from his knee, the same blue as the valley, and raised it to her, slowly, as you would drink to a friend's health at a wedding.
+Unlike the woman in the apron at the hollow, he was not big. He was thin, his face was flushed, and his eyes were too bright. He took his time looking at her, at the sword and the bare feet and the jacket that was too big, and then he lifted a flask from his knee, blue and glowing, and raised it to her, slowly, as you would drink to a friend's health at a wedding.
 
 She did not stop. Nor did she look away. Her heart was going hard.
 
@@ -90,7 +90,7 @@ Most of it was gone. The last page was not.
 
 *We would pretend to read them as children,* it said, in a hand that had shaken. The rest of the page was written to someone he called brother, and wished were with him. He had come hoping for help from the stone, and called himself a fool for hoping. *No one hears my prayers,* he had written, *and I feel so tired.* And at the bottom, the last two words, smaller: *Forgive me.* And a name. *Vettel.*
 
-She read it twice, and closed it, and put it back by his hand where it had been.
+She closed it, and put it back by his hand where it had been.
 
 He had sat with his back to the stone and its signs had glowed over his head, every night, and he had not been able to read one of them. And he had waited here for it to speak to him, and it had not, and he had died waiting. He must have been ill when he came, she thought. Nobody walked this far to wait by a stone unless he had little else left to wait for.
 

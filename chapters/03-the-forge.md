@@ -28,7 +28,7 @@ Then he pulled off his gloves and went in, and lifted the bones off the anvil on
 
 They buried the smith at the edge of the square. Then it took both of them, two of the fallen beams for rollers and most of the day, to bring the anvil up the lane, Oswald swearing at every rut, and set it under the new roof. The bucket came too. She cut a pair of bellows from hophare hide and old planks, under his direction, and they leaked. "Wheeze worse than my uncle Bram," he said, working them, "and he's been dead thirty years." For metal there was only scrap: the iron tyre off a rotted cartwheel, the hinges off a house door, nails pulled from the fallen beams, the blade of a broken plough she found rusting in the field. Oswald turned it all over on the ground in front of him, piece by piece, like a man reading a bad hand of cards. "Scrap's what we've got," he said, "so scrap's what you'll get."
 
-For fire, her eyes went to the altar.
+For fire, she turned toward the altar.
 
 "Not that," Oswald said, before she had finished turning.
 
@@ -68,11 +68,11 @@ Down in the valley the blue had brightened as the sky went dark, but the things 
 
 It came out of her as the bark it had been with the wolves. He turned at once; but he had been on his knees over the knot of his load, and he was a heavy man, slow getting up, and the first of them reached him before he was set. He got a forearm under its jaw and held it off, its glowing blade scraping along a fallen limb. She dropped the grey limb, snatched up her branch, and brought it down across its back hard enough to jar her to the shoulder. It turned on her instead.
 
-Then it was the branch and the dusk and the scrape of feet in the grass, and the trees between her and the other three, and Oswald somewhere roaring words she had never heard put together. A blade opened her sleeve and the skin under it, a line of cold. She swung and felt the branch break something that was not wood. A stone the size of a loaf, from the tumbled field wall at the edge of the trees, went past her head and took one of them full in the face, and it came apart. There was no other word for it. It burst into a cloud of blue light, cold and bright as breath on a winter morning, and the light thinned and drifted off between the trees, and where it had stood there was only a little heap in the grass, rags and rust and the blade gone dull. Not a bone. Oswald came after the stone with another in each hand, and stopped, and stared at the heap.
+Then it was the branch and the dusk and the scrape of feet in the grass, and the trees between her and the other three, and Oswald somewhere roaring words she had never heard put together. A blade opened her sleeve and the skin under it, a line of cold. She swung and felt the branch break something that was not wood. A stone the size of a loaf, from the tumbled field wall at the edge of the trees, went past her head and took one of them full in the face, and it came apart. It burst into a cloud of blue light, cold and bright as breath on a winter morning, and the light thinned and drifted off between the trees, and where it had stood there was only a little heap in the grass, rags and rust and the blade gone dull. Not a bone. Oswald came after the stone with another in each hand, and stopped, and stared at the heap.
 
 *Up,* said the Flame. *To the light.*
 
-They went up. She went backwards, the branch held out in front of her and the grey limb dragging from her other hand, snatched up again without her deciding to; Oswald went sideways, a stone in one fist and the grass cord of his load in the other, because he would not leave the wood. The three that were left came after them, keeping a few lengths off, up through the grass toward the houses and the warm glow in the square.
+They went up. She went backwards, the branch held out in front of her and the grey limb dragging from her other hand, though she did not remember picking it up again; Oswald went sideways, a stone in one fist and the grass cord of his load in the other, because he would not leave the wood. The three that were left came after them, keeping a few lengths off, up through the grass toward the houses and the warm glow in the square.
 
 At the edge of the glow they stopped.
 
@@ -88,11 +88,11 @@ So it had, on the first day, on the terrace, before she had known what any of it
 
 Afterwards the two of them stood breathing in the altar's glow. The cut on her arm had already stopped bleeding. By morning it would be a pink line, and by the next evening nothing at all, and she would not be able to say which arm it had been.
 
-Oswald looked at the altar for a long moment, as he had the first day, and grunted, which might have been an apology to it. Then he looked at her, and at the branch, and down the dark slope.
+Oswald looked at the altar, as he had the first day, and grunted, which might have been an apology to it. Then he looked at her, and at the branch, and down the dark slope.
 
 "Kid," he said, when he had the breath for it, "the day that kiln opens, I start on your sword. If I have to forge it out of my own teeth."
 
-He lit the kiln that night from the cookfire, and when the fire inside was burning well he set the slab across the door and blocked all the holes near the top but one, and after that, to look at, the kiln did nothing at all except smoke, thin and blue-white, for the rest of that night and two days more. Nobody kept watch. There was no need, and neither of them slept much anyway. Oswald lay down beside the kiln, one hand flat on its clay, and twice in the night she saw him get up and walk round it and lay his palm on it again, the way you would feel a sick child's forehead.
+He lit the kiln that night from the cookfire, and when the fire inside was burning well he set the slab across the door and blocked all the holes near the top but one, and after that, to look at, the kiln did nothing at all except smoke, thin and blue-white, for the rest of that night and two days more. Nobody kept watch. There was no need, and neither of them slept much anyway. Oswald lay down beside the kiln, one hand on its clay, and twice in the night she saw him get up and walk round it and lay his palm on it again, the way you would feel a sick child's forehead.
 
 On the second night he spoke out of the dark without lifting his hand from the clay.
 
@@ -102,7 +102,7 @@ On the second night he spoke out of the dark without lifting his hand from the c
 
 "Swung at something that meant it." The kiln ticked as one side of it cooled. "Most folk, first time, they shut their eyes. Or they swing at where a thing was. You swung at where it was going to be."
 
-She thought about it: the branch, the jar in her shoulder, the feet in the grass. She had not thought about any of it at the time.
+She went back over it: the branch, the jar in her shoulder, the feet in the grass. She had not thought about any of it at the time.
 
 "I don't know."
 
@@ -122,7 +122,7 @@ She put her thumb over the patch on her jacket, where the badge had been, and sa
 
 "Don't know." The hand on the clay pressed, and lifted, and pressed again. "Same as you. Don't know."
 
-The smoke went up thin and pale from the one open hole. Down in the valley the blue lay shining, and nothing in it stood up. She watched it anyway, until the cold came into the grass, and then she watched the kiln, because he was.
+The smoke went up thin and pale from the one open hole. Down in the valley the blue gave off its faint light, and nothing in it stood up. Further off, past the hills to the north-east, the fog was red. She had asked the Flame about that on the first night under the roof. *In the blue thou hast a time,* it had said. *In the red, none.* She watched the valley anyway, until the cold came into the grass, and then she watched the kiln, because he was.
 
 Toward morning he said, "Eight, she was. When I taught her that trick. I told you that."
 
@@ -160,7 +160,7 @@ She was at the well with the bucket, the sword on her hip in a sheath Oswald had
 
 *Flameborn. In the west there standeth a stone, raised by the makers before thy kind had kings. It remembereth. It holdeth a story of fire.*
 
-The winch handle went round under her hand, unasked. "Whose fire?"
+The winch handle went on turning under her hand. "Whose fire?"
 
 *Ours. And the world's. Go to it and it shall be read to thee, and thou shalt know what this land was, and where in it the fire yet burneth.*
 

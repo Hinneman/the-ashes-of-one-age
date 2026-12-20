@@ -36,7 +36,7 @@ She was crouched in the mouth of something that stood upright against the wall: 
 
 Beyond it was a long hall, built of a dark stone that drank the light, and banded with bronze: pillars framed in it, their edges beaten into long curves and loops. Fire burned in it. Broad bronze bowls stood down the middle with flames standing up out of them, and grates set into the floor glowed red from underneath. Nobody tended any of it. It burned anyway.
 
-Along the far wall, each in an alcove of its own, stood more vessels like hers, a row of them going away into the dimness. Some part of her had expected that.
+Along the far wall, each in an alcove of its own, stood more vessels like hers, a row of them going away into the dimness. It did not surprise her.
 
 One foot out, onto the floor. The other. The weakness of someone who has lain a long time should have come now, the trembling, and it didn't. The legs were ready. She stood.
 
@@ -110,7 +110,7 @@ So she went. The voice had said to, but that was not all of it: it was the next 
 
 The village was farther than it looked.
 
-The path down from the vault went back and forth across the face of the cliff in steps cut into the rock, and then gave out onto a slope gone to grass. The grass grew shorter where feet had once worn it, and her feet kept to the line. Halfway down, the slope dipped toward the valley, and there the blue lay close, filling the valley below, not moving. Near its edge the air turned cold in the mouth and tasted of copper and something under the copper, sweetish and spoiled.
+The path down from the vault went back and forth across the face of the cliff in steps cut into the rock, and then gave out onto a slope gone to grass. The grass grew shorter where feet had once worn it, and her feet kept to the line. Halfway down, the slope dipped toward the valley, and there the blue came close, filling the valley below, not moving. Near its edge the air turned cold in the mouth and tasted of copper and something under the copper, sweetish and spoiled.
 
 *Not yet,* said the Flame. *Go round.*
 

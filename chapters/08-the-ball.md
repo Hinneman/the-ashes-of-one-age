@@ -200,7 +200,7 @@ Then the pain came, all down one side of her head, so large that it seemed to be
 
 She was weeping. Nobody had decided that; it simply came out of her with the blood.
 
-Far down the hall a woman cried out, and was hushed. Then Jezmina heard footsteps, a great many of them, quick and quiet on the stone. She thought they were coming to help her. They were going to the doors.
+Far down the hall a woman cried out, and was hushed. Then Jezmina heard footsteps, dozens of them, quick and quiet on the stone. She thought they were coming to help her. They were going to the doors.
 
 ---
 
@@ -256,7 +256,7 @@ Valory had mended the lyre that same day.
 
 She got up. It took two tries. The rooms that had been made ready for her were upstairs, and she did not go to them. Holding the rail, alone, she went down the great stairs and through the empty corridors. The iron baskets in the gardens had burned down to embers. She walked past Mother's statue without looking up at it, and on down through the sleeping city to the harbour.
 
-The sky over the water was beginning to grey. Her ship rode at the quay with one lantern lit. A sailor on watch saw her face, and opened his mouth, and shut it again.
+The sky over the water was beginning to grey. Her ship rode at the quay with one lantern lit. A sailor on watch saw her face, and looked away.
 
 "We sail now," Jezmina said. "Before the tide turns. Wake the captain."
 

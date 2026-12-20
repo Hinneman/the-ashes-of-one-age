@@ -20,7 +20,7 @@ He chewed. "The last one told you we're all going to fade."
 
 North-east was new country. The track left the cliffs behind and went up through the trees, and then through the rock itself: an arch of it, a great natural doorway in the hillside, cool and dim, the floor of it cobbled by somebody long ago and gone to moss between the stones. She came out of the shadow of it into full sun and stopped. The land fell away in front of her, all green, to a haze of blue far off in the low ground, and standing up out of the haze, a long way away, a tower. Tall and narrow and broken at the top, like a tooth.
 
-She did not know it. Even so, she looked at it a while, in case it was one of the things her body knew before she did, but nothing came. It was just a tower, with nobody in it, a long way off. She went on.
+She did not know it. Even so, she looked at it a while, in case her body knew it, but nothing came. It was just a tower, with nobody in it, a long way off. She went on.
 
 ---
 
@@ -38,7 +38,7 @@ The hand was neat, and quick, and slanted, the hand of somebody who wrote a grea
 
 The writer had not thought to see the sun go down on this side of the Pillars of Creation again. When she was young, she said, the sunsets here had been bright, and she named the colours as if she were laying them out on a table: lavender, grape, tangerine, marigold. *Now, gray.* She prayed that the Ancients would keep the northern caravan. She put her faith in a Commander Cyrus. Her people were tired, but they could not rest. *Longkeep is in sight.*
 
-Her head came up, and her eyes went out through the flap. Cliffs, and grass, and the slope of trees going down. No keep. Nothing long. Whatever it had been, it had been in sight of here once and was not now, or the writer had been looking at something that was gone. She looked back down at the page.
+Her head came up, and she looked out through the flap. Cliffs, and grass, and the slope of trees going down. No keep. Nothing long. Whatever it had been, it had been in sight of here once and was not now, or the writer had been looking at something that was gone. She looked back down at the page.
 
 The last lines were different. The hand had slowed. The writer had a feeling she could not shake, a dread: that she would not be allowed to stay, that she would walk alone again. And then a word, underlined, with a question mark after it: *premonition?*
 
@@ -62,7 +62,7 @@ A wolf on the plank walkway, the fur up along its back, its lips drawn back, gro
 
 Then she was standing on the walkway breathing, and it was over, and both of them were down.
 
-The wolf lay on its side across the planks. The man lay a little way off, on his back, with one of his blades still in his hand and the other somewhere she could not see. There was a flask at his belt, the same blue as the fog. His eyes were open. The brightness had gone out of them, and what was left was only eyes, and young, younger than she had thought, under the flush.
+The wolf lay on its side across the planks. The man lay a little way off, on his back, with one of his blades still in his hand and the other somewhere she could not see. There was a flask at his belt, half empty, still glowing. His eyes were open. The brightness had gone out of them, and what was left was only eyes, and young, younger than she had thought, under the flush.
 
 She had killed a person.
 
@@ -82,7 +82,7 @@ Who they had been, she did not know. Whether they had deserved it. Whether she h
 
 "I know," she said again, and it was the first time she had ever spoken over it. The Flame stopped.
 
-She knelt and closed his eyes, because that was a thing you did. Who had taught her that, she could not have said. Then she went on through the camp and out of the far gate and did not touch anything in it, and the smell of the smoke followed her a long way down the other side.
+She knelt and closed his eyes, because that was a thing you did. Somewhere, once, she had done it often. Then she went on through the camp and out of the far gate and did not touch anything in it, and the smell of the smoke followed her a long way down the other side.
 
 ---
 

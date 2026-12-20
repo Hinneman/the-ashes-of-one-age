@@ -88,7 +88,7 @@ Balthazar walked with her to the last house, and stopped there. His back would g
 
 "And you'll sit here?"
 
-"I have waited for this since five hundred and three. I can wait until the evening."
+"I have waited for this since five hundred and one. I can wait until the evening."
 
 It was a short walk through the trees to the bridge, though she had never had a reason to go that way. It had been magnificent. Gateways of black stone stood up out of the fog, one behind another, all the way across the valley. Between them, half of the road was gone. The broken stones were thrown outward on both sides. Somebody had done this on purpose.
 
@@ -186,7 +186,7 @@ That was no help at all. But Oswald and Balthazar were waiting at home.
 
 "Two more, and we would be five," she said. She counted it twice, because she liked it.
 
-Then she went to the edge, at a place where the railing stopped. The sun was low. One of the towers she had felt was really there, with an orange light in its crown. All round it the fog lay blue in the low ground, and further out it was red, as far as she could see. To the south, past the woods, stood a grey cliff. The garden wall at the foot of it was much too far away to see, but she knew that Balthazar was sitting there, looking north. The wind came up the side of the tower and pulled at the hide on her back.
+Then she went to the edge, at a place where the railing stopped. The sun was low. One of the towers she had felt was really there, with an orange light in its crown. All round it the low ground was blue with fog, and further out it was red, as far as she could see. To the south, past the woods, stood a grey cliff. The garden wall at the foot of it was much too far away to see, but she knew that Balthazar was sitting there, looking north. The wind came up the side of the tower and pulled at the hide on her back.
 
 The brown bird she had seen on the cliff had simply let go.
 
@@ -296,7 +296,7 @@ The woman in the vessel was laughing when the door opened, and by the time she h
 
 "Which do you like?"
 
-Nobody had asked her that. She found that she had no answer ready. "I don't know."
+That was a new question, and she had no answer ready. "I don't know."
 
 "Well," said Emily, "tell me when you do."
 
@@ -306,7 +306,7 @@ Outside, in the sun, she stood and looked at the empty country.
 
 "There are five of us, with you."
 
-Emily nodded. Her eyes went slowly along the line of the trees and back again, looking for someone. Then she wiped her face with her sleeve.
+Emily nodded. She looked slowly along the line of the trees and back again, looking for someone. Then she wiped her face with her sleeve.
 
 "Well, then," she said. "What have you all been eating?"
 
@@ -314,7 +314,7 @@ Emily nodded. Her eyes went slowly along the line of the trees and back again, l
 
 "And what do you do to it?"
 
-She thought about it. "Cook it."
+She considered the question. "Cook it."
 
 "Oh," said Emily Fray, with real pity, "you poor things."
 
@@ -336,7 +336,7 @@ The mortar was behind the door, as he had promised, and in the bottom of it, und
 
 ---
 
-It was the evening of the twenty-ninth day when she came up the last slope, and she could smell mushrooms roasting.
+It was the evening of the twenty-ninth day when she reached the village, and she could smell mushrooms roasting.
 
 The workshop had its roof now, and beds under it. Along the sunny side of the well someone had dug a strip of earth and planted it in rows, with a little stick at the head of each. Emily put a bowl into her hands before she had the pack off.
 
@@ -352,7 +352,7 @@ She had read that name in a tent. *Longkeep is in sight.* "Where is it?"
 
 "I never saw it. I was put to sleep on the road." Emily scraped the pot. "But it was going to be home. Everybody said so. Houses, and a well, and room for all of us."
 
-Balthazar had opened his mouth. He looked round at the roofless houses, and at Emily's face, and shut it again.
+Balthazar drew a breath to speak. He looked round at the roofless houses, and at Emily's face, and let it go.
 
 "If you go to the Reach," said Emily, "ask Raúl for my kettle, would you? And tell him hello."
 
@@ -422,7 +422,7 @@ He held the ring out to her.
 
 It went onto her finger, and the violet sank until it was only a thread in the metal. Her skinned knuckles had been stinging since the tower. She noticed, a little later, that they had stopped.
 
-He did not get up. He was looking north over the roofs, to where the fog lay shining in the low ground.
+He did not get up. He was looking north over the roofs, at the fog in the valley.
 
 "Oswald tells me you cut the root of that one."
 

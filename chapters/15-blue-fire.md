@@ -1,4 +1,4 @@
-# 15. Blue Fire (WIP)
+# 15. Blue Fire
 
 *Westcott, Midyear 503 D.A.*
 
@@ -6,7 +6,7 @@ Nobody in Westcott had eaten meat since the start of Midyear. Athalan had eaten 
 
 All spring she had lived in the Revelwood, hunting and waiting for word. The mud there kept every footprint she made, and she hated it. Then, a week ago, something had begun to scream at night in the hills where the mines were, far off, and the game had gone quiet, and then it had gone.
 
-Westcott stood on a wooded slope under grey cliffs: timber-framed houses with red tile roofs, a cobbled square, and a round stone well under a wooden winch. On one side the ground fell away, and down in the bottom of the valley the fog lay blue. Below the houses was a vegetable plot. Somebody had picked it down to the stalks.
+Westcott stood on a wooded slope under grey cliffs: timber-framed houses with red tile roofs, a cobbled square, and a round stone well under a wooden winch. On one side the ground fell away, and the bottom of the valley was full of blue fog. Below the houses was a vegetable plot. Somebody had picked it down to the stalks.
 
 The doors were shut. A face looked out at her from a window, and went away.
 
@@ -80,7 +80,7 @@ Athalan knew that. Every quartermaster she had ever served under had counted lik
 
 At noon Athalan went up onto the ridge.
 
-It was a shoulder of bare rock north of the village, above the next valley, where the fog lay. The valley ran north, toward the bridge, she thought. If the North still marched in that, sooner or later it would come this way.
+It was a shoulder of bare rock north of the village, above the next valley, where the fog was. The valley ran north, toward the bridge, she thought. If the North still marched in that, sooner or later it would come this way.
 
 The fog lay blue and bright from one side of the valley to the other. The broken top of a tower stood up out of it, and nearer, the low dark back of a mound of fungus. She lay flat with her ear to the rock, which carried the sound of boots a long way, and listened until the cold of the stone made her ear ache. There was no sound of anything.
 
@@ -90,7 +90,7 @@ There were no numbers this time. She wrote that he had been at the bridge, becau
 
 At the foot she wrote *Your sister, Athalan.*
 
-There was no bird to send it with. Talion's bluejay had flown home to his company in Yearwake, with the last letter she had sent. She laid the page flat inside the back cover of the book, beside the one to the Lord. Down in the valley nothing moved.
+There was no bird to send it with. Talion's bluejay had flown north to his company in Yearwake, with the last letter she had sent. So she tore the page out of the book and laid it flat on the rock where she had lain, facing the valley, with a stone on it against the wind. If he came out of the fog this way, he would come past here. Down in the valley nothing moved.
 
 ---
 
@@ -112,7 +112,7 @@ The crowd surged at it. The gap under the bars grew narrower, and then there was
 
 A woman knelt in front of the gate with her hands together, asking the Ancients to open it. From the roof Athalan could see her lips move. Nobody opened it.
 
-The outer gate went next. It was out of sight from her roof, but she heard it. There was no crash. There were chains, the long rattle of a winch turning, the sound she had woken to every morning of her first week here, when the gate went up for the carts. Halfway, the rattle stopped. Nobody had broken the gate. Somebody had opened it. The crowd heard it too. It broke and ran for the side streets, and the woman at the gate stayed on her knees. Then came a sound Athalan knew from parade grounds and muddy roads. Boots, a great many of them, in step.
+The outer gate went next. It was out of sight from her roof, but she heard it. There was no crash. There were chains, the long rattle of a winch turning, the sound she had woken to every morning of her first week here, when the gate went up for the carts. Halfway, the rattle stopped. Nobody had broken the gate. Somebody had opened it. The crowd heard it too. It broke and ran for the side streets, and the woman at the gate stayed on her knees. Then came a sound Athalan knew from parade grounds and muddy roads. Boots, hundreds of them, in step.
 
 They came up the road into the square like water through a broken dam. The street was full of steel from one row of houses to the other, and it kept coming, and none of them shouted. That was the worst of it. The North she had marched with had always shouted, going in. These men came on with no sound but their boots, and under the rims of their helmets their eyes were blue.
 
@@ -168,7 +168,7 @@ She never knew whether it had been him.
 
 She had sworn on her brother's honour, and she had let the Lord go for her brother's sake. Whether that made it better or worse, she did not know.
 
-In her book, inside the back cover, lay two letters that nobody would carry: one to a brother she could not find, and one to a man she had not shot.
+In her book, inside the back cover, lay a letter that nobody would carry, to a man she had not shot. The one to her brother lay under a stone above a valley of fog, where he had never come.
 
 The shot she had not taken she carried out of the city, while it burned blue behind her. Years later, she carried it into the vault.
 

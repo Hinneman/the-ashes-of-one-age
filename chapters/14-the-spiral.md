@@ -1,4 +1,4 @@
-# 14. The Spiral (WIP)
+# 14. The Spiral
 
 *Longkeep. Fifty-four days since waking.*
 
@@ -14,7 +14,7 @@ So Ada went. She passed Athalan at the last house. Athalan was sitting on the ga
 
 ---
 
-She had been counting since the edge of the fog, north-east of the village. It did not frighten her the way it once had. Halfway down the slope two blue points came up out of the fog toward her, and then the Fell that they belonged to. She killed them, and as each one burst into light, the cold in her chest gave back a breath, as it had in the wells of the Revelwood. Where they had come from there were tracks: bare footprints, a great many of them, all going the same way.
+She had been counting since the edge of the fog, north-east of the village. It did not frighten her the way it once had. Halfway down the slope two blue points came up out of the fog toward her, and then the Fell that they belonged to. She killed them, and as each one burst into light, the cold in her chest gave back a breath, as it had in the wells of the Revelwood. Where they had come from there were tracks: bare footprints, dozens of them, all going the same way.
 
 She followed them across the slope, between great lumps of fungus, to a crack in a wall of rock. There was a blue light inside.
 
@@ -34,7 +34,7 @@ The Flame did not like that. She could feel it, close and hot behind her ribs. B
 
 The cave turned left, and then right, and then left and down. In places the fungus had grown up into great domes, like nets of blue rope. She counted, as she always did, but it had never been like this before. Every turn took some breath away, and then there was something crouching in the blue ahead of her, and the axe went out, and some of it came back. Once there was nobody for a long way. The cold climbed up into her throat, and she began to run. It was not to get away from them. She was looking for one.
 
-She found it. The light went past her, and she stood there with her mouth open and breathed, and it was the best thing that she had ever tasted.
+She found it. The light went past her, and she stood there with her mouth open and breathed, and could have wept for how good it was.
 
 Nobody said anything about being glad.
 
@@ -114,9 +114,9 @@ Up on the battlements the shapes turned their heads. They were Fell, and they ca
 
 The Fell came at her along the wooden walkways at the foot of the wall, where the water under the planks glowed blue. The planks were narrow, so they came one at a time. The first one's blade came down, and the axe met it, and went on through the blade and into the Fell that held it, and did not even hum louder. Every burst of light gave her a breath back. When it was quiet, the walls above her were empty, and nothing floated over them any more.
 
-A ramp of old planks ran up the side of the tallest tower. At the top, beside a chest that somebody had never come back for, a page lay on the stones, in a careful hand. A surveyor had written it, long ago. He had never worked without knowing who the architect was, until he came here. The plans arrived in pieces, with no notes on them and no name. Many architects liked to be left alone, he wrote, and some did not want their name on a prison. But even a prison had a sick bay, and this place did not. Instead they had been sent a great many nurses, with orders to write down anything unusual. At the turn of the century, while the rest of the world was having a party, his men had turned the storeroom below into a ward. Then they had broken into a cave full of fog, and were told to go on. What were they building? What were they reaching for? He could not tell them.
+A ramp of old planks ran up the side of the tallest tower. At the top, beside a chest that somebody had never come back for, a page lay on the stones, in a careful hand. A surveyor had written it, long ago. He had never worked without knowing who the architect was, until he came here. The plans arrived in pieces, with no notes on them and no name. Many architects liked to be left alone, he wrote, and some did not want their name on a prison. But even a prison had a sick bay, and this place did not. Instead they had been sent nurses, far more of them than a prison could need, with orders to write down anything unusual. At the turn of the century, while the rest of the world was having a party, his men had turned the storeroom below into a ward. Then they had broken into a cave full of fog, and were told to go on. What were they building? What were they reaching for? He could not tell them.
 
-Ada read it twice. Plans that came one sheet at a time, and nobody's name on them. Balthazar had told her about those. The count went on while she read, and she made herself read faster.
+Plans that came one sheet at a time, and nobody's name on them. Balthazar had told her about those. The count went on while she read, and she made herself read faster.
 
 The ward was down the stone steps that the Fell had come up: a low room with wooden shelves, barrels, and a plank table with a stub of candle on it. Lumps of fungus had grown out of the wall in one corner. Someone sat against the shelves, long dead, and the bones had a faint blue shine. Two reports lay on the table, where the nurses had left them.
 
@@ -124,25 +124,23 @@ The first was a man called Tony Tongs. He had fallen down two flights of stairs 
 
 The second was Carter Flint. He had seen a brightness while he was carrying bricks, and it took hold of him, and he dropped the bricks over a railing onto two foremen. The doctor thought he might be lying. Then the brightness came back, while the doctor was there, and the fits began. The doctor had timed them. One minute. Then one, two, three, five, eight, thirteen.
 
-Ada added them up without meaning to. Each one was the two before it put together. She had never seen numbers grow by themselves before, and she did not like it.
+Ada added them up. Each one was the two before it put together. She had never seen numbers grow by themselves before, and she did not like it.
 
 They were numbered *A.051* and *A.053*. The one between them, *A.052*, was not there.
 
-She knew that number. Balthazar had told her about it: a paper tag round a man's wrist, in a doctor's bad writing. *Walker.* He had spent two hours tracing a spiral on a wall, Balthazar had said, with his back to the doctor.
+She knew that number. Balthazar had told her about it: a paper tag round a man's wrist, in a doctor's bad writing. *Walker.*
 
-The doctor would have sat at the table. So Walker had stood at the wall across from it. Ada turned to look at that wall, and most of it was gone. Its stones lay broken on the floor, and behind them was a cave, with blue light coming out of it.
-
-What was left of the wall was bare: damp stone and a little moss. She put her hand flat on it, where his hand might have been. The stone was cold. Then her finger began to move, and she took her hand away.
+Across from the table, most of the wall was gone. Its stones lay broken on the floor, and behind them was a cave, with blue light coming out of it.
 
 Inside the cave, old timbers held up the roof, the kind that miners use. This was the dig, then: the cave full of fog that the surveyor's men had broken into, and been told to go on.
 
 A little way in, on the floor of the cave, lay the missing report.
 
-The doctor's writing was as bad as Balthazar had said. Occupation, construction worker, the doctor supposed. History, unknown; the patient would not say. He did not answer questions. His eyes were wide and did not blink, and they were a bright, wrong blue. *Have I seen this colour before?* the doctor had written, and then that he was too tired to tell. Under that, added later, was a note that Walker was gone. The doctor had gone to fetch a nurse, and when they came back the patient had disappeared, though the doctor was sure that he had locked the door.
+The doctor's writing was as bad as Balthazar had said. Occupation, construction worker, the doctor supposed. History, unknown; the patient would not say. He did not answer questions. His eyes were wide and did not blink, and they were a bright, wrong blue. *Have I seen this colour before?* the doctor had written, and then that he was too tired to tell. For two hours the patient had stood at the wall across from the table, with his back to the doctor, tracing a spiral on the stone with one finger. Under that, added later, was a note that Walker was gone. The doctor had gone to fetch a nurse, and when they came back the patient had disappeared, though the doctor was sure that he had locked the door.
 
-Ada looked back at the broken wall, and then at the door.
+Ada went back to the broken wall. What was left of it was bare: damp stone and a little moss. She put her hand flat on it, where his hand might have been. The stone was cold. Then her finger began to move, and she took her hand away.
 
-Behind her, in the ward, something scraped on stone. More of them had heard the fight.
+Behind her, on the steps, something scraped on stone. More of them had heard the fight.
 
 She met them among the shelves, with the dead man watching. It was close and quick, and the candle stub went rolling off the table, and when it was over she had breath enough to go on.
 
@@ -172,7 +170,7 @@ After that there was nothing. There was no sign of where he had gone. There was 
 
 She sat down on it, beside the stake.
 
-The hollow was very still. Out of the mound, after a time, came a sound so low that at first she took it for her own blood. It was voices, a great many of them, all speaking at once and so softly that they made one sound. They did not say *Flameborn*. They did not say *we*, and mean *do this*. They did not tell her anything to do at all.
+The hollow was very still. Out of the mound, after a time, came a sound so low that at first she took it for her own blood. It was voices, more than she could have counted, all speaking at once and so softly that they made one sound. They did not say *Flameborn*. They did not say *we*, and mean *do this*. They did not tell her anything to do at all.
 
 *Rest,* they said. *Here everything is whole. Here all is one.*
 

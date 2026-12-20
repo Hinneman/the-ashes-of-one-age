@@ -6,9 +6,9 @@ Ada had come for a kettle.
 
 Emily had asked for it by the fire. Now she lay on her stomach at the top of the cliffs and looked down at the capital.
 
-It filled a bowl in the land, with cliffs and woods all round it. Timber-framed houses with red tile roofs crowded down the slope, too many to count, and towers stood up among them, most of them broken off. On a high rock at one edge rose the castle, a tall dark keep. Blue fog lay over half the city.
+It filled a bowl in the land, with cliffs and woods all round it. Timber-framed houses with red tile roofs crowded down the slope, too many to count, and towers stood up among them, most of them broken off. On a high rock at one edge rose the castle, a tall dark keep. Blue fog covered half the city.
 
-Where the harbour should have been, there was no water. There was lava, a whole field of it, glowing like coals seen through a grate, under a red and pink fog. Fingers of black rock stood up out of it.
+Where the harbour should have been, there was no water. There was lava, a whole field of it, glowing like the coals in Oswald's forge, under a red and pink fog. Fingers of black rock stood up out of it.
 
 Oswald had grown up down there. When she told him where she was going, he talked about the harbour for longer than she had ever heard him talk about anything. He told her about the ships, the fish market, the quay where he sat as a boy. At night there had been lights under the water. People said they were lucky.
 
@@ -56,7 +56,7 @@ Ada went to the railing at the edge of the terrace and looked out over the roofs
 
 ---
 
-She went down into the lower town in the afternoon, the poorest part, where the houses leaned on one another. The fog lay thick in its lanes, and the count ran.
+She went down into the lower town in the afternoon, the poorest part, where the houses leaned on one another. Its lanes were thick with fog, and the count ran.
 
 Halfway down a lane, the heat in her chest went still.
 
@@ -168,7 +168,7 @@ The blue light went out of every crack in its hide at once. The glow was gone.
 
 Only deep in its chest three lights still burned, small and hard and cold. She knelt and cut them out, one after another. Each was a ball of blue light the size of a heart, as heavy as a stone. The heat in her drew back from them, as it had from the first one, but it did not tell her to leave them.
 
-Then the body began to come apart. It went slowly, as the big ones did, into blue light that thinned and drifted away over the yard. When it was gone, something small lay on the paving where the jaws had been.
+Then the body began to come apart. It went slowly, as the big ones did, into blue light that rose over the yard and faded. When it was gone, something small lay on the paving where the jaws had been.
 
 It was a ring, plain and sturdy, with three small stones set in it. Inside the band were the words *To Cyrus, my most loyal Commander and friend.*
 
@@ -178,7 +178,7 @@ There had been no water in the harbour, and no lights in it. She would tell Oswa
 
 ---
 
-It was dark when she came up the last slope to Longkeep, with the cores in her pack pulling at her shoulders, and the kettle on top of them.
+It was dark when she came home to Longkeep, with the cores in her pack pulling at her shoulders, and the kettle on top of them.
 
 The village had changed again while she was away. Smoke was going up from Oswald's smelter. Inside Cade's little fence there were five green leaves now, not one. Emily was at the cookfire. Ada took the kettle out of the pack and held it out.
 
@@ -212,7 +212,7 @@ When he could speak, he looked up at them all. He was nothing like his letters, 
 
 "Then you've handled it," said Ramone, "which is more than the king ever did."
 
-Oswald looked at him for a long moment, and then something under his moustache moved that might have been a smile.
+Oswald studied him, and then something under his moustache moved that might have been a smile.
 
 Ada gave Ramone his letter, the last one, from his knee in the cellar. He read it, and folded it, and did not say anything for a while.
 

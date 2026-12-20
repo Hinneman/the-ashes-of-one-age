@@ -9,6 +9,16 @@ Everything the sources don't settle that is still open, one section per chapter.
 
 ## Coming chapters
 
+### Ch. 7–17: the gear plan (bible §11, "Gear and growth plan")
+
+Needed before the paragraphs marked "add" are written into the drafted chapters, and before Ch. 17.
+
+- [ ] **Q106.** Oswald's early enhancing (Ch. 7): what does enhancing a weapon at the Blacksmith look like, and how early in the game is it open? What does salvaging give (runes: what do they look like)?
+- [ ] **Q107.** 📷 Emily's early food (Ch. 11): which dishes can she make before the cooking station, and what do they do (health, stamina, both)? What does the food look like?
+- [ ] **Q108.** 📷 Cade's improved glider (Ch. 12): how early can it be made, from what, and how does it look and fly next to the first one?
+- [ ] **Q109.** 📷 Athalan's hand spindle and the armour it gives (Ch. 12, 16): where in the Revelwood is the abandoned hunter's camp (is it the hunter's cabin of Ch. 12?), what does the spindle look like, and which armour set does the Hunter make with it? Its looks.
+- [ ] **Q110.** 📷 The first smelter pieces (Ch. 17): which weapons and armour does Oswald make once the smelter stands (copper, bronze)? Their looks.
+
 ### Ch. 18: Soot
 
 - [ ] **Q84b.** Fanning Ranch: the room where Rochelle's bedding and *My Backup Plan* lie (`18-soot/Nomad Highlands - Fanning Ranch/…185756`, `…204436`, `…204448`): which building is it in? Inside the long barn, in the shed before it fell, or another one? Her note says she moved her bedding into the shed, but the shed in the game is the heap of rubble.

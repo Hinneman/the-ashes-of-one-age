@@ -34,7 +34,7 @@ She did not have to ask where. West, past the last house and the end of the lane
 
 "Is that all? One spark?"
 
-*Resin. The pale mushrooms of the woods. Bones. The liquor of the fog. Fur.* It said them like the parts of a prayer. *And a spark.*
+*Resin. The brown mushrooms of the woods. Bones. The liquor of the fog. Fur.* It said them like the parts of a prayer. *And a spark.*
 
 "Who are you talking to?" Oswald called. He had stopped with a stick in his hand.
 
@@ -64,11 +64,11 @@ West again, then, along the foot of the cliffs. It was quicker the second time. 
 
 She came into the clearing in the wood in the middle of the afternoon.
 
-The stone stood where it had stood, and its face was blank. No signs. Nothing glowed. At its foot the cairn was as she had left it, one stone fallen from the top where some animal had been at it, and she put the stone back, and stood for a moment with her hand flat on the pile.
+The stone stood where it had stood, and its face was blank. No signs. Nothing glowed. At its foot the cairn was as she had left it, one stone fallen from the top where some animal had been at it, and she put the stone back, and stood there with her hand on the pile.
 
 "I'm going to see where they lived," she told it. "The ones who wrote it."
 
-The cairn said nothing. Neither did the Flame. But the heat in her chest had gone quiet and careful, as it had the first time she stood here, and she understood, without being told, that it did not like her talking to the dead man about its kin. She took her hand away without apologising. That was new, and she noticed it, and walked on.
+The cairn said nothing. Neither did the Flame. But the heat in her chest had gone quiet and careful, as it had the first time she stood here, and she understood that it did not like her talking to the dead man about its kin. She took her hand away without apologising. That was new, and she noticed it, and walked on.
 
 Beyond the wood the land closed in again. A cleft opened in the cliffs, narrow, the track running up the floor of it between walls of grey rock hung with green, so high on either side that the sky was a strip. Up at the top of the cleft the evening sun lay gold along the rock; down at the bottom it was already dusk. The warm point was ahead of her now, close, near enough to feel, like a hearth across a room with your eyes shut. She did not stop. The dark was coming, and the Fell came out with the dark, and the warmth ahead was nearer than any roof behind her.
 
@@ -86,7 +86,7 @@ Light. Red, and curved like a claw, three strokes of it slashing across the spac
 
 Not hurt. Gone. From the elbow down there was nothing, no hand, no fingers, only a buzzing like a hive and the smell of the air before a storm, and every hair on her arm standing straight up. The second one was already coming down off the ledge behind the first.
 
-Her right hand had the axe out. She had not told it to.
+Her right hand already had the axe out.
 
 The first one came at her low, wings beating, and she stepped to meet it, and the axe went up and across. It was a small axe, after the felling axe, and it was quick, much quicker than she was used to, and it took the bat in the wing as it turned and threw it down into the grass. Red light slashed out from the second and missed her, and the strokes of it struck the bronze column at the corner and ran crackling round the bands of it like water round a wheel, and went out. She was under it by then. One blow, and the bat came down.
 
@@ -176,11 +176,11 @@ Outside, the night had come down. She pulled the bronze doors shut.
 
 Before she slept she went to the book on the steps. It was not a book of the Ancients. It was a letter, in a person's hand, and short. A man called Salim was asking a woman called Helên to stop crying and come and sit by him, and watch the sun go down over the valley as they had before, while they still had the time, before the Shroud took it. He called her his daffodil. He signed it *Yours forever*.
 
-She read it twice, and left it where it lay. It was not hers. Somewhere near, then, there was a valley where two people had sat and watched the sun go down, and she did not know if either of them had seen another.
+She left it where it lay. It was not hers. Somewhere near, then, there was a valley where two people had sat and watched the sun go down, and she did not know if either of them had seen another.
 
 She lay down on the lowest step, in the dip that other people's feet had worn, with the pack against her chest and the new axe beside her. The lamps burned on their chains all night. Nothing came.
 
-In the morning she went out through the bronze doors into the daylight, past the two grey shapes in the grass, and did not look back.
+In the morning she went out through the bronze doors into the daylight, past the two grey shapes in the grass.
 
 ---
 
@@ -190,7 +190,7 @@ The last thing was the liquor of the fog.
 
 She found the edge of the blue in the late afternoon, below the cliffs, where the land fell away into a long valley and the Shroud lay in the bottom of it like milk in a dish. Where it met the grass, things grew that did not grow anywhere else: great round balls of dark grey fungus, each one bigger than a barrel, crowded together in clumps, on a floor of pale threads and the low blue growth. She went in among them a few steps. The count started behind her breastbone, cold and familiar. She cut into the nearest ball with the edge of the new axe, and it was soft as rotten wood under the skin, and what came out of it was thick and wet and smelled of copper and cellars. She put it in the pack with the rest, and was reaching for the next ball when she heard it.
 
-It was far off, down in the valley, in the blue, where the fog lay deepest. A scrape, like a blade drawn along stone, and then no more.
+It was far off, down in the valley, deep in the blue. A scrape, like a blade drawn along stone, and then no more.
 
 The light was going. She had not noticed; it went fast in the fog, faster than outside it. The dead trees had gone from grey to black against the sky, and down among them, low, something glowed. Two small points. Blue.
 
@@ -218,7 +218,7 @@ She had not known it showed. The left hand still tingled at the fingertips, fain
 
 He waited for the rest. When there was no rest, he took a long breath through his nose and let it out again. "Eat something," he said.
 
-She ate. Then she took the pack across the square to the altar, and he came with her, without being asked, and stood a little behind her with his arms folded, which he had not done with the core.
+She ate. Then she took the pack across the square to the altar, and he came too, and stood a little behind her with his arms folded, which he had not done with the core.
 
 The bones and the fur and the mushrooms and the resin and the liquor of the fog she laid on the stones, because the Flame asked her to, and they went as the core had gone: not burning, only going. Last of all she reached into the pack and took out the Spark.
 
@@ -250,7 +250,7 @@ Oswald unfolded his arms. He looked at the altar, and at her, and at the place i
 
 "Yes."
 
-He considered the altar for a long moment. Then, slowly, he unfolded one hand and held it out toward the fire, as he had once before, palm down, close.
+He considered the altar. Then, slowly, he unfolded one hand and held it out toward the fire, as he had once before, palm down, close.
 
 "Hm," he said at last. "Still doesn't burn."
 
@@ -266,7 +266,7 @@ Behind her, the hammer did not start. Oswald was sitting by the pot, not eating,
 
 ---
 
-Later, lying on her back under the lean-to with the altar's new pink glow coming in at the open side, she turned her head and looked north-east, past the hills where the well lay, to where the land went down into the dark and the fog lay thickest. She had looked at it every night she had slept here, and every night it had been red, where the valley's fog was blue, and the Flame had told her what red meant. In the blue there was a time, and the count kept it. In the red there was no time at all.
+Later, lying on her back under the lean-to with the altar's new pink glow coming in at the open side, she turned her head and looked north-east, past the hills where the well lay, to where the land went down into the dark and the fog was thickest. She had looked at it every night she had slept here, and every night it had been red, where the valley's fog was blue, and the Flame had told her what red meant. In the blue there was a time, and the count kept it. In the red there was no time at all.
 
 It was still there. But tonight it was blue.
 

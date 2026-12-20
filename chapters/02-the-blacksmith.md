@@ -38,7 +38,7 @@ Each time round, the circle was a little smaller. Each time she turned to keep t
 
 Then there was no road behind her at all. Her heel came down in cold.
 
-One more step back, and another, and the blue closed around her. Some part of her had hoped it would be a wall to them. It was not. The lead wolf came on into the blue after her without a pause, and the other two came with it.
+One more step back, and another, and the blue closed around her. If she had hoped it would be a wall to them, it was not. The lead wolf came on into the blue after her without a pause, and the other two came with it.
 
 Her back met a dead tree. Her hand found a branch hanging off it, grey and dry and as long as her arm, and tore it free. It was lighter than it should have been, and harder, more like horn than wood. When the lead wolf came in low for her legs she brought the branch round two-handed and felt it land, and the wolf yelped and rolled and came up shaking its head. Another she caught across the muzzle. Then the three of them stood off a few lengths away in the blue, panting, and looked at her, and at the branch, and at one another, and decided she was more trouble than she was worth. They went back the way they had come, and the fog took them.
 
@@ -68,7 +68,7 @@ The cold had moved. It had crept round the heat and wrapped it. Breathing took t
 
 Ahead, among the dead trees and the wrecked carts, people were crouching.
 
-Five, six of them, spaced out between the trunks. For a heartbeat her chest lifted, as it would lift at any human shape in an empty land, and then the heartbeat passed. They had been people. Their skin had gone dark and ridged, blue-grey, grown through and over with fungus, as if they had crouched there so long the rot had taken them for wood. They were thin past starving, all knuckle and spine, and their arms were too long. Rust-eaten blades lay in the dirt beside their hands. In each face, where the eyes had been, burned two small points of blue, steady and cold.
+Five, six of them, spaced out between the trunks. Her chest lifted, as it would lift at any human shape in an empty land, and then fell again. They had been people. Their skin had gone dark and ridged, blue-grey, grown through and over with fungus, as if they had crouched there so long the rot had taken them for wood. They were thin past starving, all knuckle and spine, and their arms were too long. Rust-eaten blades lay in the dirt beside their hands. In each face, where the eyes had been, burned two small points of blue, steady and cold.
 
 Some of them still wore scraps of what they had worn: a strap, a buckle, on one a high stiff collar gone black with rot. The collar was northern. She could not say how she knew it, but the body was sure of it, and went cold under the jacket, a cold that had nothing to do with the Shroud. Old cold. Something to do with a gate, and a long wait, and a smell of smoke. It was gone before it could be caught.
 
@@ -78,7 +78,7 @@ Then, behind her, the last lantern she had passed swung on its post in some brea
 
 The nearest of them turned its head.
 
-It turned slowly, the whole head at once. The two points of blue found the line of lanterns burning along the road, warm and orange, one after another, a trail anyone could follow, and followed it, lantern by lantern, toward where she stood. Then the other heads turned. The nearest put one long hand flat on the ground and began, without any hurry, to get up.
+It turned slowly, the whole head at once. The two points of blue found the line of lanterns burning along the road, warm and orange, one after another, a trail anyone could follow, and followed it, lantern by lantern, toward where she stood. Then the other heads turned. The nearest put one long hand to the ground and began, without any hurry, to get up.
 
 The lights she could not help lighting had been telling them where she was all along.
 
@@ -150,7 +150,7 @@ The last paper was dated a year later: *508 D.A.* The vessel was finished, the w
 
 At the bottom, on its own line: *May the ashes of one age sustain the seeds of the next.*
 
-She read that one twice too, and looked up the steps at the shut door.
+She looked up from it, up the steps, at the shut door.
 
 *Lay thy hand upon him,* said the Flame.
 
@@ -250,7 +250,7 @@ When they came up the last slope at dusk the next day and he saw the village und
 
 "Well, I'm not working in the open," he said. She showed him the ivy cottage, and he stood in its doorway and looked up at the sky where its roof should have been. "Walls," he said. "Good. I won't forge a blade in the rain, though, and I won't sleep in it either. Find me a roof, kid. A roof first. Then we'll talk about swords."
 
-That night she took the first watch, in the cottage doorway, with the grey branch across her knees. Down in the valley below the village the blue lay faintly shining. Once, late, something in it stood up and looked at the glow of the square, and after a while sat down again.
+That night she took the first watch, in the cottage doorway, with the grey branch across her knees. Down in the valley below the village the blue shone faintly. Once, late, something in it stood up and looked at the glow of the square, and after a while sat down again.
 
 ---
 

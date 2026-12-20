@@ -24,11 +24,11 @@ The letters were square and plain, and whoever made them had pressed too hard. T
 
 "Not behind it," she said. "Under the window."
 
-Nobody had asked her.
+Her own voice surprised her.
 
-She knelt on the cot's frame and put her hand flat on the wall below the sill. The third stone from the left was loose. It had always been loose. She worked it out with her fingertips, and reached into the hole behind it, up to the elbow, and brought out a bundle of grey cloth.
+She knelt on the cot's frame and felt along the wall below the sill. The third stone from the left was loose. It had always been loose. She worked it out with her fingertips, and reached into the hole behind it, up to the elbow, and brought out a bundle of grey cloth.
 
-The knot was a double one, pulled tight to the left. Her fingers had it open before she could look at it properly. In the cloth lay two cobs of corn, dried as hard as wood, and a twist of salt.
+The knot was a double one, pulled tight to the left. It gave to her fingers at the first pull. In the cloth lay two cobs of corn, dried as hard as wood, and a twist of salt.
 
 Two. She counted them again. It was not much, for somebody who was hungry. Somebody had gone to bed hungry and had not eaten them, because tomorrow might be worse.
 
@@ -84,7 +84,7 @@ It was Emily who moved. She came round the fire with the ladle still in her hand
 
 "And do you like it?" she said. "That one?"
 
-Ada thought about it. It was short. It would be easy to shout in a wind. It had been hers all her life, or for a quarter of an hour, or both.
+Ada tried it over in her head. It was short. It would be easy to shout in a wind. It had been hers all her life, or for a quarter of an hour, or both.
 
 "Yes," she said.
 
@@ -94,7 +94,7 @@ Ada thought about it. It was short. It would be easy to shout in a wind. It had 
 
 "I know."
 
-Athalan had got up and was reading the list where Ada held it. Her eyes went to the shape at the top, and down the margin, from cross to cross. Then she looked up at the cliff, to where the vault was, and back down at Ada. Whatever she had counted, she kept it to herself.
+Athalan had got up and was reading the list where Ada held it. She looked at the shape at the top, and then down the margin, from cross to cross. Then she looked up at the cliff, to where the vault was, and back down at Ada. Whatever she had counted, she kept it to herself.
 
 "Elder Guard," was all she said. "I told you. You stand like one."
 
