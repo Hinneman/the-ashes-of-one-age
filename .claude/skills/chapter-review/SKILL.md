@@ -101,6 +101,11 @@ lore words and names are always fine and are never reported as rare, even if
 the script lists them; suggest adding any it lists to `lore_words.txt` in the skill folder.
 The rule is about ordinary English words.
 
+Then run `python -X utf8 .claude/skills/varied-wording/repeats.py --chapter <chapter>`
+for wording this chapter shares with the rest of the book (rules in
+`.claude/skills/varied-wording/SKILL.md`). Report every OVER and every real SPENT,
+and the phrases a reader would hear as a refrain; leave out ordinary English.
+
 Check by hand what the script cannot:
 
 - The wry tag and the "different question" gag: semantic, not a fixed phrase.

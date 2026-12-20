@@ -1,0 +1,28 @@
+#!/bin/sh
+# Blocks a commit when a staged chapter has a tic family over its per-chapter limit
+# (rules: .claude/skills/varied-wording/SKILL.md). Spent wordings are only warnings.
+# Enabled by: git config core.hooksPath .githooks
+# Checks the chapter files as they are in the working tree.
+
+chapters=$(git diff --cached --name-only --diff-filter=ACMR -- 'chapters/*.md' | grep -v 'chapters/README.md')
+[ -z "$chapters" ] && exit 0
+
+if command -v python >/dev/null 2>&1; then py=python
+elif command -v python3 >/dev/null 2>&1; then py=python3
+else
+  echo "pre-commit: python not found; repetition check skipped" >&2
+  exit 0
+fi
+
+status=0
+for f in $chapters; do
+  [ -f "$f" ] || continue
+  "$py" -X utf8 .claude/skills/varied-wording/repeats.py --chapter "$f" --gate || status=1
+done
+
+if [ $status -ne 0 ]; then
+  echo "" >&2
+  echo "pre-commit: repeated wording over the limit (see BLOCK lines above)." >&2
+  echo "Fix the chapter, or add a deliberate exception to .claude/skills/varied-wording/exceptions.txt." >&2
+fi
+exit $status

@@ -1,0 +1,25 @@
+# Tic families: name | per-chapter limit | regex
+# A family is a habit, whatever the wording. The script checks two things:
+#   - each chapter uses the family at most <limit> times;
+#   - each exact wording appears in at most two chapters of the whole book.
+# The regexes are wide on purpose: they find candidates, and some hits are not the habit
+# (another character, an ordinary use). Add a family when a new habit shows up.
+body knowing before she does | 2 | could not have said|did(n't| not) know (why|how she knew)|without being (told|asked)|\bunasked\b|before she (did|thought|knew)|had not told (it|them) to|nobody had asked her|without (her )?(deciding|meaning|knowing)|some part of her|who had taught her|the hands knew|(hands|feet|legs|fingers) (knew|had already)
+fog lies | 1 | \b(fog|blue|shroud|mist|haze) lay\b
+the low ground | 2 | \bthe low ground\b
+eyes went | 1 | \b(her|his) eyes went\b
+hand or palm flat on | 1 | \b(hand|palm) flat\b
+thought about it (pause before answering) | 1 | \bthought about (it|that)[.,:]
+opened his/her mouth | 1 | \bopened (his|her) mouth\b
+for a long moment/time | 2 | \bfor a long (moment|time)\b
+a great many | 2 | \ba great many\b
+the same blue as | 1 | \bthe same blue as\b
+light thinned and drifted | 1 | \bthinned,? and drifted\b
+came up the last slope | 1 | \bcame up the last slope\b
+read it twice | 1 | \bread (it|that|that one) twice\b
+the best thing she had ever | 1 | \bthe best thing (she|that she) had ever\b
+hands shaking after a fight | 1 | \bhands (were shaking|start(ed)? to shake|to stop shaking)\b
+no other word for it | 1 | \bno other word\b
+did not look back | 1 | \b(did not|didn't) look back\b
+somebody ought to | 1 | \bsomebody ought to\b
+coals seen through a grate | 1 | \bcoals seen through a grate\b

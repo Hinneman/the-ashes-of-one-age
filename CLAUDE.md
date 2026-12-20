@@ -16,6 +16,7 @@ An unofficial fan-fiction novel based on the game Enshrouded (Keen Games), writt
 | Game text: quests, lore notes, dialogue, item descriptions | `reference/` (git-ignored, local only; [reference/README.md](reference/README.md) lists the files; search them, don't read them whole) |
 | The novel | `chapters/`, one file per chapter |
 | Chapter review skill, its counting script and lore-word list | [.claude/skills/chapter-review/](.claude/skills/chapter-review/) |
+| Repeated wording across chapters: rules, script, tic families, deliberate callbacks | [.claude/skills/varied-wording/](.claude/skills/varied-wording/) (use when drafting or revising prose) |
 
 ## Working rules
 

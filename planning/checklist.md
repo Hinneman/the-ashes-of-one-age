@@ -46,6 +46,7 @@ The default is momentum. A quieter chapter is a deliberate breath, used when the
 - [ ] The Flame: archaic, but short and plain in danger.
 - [ ] Watched phrases are within limits (below).
 - [ ] No character's stock phrase is used more than twice in the whole book, and a second use means something the first didn't. A character is recognised by a steady attitude, said differently each time, or by a look or an action instead of words. Spent lines are listed under the character in the bible (§6). The same goes for the narration's refrains (Oswald's hammer, for one): a beat that sets a rhythm in one scene goes flat when every scene has it.
+- [ ] No narration wording is in more than two chapters of the book, except the deliberate callbacks, and no tic family is over its per-chapter limit (the body knowing before she does, how the fog lies, eyes and hands, a pause before she answers, how a Fell dies). Run the varied-wording skill's script ([.claude/skills/varied-wording/](../.claude/skills/varied-wording/)); a replacement must not become the next tic.
 
 ### Clear English
 
