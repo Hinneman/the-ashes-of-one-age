@@ -10,7 +10,7 @@ Present-day chapters follow her. Between them, past chapters follow the people w
 
 ## Status
 
-Planning is done; drafting has begun. Chapters 1 to 8 are written and have been revised against the game; chapter 5 is the first Elixir Well, chapter 6 the first Flame Sanctum, chapter 7 the second obelisk, and chapter 8 the first chapter in the past (Jezmina at the ball, 492). Chapter 9, the Ancient Spire and three more sleepers, has been drafted and revised against the game. Chapter 10, Balthazar and the coming of the Shroud (498 to 501), has been drafted and revised twice. Chapter 11, in which she learns her name, has been drafted and revised after two reviews. The first page of Balthazar's notes closes Part One. Chapter 12, the first in the Revelwood, is a first draft, and so are chapter 13 (Athalan's desertion, 502 to 503) chapter 14 (the first gem, and the edge of the deadly Shroud below the Maelstrom) and chapter 15 (Athalan at Westcott and at the siege of the capital, 503). The novel reads like playing an RPG without the interface: the Flameborn levels like a melee character, felt in her body, never shown as numbers.
+Planning is done; drafting has begun. Chapters 1 to 8 are written and have been revised against the game; chapter 5 is the first Elixir Well, chapter 6 the first Flame Sanctum, chapter 7 the second obelisk, and chapter 8 the first chapter in the past (Jezmina at the ball, 492). Chapter 9, the Ancient Spire and three more sleepers, has been drafted and revised against the game. Chapter 10, Balthazar and the coming of the Shroud (498 to 501), has been drafted and revised twice. Chapter 11, in which she learns her name, has been drafted and revised after two reviews. The first page of Balthazar's notes closes Part One. Chapter 12, the first in the Revelwood, is a first draft, and so are chapter 13 (Athalan's desertion, 502 to 503), chapter 14 (the first gem, and the edge of the deadly Shroud below the Maelstrom), chapter 15 (Athalan at Westcott and at the siege of the capital, 503) and chapter 16 (the ruined capital today: Emily's kettle, the first of the dead brought back, and the Fell Wispwyvern). The novel reads like playing an RPG without the interface: the Flameborn levels like a melee character, felt in her body, never shown as numbers.
 
 ## The experiment
 
@@ -34,6 +34,7 @@ After numerous iterations (check the git history), I found the chapters to work 
 | [planning/bible.md](planning/bible.md) | Story bible: world rules, timeline, places, cast, motifs, style sheet. |
 | [planning/outline.md](planning/outline.md) | Chapter-by-chapter outline with datelines and beats. |
 | [planning/game-checks.md](planning/game-checks.md) | Open questions to check in the game, by chapter. |
+| [planning/game-checks-answered.md](planning/game-checks-answered.md) | The answered ones, with their answers. |
 | [planning/style-sample.md](planning/style-sample.md) | The scene that set the voice, with review notes. |
 | [planning/checklist.md](planning/checklist.md) | One-page drafting checklist, condensed from the bible. |
 | [source/chronicle-of-embervale.md](source/chronicle-of-embervale.md) | *Chronicle of Embervale*, a retelling of the game's lore that the novel draws on. |

@@ -22,5 +22,5 @@ A novel set in Embervale. A woman with no memory wakes in a Cinder Vault with an
 13. [Munchkin](13-munchkin.md) (WIP)
 14. [The Spiral](14-the-spiral.md) (WIP)
 15. [Blue Fire](15-blue-fire.md) (WIP)
-
+16. [The Pike](16-the-pike.md) (WIP)
 *The novel is being written; more chapters will follow.*

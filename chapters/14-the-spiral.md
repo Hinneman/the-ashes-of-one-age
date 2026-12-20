@@ -94,11 +94,11 @@ It was the book he kept about her. Her breath in the fog, by his sand-glass. The
 
 "Do they hurt?"
 
-"No. That is what I do not like about them." He shut the book. "Go and look, if you must. Look at it the way I never could. But Ada. Whatever you find at the bottom of those stairs, don't go into it."
+"No. That is what I do not like about them." He shut the book. "Go and look, if you must. Look at it the way I never could. But Ada. Whatever you find at the end of it, don't go into it."
 
-"What stairs?"
+"The end of what?"
 
-"He drew them for me in his soup," said Balthazar. "Round and round."
+"He drew it for me in his soup," said Balthazar. "Round and round."
 
 ---
 
@@ -106,17 +106,19 @@ It was the book he kept about her. Her breath in the fog, by his sand-glass. The
 
 "By the water" was all that anybody knew, and it took her three days to find it. Each night she found a roof and a door that shut, and slept behind it. The cut on her thumb had closed by the first morning, as her cuts always did.
 
-On the fourth morning she saw it from a ridge: a stone fortress at the edge of the water, down in the fog, its walls broken and its great arch fallen in the middle. Things moved on the battlements. She went down into the blue, and the count began.
+On the fourth morning she saw it from a ridge: a stone fortress at the edge of the water, down in the fog, with its walls broken. Blue light showed here and there among the stones. Things moved on the battlements. She went down into the blue, and the count began.
 
-Lanterns woke along the old walls as she came near, one after another, a spark leaving her chest for each. They showed her the way in. They would show it to anybody who was watching, too. Up on the battlements the shapes turned their heads. They were Fell, and they came down the steps to meet her, onto the wooden walkways that ran along the foot of the wall. The water under the planks glowed blue.
+The gate stood on a rise of rock. It was a great square of stone, and something had broken a ragged round hole through the middle of it. A lantern hung on each side. They woke as she came near, and more woke along the old walls beyond, one after another, a spark leaving her chest for each. They showed her the way in. They would show it to anybody who was watching, too.
 
-The first one's blade came down, and the axe met it, and went on through the blade and into the Fell that held it, and did not even hum louder. The rest came one at a time, because the planks were narrow, and she met each of them there. Every burst of light gave her a breath back. When it was quiet, the walls above her were empty.
+Up on the battlements the shapes turned their heads. They were Fell, and they came down the stairs from the walls to meet her, and more came up the stone steps from somewhere below. Over the wall floated a dark thing with a ring of blue fire for an eye. A beam of blue light came out of it and struck the stones where she had just been standing. After that she kept a wall between herself and it.
 
-Inside the gate a table stood under what was left of a roof, and on it lay a page in a careful hand. A surveyor had written it, long ago. He had never worked without knowing who the architect was, until he came here. The plans arrived in pieces, with no notes on them and no name. Many architects liked to be left alone, he wrote, and some did not want their name on a prison. But even a prison had a sick bay, and this place did not. Instead they had been sent a great many nurses, with orders to write down anything unusual. At the turn of the century, while the rest of the world was having a party, his men had turned the storeroom below into a ward. Then they had broken into a cave full of fog, and were told to go on. What were they building? What were they reaching for? He could not tell them.
+The Fell came at her along the wooden walkways at the foot of the wall, where the water under the planks glowed blue. The planks were narrow, so they came one at a time. The first one's blade came down, and the axe met it, and went on through the blade and into the Fell that held it, and did not even hum louder. Every burst of light gave her a breath back. When it was quiet, the walls above her were empty, and nothing floated over them any more.
+
+A ramp of old planks ran up the side of the tallest tower. At the top, beside a chest that somebody had never come back for, a page lay on the stones, in a careful hand. A surveyor had written it, long ago. He had never worked without knowing who the architect was, until he came here. The plans arrived in pieces, with no notes on them and no name. Many architects liked to be left alone, he wrote, and some did not want their name on a prison. But even a prison had a sick bay, and this place did not. Instead they had been sent a great many nurses, with orders to write down anything unusual. At the turn of the century, while the rest of the world was having a party, his men had turned the storeroom below into a ward. Then they had broken into a cave full of fog, and were told to go on. What were they building? What were they reaching for? He could not tell them.
 
 Ada read it twice. Plans that came one sheet at a time, and nobody's name on them. Balthazar had told her about those. The count went on while she read, and she made herself read faster.
 
-The ward was down a short flight of steps: a low room with wooden shelves, barrels, and a plank table with a stub of candle on it. Lumps of fungus had grown out of the wall in one corner. Someone sat against the shelves, long dead, and the bones had a faint blue shine. The reports lay on the table, where the nurses had left them.
+The ward was down the stone steps that the Fell had come up: a low room with wooden shelves, barrels, and a plank table with a stub of candle on it. Lumps of fungus had grown out of the wall in one corner. Someone sat against the shelves, long dead, and the bones had a faint blue shine. Two reports lay on the table, where the nurses had left them.
 
 The first was a man called Tony Tongs. He had fallen down two flights of stairs on his way into the dig. The others said that he had shut his eyes just before, tight, as if a light were burning them. He would not open them for two days afterwards. When at last he did, and found that he could still see, he was very glad.
 
@@ -124,67 +126,75 @@ The second was Carter Flint. He had seen a brightness while he was carrying bric
 
 Ada added them up without meaning to. Each one was the two before it put together. She had never seen numbers grow by themselves before, and she did not like it.
 
-The third report was numbered *A.052*.
+They were numbered *A.051* and *A.053*. The one between them, *A.052*, was not there.
 
-She knew that number. Balthazar had told her about it: a paper tag round a man's wrist, in a doctor's bad writing. *Walker.* Occupation, construction worker, the doctor supposed. History, unknown; the patient would not say. He did not answer questions. His eyes were wide and did not blink, and they were a bright, wrong blue. He had spent two hours tracing a spiral on the wall, with his back to the room. Then the doctor went to fetch a nurse, and when they came back he was gone, though the doctor was sure that he had locked the door.
+She knew that number. Balthazar had told her about it: a paper tag round a man's wrist, in a doctor's bad writing. *Walker.* He had spent two hours tracing a spiral on a wall, Balthazar had said, with his back to the doctor.
 
-The doctor would have sat at the table. So Walker had stood at the wall across from it, with his back to the doctor, for two hours. Ada went and stood there too.
+The doctor would have sat at the table. So Walker had stood at the wall across from it. Ada turned to look at that wall, and most of it was gone. Its stones lay broken on the floor, and behind them was a cave, with blue light coming out of it.
 
-The wall was bare: damp stone and a little moss. He had left no mark at all. She put her hand flat on it, where his hand would have been. The stone was cold. Then her finger began to move, and she took her hand away.
+What was left of the wall was bare: damp stone and a little moss. She put her hand flat on it, where his hand might have been. The stone was cold. Then her finger began to move, and she took her hand away.
 
-Above her, at the top of the short steps, something scraped on stone. More of them had heard the fight.
+Inside the cave, old timbers held up the roof, the kind that miners use. This was the dig, then: the cave full of fog that the surveyor's men had broken into, and been told to go on.
+
+A little way in, on the floor of the cave, lay the missing report.
+
+The doctor's writing was as bad as Balthazar had said. Occupation, construction worker, the doctor supposed. History, unknown; the patient would not say. He did not answer questions. His eyes were wide and did not blink, and they were a bright, wrong blue. *Have I seen this colour before?* the doctor had written, and then that he was too tired to tell. Under that, added later, was a note that Walker was gone. The doctor had gone to fetch a nurse, and when they came back the patient had disappeared, though the doctor was sure that he had locked the door.
+
+Ada looked back at the broken wall, and then at the door.
+
+Behind her, in the ward, something scraped on stone. More of them had heard the fight.
+
+She met them among the shelves, with the dead man watching. It was close and quick, and the candle stub went rolling off the table, and when it was over she had breath enough to go on.
 
 ---
 
-In the far corner the floor had broken through, and stone stairs went down into the dark, past blue growth that lit them from the sides. Walker's pages lay along them. Each one was on a plank laid across a step, with a stone on it, so that they would be found in order.
+Walker had gone further down. That was all his report could tell her, and all Balthazar could. From the tower she had seen where the ground fell away below the fortress, into a hollow full of dead trees. She went down into it.
 
-He had written the first page when he came back here, she thought, because the writing was still steady. It was about a cave: a mouth wide open, warm and dark, with a holy light promised somewhere inside it. People were children, he wrote, young and foolish and eager to see. They were moths to a blue flame. Who had ever let them in? Then there was a way that went down and down for ever, round and round, and a small thing sliding down it into the belly of something huge. He saw it again and again. Sometimes he was the child. Sometimes he was the dark at the bottom, waiting, calm and very far away.
+Between the dead trees somebody had made a camp. Two posts stood in the ground with a cloth slung between them, sagging in the middle, and under it was a bench of planks on a floor of boards. A page lay on the bench with a stone on it. It was about the spiral, so she knew whose it was.
 
-*Again, and again, and again,* he had written, twice.
+He had sat on this bench and written it, she thought, while his hand was still steady. It began with a cave: a mouth wide open, warm and dark, with a holy light promised somewhere inside it. People were children, he wrote, young and foolish and eager to see. They were moths to a blue flame. Who had ever let them in? Then the spiral pulled him inward, each turn more twisted than the last. It was a snake eating the world, and then itself, until there was nothing left to eat. He had pressed his hand against its wall as he went down, so that he would not lose himself, and the wall was wet. The deeper he went, the more alive it was. It breathed.
 
-The stairs were square. They went down in short straight flights, with corners, like the stairs at the wells. She remembered Balthazar's voice: *It is all corners.* And Walker's answer, which Balthazar had told her too: *It isn't, further down.*
+Further down the page the letters grew bigger. He had woken at the bottom of the spiral, he wrote. Something was there with him: a mass of bodies and limbs, and faces, many faces, all broken and put back together wrong. Eyes ran down into cheeks. Heads split open and something new grew out of them. One of the faces he almost knew, from a newspaper, from a word somebody had whispered. *He is one, but he is many,* Walker had written. *He is a wanderer, as I am.* And under that, as if it were good news: he was like morning dew.
 
-The cold was in her throat now. She went down anyway.
+*Again, and again, and again,* he had written in the margin, twice.
 
-The second page was lower, and the writing had begun to lean. The spiral pulled inward, it said. Each turn was more twisted than the last. A snake eating the world, and then itself, until there was nothing left to eat. He had pressed his hand against the wall as he went down, so that he would not lose himself, and the wall was wet. The deeper he went, the more alive it was. It breathed.
+Behind the camp stood a wall of rock grown over with fungus, and there was a crack in it.
 
-Ada looked at the wall beside her. It was stone. She did not touch it.
+The crack was narrow, and she had to turn sideways. Its walls were soft and lumpy, and they glistened. Halfway along, a single pod grew out of the rock, glowing gold, with no Fell to keep it. She left it where it was. The crack did not go in corners, as the stairs at the wells did. It wound. She remembered Balthazar's voice: *It is all corners.* And Walker's answer, which Balthazar had told her too: *It isn't, further down.*
 
-The third page was a flight further down, and the letters were bigger. He had woken at the bottom of the spiral, he wrote. Something was there with him: a mass of bodies and limbs, and faces, many faces, all broken and put back together wrong. Eyes ran down into cheeks. Heads split open and something new grew out of them. One of the faces he almost knew, from a newspaper, from a word somebody had whispered. *He is one, but he is many,* Walker had written. *He is a wanderer, as I am.* And under that, as if it were good news: he was like morning dew.
+Ada looked at the wall beside her. It did not breathe. She did not touch it.
 
-The blue grew thicker with every flight. Then it was not blue. Below her the fog turned red, the colour of a coal when you blow on it, and the stairs went down into it four steps more and were gone. There was no tunnel. There was no breathing wall, and no turning. There was only the red.
+The crack opened into a hollow, wide and blue. A great rock hung down into it out of the dark overhead. In the middle of the hollow was a mound of fungus, dark and lumpy, with small orange caps glowing in a ring round its foot. A stake had been driven into the top of the mound, and a page was nailed to the stake.
 
-*Here we cannot go,* said the Flame.
+She climbed up to it. The writing had gone very large, and ran off the edge of the paper. The faces twisted into one another, it said, and they all breathed together. Some had scars, some had growths or fevers or mad eyes, but they were all him, and he was all of them. *And for a moment, I thought I would become him, too.*
 
-The last page lay on the step above the red. The writing had gone very large, and ran off the edge of the plank. The faces twisted into one another, it said, and they all breathed together. Some had scars, some had growths or fevers or mad eyes, but they were all him, and he was all of them. *And for a moment, I thought I would become him, too.*
+After that there was nothing. There was no sign of where he had gone. There was only the mound.
 
-After that there was nothing. He had put down the stone, and gone on.
+She sat down on it, beside the stake.
 
-She sat down on the step beside the page.
-
-The red did not move the way fog moved. It was very still. Out of it, after a time, came a sound so low that at first she took it for her own blood. It was voices, a great many of them, all speaking at once and so softly that they made one sound. They did not say *Flameborn*. They did not say *we*, and mean *do this*. They did not tell her anything to do at all.
+The hollow was very still. Out of the mound, after a time, came a sound so low that at first she took it for her own blood. It was voices, a great many of them, all speaking at once and so softly that they made one sound. They did not say *Flameborn*. They did not say *we*, and mean *do this*. They did not tell her anything to do at all.
 
 *Rest,* they said. *Here everything is whole. Here all is one.*
 
 She thought about that.
 
-She had been counting since the first morning. Breaths in the fog. Days since waking. Marks on a doorframe, flasks in a pack, arrows in a quiver, the beds in a long house and the crosses beside the names. She had counted because nobody had told her what any of it was for, and a number was at least a thing that stayed put. Down there, the voices said, there was nothing left to count. Nobody would want anything from her, ever again.
+She had been counting since the first morning. Breaths in the fog. Days since waking. Marks on a doorframe, flasks in a pack, arrows in a quiver, the beds in a long house and the crosses beside the names. She had counted because nobody had told her what any of it was for, and a number was at least a thing that stayed put. In here, the voices said, there was nothing left to count. Nobody would want anything from her, ever again.
 
 She found that she wanted it, as badly as she had wanted water on the first day.
 
-In the red, something turned. Shapes moved in it that might have been faces, running into one another, eyes into cheeks, mouths into mouths. Among them was a space, and in the space a face that was not finished yet. It had a pale old scar through the left eyebrow.
+Under her hands the fungus was soft and cold. She looked down at it. The lumps of it might have been faces, running into one another, eyes into cheeks, mouths into mouths. Among them was a space, and in the space a face that was not finished yet. It had a pale old scar through the left eyebrow.
 
 Or she thought it did. She could not have sworn to it.
 
-One step would be enough. Her foot was already lifting.
+All she had to do was lie down. She was already leaning back.
 
 *No.*
 
-The heat seized. It did not ask, and it was not gentle. It went down through her chest and into her legs and locked them. Then her legs were taking her up the stairs, one step, two, three, and she had not told them to. Her hand caught at the wall and missed. Her body climbed, and she went with it, the way a sack goes with the man who carries it, and she could not even turn her head to look back.
+The heat seized. It did not ask, and it was not gentle. It went down through her chest and into her legs and locked them. Then her legs were taking her down off the mound and across the hollow, one step, two, three, and she had not told them to. Her hand caught at the stake and missed. Her body walked, and she went with it, the way a sack goes with the man who carries it, and she could not even turn her head to look back.
 
-At the turn of the stair it let her go.
+In the crack, beside the gold pod, it let her go.
 
-She sat down hard on the stone. Below her, round the corner, the red was out of sight. The voices were gone. The count was running, and there was not much of it left.
+She sat down hard on the soft ground. Behind her, round the bend, the hollow was out of sight. The voices were gone. The count was running, and there was not much of it left.
 
 "You didn't ask," she said.
 
@@ -196,11 +206,11 @@ She sat down hard on the stone. Below her, round the corner, the red was out of 
 
 She had nothing to say to that, because it was true.
 
-The red would have taken all of her, and left nothing over. The Flame had left her this: a woman on a cold step, shaking, so angry that she could hardly see.
+The mound would have taken all of her, and left nothing over. The Flame had left her this: a woman on the ground in a crack in the rock, shaking, so angry that she could hardly see.
 
-When she got up, she went down once more, as far as the last page and no further, and took it without looking at the red, and put it inside her jerkin. Balthazar would want to know where his friend had gone. The others she left as he had laid them, each under its stone, in order.
+When she got up, she went back once more, as far as the stake and no further. She pulled the page off its nail without looking down, and put it inside her jerkin. Balthazar would want to know where his friend had gone. The page on the bench she left under its stone, where Walker had put it.
 
-Two of the Fell were waiting in the ward when she came up through the floor. She did not go round them. Afterwards she stood by the bare wall and breathed what they had given her, and was glad of it, and was angry about that too.
+Two of the Fell were waiting by the bench when she came out of the crack. She did not go round them. Afterwards she stood under the sagging cloth and breathed what they had given her, and was glad of it, and was angry about that too.
 
 She was angry all the way out of the fog, and all the way home, and the anger was hers, and she kept it.
 

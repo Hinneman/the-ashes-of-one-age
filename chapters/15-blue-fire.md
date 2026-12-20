@@ -10,7 +10,7 @@ Westcott stood on a wooded slope under grey cliffs: timber-framed houses with re
 
 The doors were shut. A face looked out at her from a window, and went away.
 
-Only the inn had smoke coming out of it. Inside were six tables with nobody at them, and two men sitting close to the hearth with their backs to the room. Athalan took the table in the corner, where she could see the door and the men both.
+Only the inn had smoke coming out of it. It was the biggest house on the square, timber on a stone ground floor, with a beam and a pulley sticking out under the roof for hoisting things to the loft. Inside were six tables with nobody at them, and two men sitting close to the hearth with their backs to the room. Athalan took the table in the corner, where she could see the door and the men both.
 
 The woman who came out from the back was broad and tired, and had wiped her hands on her apron so often that it had gone stiff.
 
@@ -66,7 +66,7 @@ Athalan grunted, and went out. A grunt had no accent.
 
 That night she did not sleep. Before the moon was up she was at a stream north of the village, where a deer trail came down to drink. Fae Deer ran from anything that saw them, so she made sure that nothing did. She lay in the ferns downwind with an arrow on the string and her chin on her wrist, and waited, as she had waited in hedges and ditches all her working life.
 
-They came at moonrise, two of them. The first went down where it stood. The second did not. It ran. She followed it a long way through the dark by the blood on the ferns, and when at last she found it she finished it as quickly as she could, which was not quickly enough. That part she had never liked, and she had never once left it undone.
+They came at moonrise, two of them, their long ears turning this way and that, the pale fans of their antlers catching the moon. The first went down where it stood. The second did not. It ran. She followed it a long way through the dark by the blood on the ferns, and when at last she found it she finished it as quickly as she could, which was not quickly enough. That part she had never liked, and she had never once left it undone.
 
 Then she dragged them south, one at a time, by the hind legs. It took most of the night, with rests on the way. The second time she stopped, she sat with her back against a tree and laughed, once, with no breath to spare for it. The hunters at home had always said that the kill was the easy half. Before the sky had begun to grey she laid them side by side on the cobbles by the well, and went back to the edge of the trees.
 
@@ -112,7 +112,7 @@ The crowd surged at it. The gap under the bars grew narrower, and then there was
 
 A woman knelt in front of the gate with her hands together, asking the Ancients to open it. From the roof Athalan could see her lips move. Nobody opened it.
 
-The outer gate went next. Blue fire had struck it twice since the siege began, and it had been rotting ever since. It was out of sight from her roof, but she heard it give way: a long, splitting crack. The crowd heard it too. It broke and ran for the side streets, and the woman at the gate stayed on her knees. Then came a sound Athalan knew from parade grounds and muddy roads. Boots, a great many of them, in step.
+The outer gate went next. It was out of sight from her roof, but she heard it. There was no crash. There were chains, the long rattle of a winch turning, the sound she had woken to every morning of her first week here, when the gate went up for the carts. Halfway, the rattle stopped. Nobody had broken the gate. Somebody had opened it. The crowd heard it too. It broke and ran for the side streets, and the woman at the gate stayed on her knees. Then came a sound Athalan knew from parade grounds and muddy roads. Boots, a great many of them, in step.
 
 They came up the road into the square like water through a broken dam. The street was full of steel from one row of houses to the other, and it kept coming, and none of them shouted. That was the worst of it. The North she had marched with had always shouted, going in. These men came on with no sound but their boots, and under the rims of their helmets their eyes were blue.
 
@@ -174,4 +174,4 @@ The shot she had not taken she carried out of the city, while it burned blue beh
 
 ---
 
-[← 14. The Spiral](14-the-spiral.md) · [Contents](README.md)
+[← 14. The Spiral](14-the-spiral.md) · [Contents](README.md) · [16. The Pike →](16-the-pike.md)

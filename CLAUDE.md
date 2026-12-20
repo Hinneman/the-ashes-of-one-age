@@ -9,10 +9,10 @@ An unofficial fan-fiction novel based on the game Enshrouded (Keen Games), writt
 | Rules to check a chapter against | [planning/checklist.md](planning/checklist.md) (read this first when drafting or revising) |
 | What happens in each chapter | [planning/outline.md](planning/outline.md) |
 | World rules, cast, decisions, style sheet, progression ledger | [planning/bible.md](planning/bible.md) (large; read the sections you need, by § number) |
-| Open questions for the user to check in the game, by chapter | [planning/game-checks.md](planning/game-checks.md) (add new ones when drafting or reviewing; tick them off when answered) |
+| Open questions for the user to check in the game, by chapter | [planning/game-checks.md](planning/game-checks.md) (add new ones when drafting or reviewing, numbered; when answered, move them to [planning/game-checks-answered.md](planning/game-checks-answered.md)) |
 | Premise and theme | [planning/premise.md](planning/premise.md) |
 | The game's lore, retold | [source/chronicle-of-embervale.md](source/chronicle-of-embervale.md) (large; search it, don't read it whole) |
-| User's screenshots from the game | `reference/images/` (git-ignored, local only) |
+| User's screenshots from the game | `reference/images/` (git-ignored, local only): one folder per chapter, named like the chapter file (`05-the-root/`), with a subfolder per place where a chapter has several; `unsorted/` for shots no chapter uses yet |
 | Game text: quests, lore notes, dialogue, item descriptions | `reference/` (git-ignored, local only; [reference/README.md](reference/README.md) lists the files; search them, don't read them whole) |
 | The novel | `chapters/`, one file per chapter |
 | Chapter review skill, its counting script and lore-word list | [.claude/skills/chapter-review/](.claude/skills/chapter-review/) |

@@ -42,7 +42,7 @@ So now she did not go round them.
 
 The axe was quicker than it had been. It was already turning while she was still thinking about where to put it. Light burst, and she breathed, and turned, and there was another one, and she breathed again. They were slow, and there were a great many of them, and she was not afraid at all. Then the hall was quiet.
 
-The root stood at the far end, red through the fog, among lamps of blue fungus on their stalks. Something was hanging in the air above it, with its back to her.
+The root stood at the far end, red through the fog, among lamps of blue fungus on their stalks. Something was floating in the air between her and the root, with its back to her.
 
 It turned round.
 
@@ -56,7 +56,7 @@ It did not burn. It was cold, and it went all the way in, and half of the breath
 
 *Stop,* said the Flame. *Do not run.*
 
-A block of fallen stone lay on the floor of the hall. Ada threw herself behind it, and stood still. The second light hit the stone on the other side and went out. Two more came, and they hit the stone as well. Then for three heartbeats there was nothing. Then two more.
+A boulder lay on the floor of the hall. Ada threw herself behind it, and stood still. The second light hit the stone on the other side and went out. Two more came, and they hit the stone as well. Then for three heartbeats there was nothing. Then two more.
 
 It was like the spikes in the Spire. It could be counted.
 
@@ -140,11 +140,13 @@ Then she walked out of the tunnel, past the fire, which was still burning.
 
 ---
 
-She slept that night under the trees, with the crucible beside her. It was raining the next day when she came to the old checkpoint, and she sat down with the crucible under the one corner that still had a roof. A tin box stood there, with four pages in it and no money, which was probably why they were still there.
+She slept that night under the trees, with the crucible beside her. It was raining the next day, and in the afternoon the way went down into the fog. Dead trees stood in it, and among them stood a cabin of logs with its roof still whole. She went in out of the rain, with the cold of the fog already in her throat, and set the crucible down by the door.
+
+There was a table with a mug on it, a stand for candles, a shelf of books gone soft with the damp, and a fireplace of stone. On a bedroll by the wall lay a skeleton, on its back, as if it had only lain down for a while. On the table lay three pages.
 
 The page on top was a hunter's, and it was cheerful. He had shot a bluejay, because it was a long time since he had eaten chicken stew. *What a shot!* And in its claws he had found this letter. Wasn't that unbelievable?
 
-The letter was under it. It had been folded very small.
+Ada looked at the bedroll for a moment. Then she picked up the letter. It had been folded very small.
 
 *Dear little Brother,* it began.
 
@@ -152,7 +154,7 @@ Ada only wanted to see who had lost it. She looked for the name at the bottom, a
 
 She should have stopped there. But her eyes went on as far as *I miss you, munchkin,* and then she folded it along its old lines.
 
-The other two had never been folded at all. One was to the same brother, and after his name at the top the pencil had gone through the paper. *Talion!* The other was to Lord Vorgoth. She did not read those.
+The third page had never been folded at all. It was to the same brother, and after his name at the top the pencil had gone through the paper. *Talion!* She did not read that one.
 
 At the fire for the lost, Athalan had turned her back to them all and said one word. Ada thought that she knew now which word it was.
 
@@ -198,7 +200,7 @@ Athalan looked at them, and did not take them. Her hands had stopped. Then she l
 
 "Where?" she said.
 
-"A checkpoint. In the Revelwood, by the road."
+"A hunter's hut. In the Revelwood, down in the fog."
 
 "This one had gone. I sent it."
 

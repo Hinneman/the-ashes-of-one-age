@@ -222,7 +222,7 @@ She folded the pages and put them inside her jerkin. Then she looked up, over th
 
 ---
 
-There were a dozen of them, at the northern end. They had brought planks, and they were laying them over the gaps, one after another, and coming closer. The one in front pointed past her, to the south, where a thin line of smoke went up behind the trees. It was Emily's cookfire. They must have found out that somebody lived in Longkeep.
+There were a dozen of them. They had come out of their camp at the northern end, from behind a barricade where fires were burning, and they had brought planks, and they were laying them over the gaps, one after another, and coming closer. The one in front pointed past her, to the south, where a thin line of smoke went up behind the trees. It was Emily's cookfire. They must have found out that somebody lived in Longkeep.
 
 Ada's hand was already on the strap of the glider. She could fly away. That was what she had done the last time, and nobody had died, and she had been proud of it.
 
@@ -272,7 +272,7 @@ There was no joy in it this time. The air was full of dust, and something in the
 
 When the dust had blown away, the middle of the bridge was gone. One pillar was left standing in the fog, and the gaps on both sides of it were far too wide for planks. But high on the pillar, one of the iron handles was still in its place. With the hook, she could still get over.
 
-On the northern end she could see the Scavengers, very small. Most of them had got back in time. Nobody was laughing now. One sat at the broken edge with his legs hanging over, looking down.
+On the northern end she could see the Scavengers, very small, back at their barricade. Most of them had got back in time. Nobody was laughing now. One sat at the broken edge with his legs hanging over, looking down.
 
 She counted them, because she had to, and then she counted again. Four were missing.
 

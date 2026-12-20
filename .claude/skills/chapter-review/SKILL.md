@@ -40,7 +40,7 @@ In the project (paths relative to the project root):
 - `reference/`: text extracted from the game files (quests, lore notes,
   dialogue, item descriptions); `reference/README.md` lists them. Search them,
   don't read them whole. Never quote them at length in the review.
-- `reference/images/`: screenshots from the game. Open the relevant ones.
+- `reference/images/`: screenshots from the game, one folder per chapter (named like the chapter file). Open the relevant ones.
 - `source/chronicle-of-embervale.md`: the game's lore, retold. Search it.
 - `reviews/ledger/`: one ledger per reviewed chapter (see Step 5).
 
