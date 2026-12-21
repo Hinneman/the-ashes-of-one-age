@@ -1,4 +1,4 @@
-# 16. The Pike (WIP)
+# 16. The Pike
 
 *Pikemead's Reach. Seventy days since waking.*
 

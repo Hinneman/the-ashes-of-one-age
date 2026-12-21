@@ -1,10 +1,10 @@
-# Hands (WIP)
+# Hands
 
 *After the Reach.*
 
 The Reach fell today, on the third day, in the afternoon. I am writing this at my brother's table, in my brother's hall, by one candle. My captains wait at the doors. They will not come in until I call them, and I have not called them.
 
-My hand is writing. I know it because I can see it. The pen moves and the letters come, square and even, as they have always come. But the pen is not there for me. Nor is the table under my wrist, nor the cold of this hall, which my men say is bitter tonight. My gloves came off in the square, and they have not gone back on. There is no need. The hands are grey now, and blue under the grey, and they do not hurt.
+My hand is writing. I know it because I can see it. The pen moves and the letters come, square and even, as they have always come. But I cannot feel the pen. Nor the table under my wrist, nor the cold of this hall, which my men say is bitter tonight. My gloves came off in the square, and they have not gone back on. There is no need. The hands are grey now, and blue under the grey, and they do not hurt.
 
 For eleven years they shook. At this very table they shook, and the steel fingers clicked together, and my sister looked at them. Now they are still. A hand that feels nothing cannot shake. A hand that cannot shake cannot be made to let go. That is strength, and at last I have it.
 
@@ -20,13 +20,13 @@ My men have searched the castle from the cellars to the roofs. They found his ro
 
 ---
 
-Before dark I went down to the gardens to see Mother.
+Before dark I went down to the gardens to see Mother. A scout's report told me a year ago that she was not there. I went all the same.
 
 She is gone. In her place stands a man in a stone hood, alone, with a sword held point-down before him and his hands folded on the hilt. He has given himself a strong chin. The sculptor was kind to him, or afraid of him.
 
 Where is she, with the three of us on her arm? The gardener would not say. He wept, and said he did not know, and my men took him away.
 
-Three babes on the queen's arm. All the way back up the stairs it went round in my head, the way the nurses used to sing it. Three. Halfway up I stopped and counted again. The little one is in Orindell, behind her sea, and she will stay there if she is wise. Gormander is dead. So, two. Two left.
+Three babes on the queen's arm. All the way back up the stairs it went round in my head, the way the nurses used to sing it. Three. Halfway up I stopped and counted again. The little one is in Orindell, across the sea, and she will stay there if she is wise. Gormander is dead. So, two. Two left.
 
 The smoke from our fire makes the eyes run. It has done so all day, to every man in the army. It is nothing.
 
