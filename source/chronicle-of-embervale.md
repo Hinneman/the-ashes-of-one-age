@@ -1442,7 +1442,11 @@ In the citadel, the last haven of the Ancients, Lord Vorgoth leads the attack. T
 
 Vorgoth's death does not end the danger. The Shroud is still gnawing at the Mother Flame, and the Ancients sheltering inside her may fade forever. The final objective is simply to go to her and keep her fire burning, "no matter the cost".
 
-The quest journal stops there, but the spoken lines go one step further. After Vorgoth falls, the Flame says the Ancients' lives are saved, and warns that the Shroud still infests the depths below and the lands beyond. Loraine Crim adds that the Ancients and their legacy are saved. The game never says what becomes of the wanderer who started it all. He never appears in person; he leaves only his blue Elixir, his whispers and the mist.
+The quest journal stops there, but the spoken lines go one step further. After Vorgoth falls, the Flame says the Ancients' lives are saved, and warns that the Shroud still infests the depths below and the lands beyond. Loraine Crim adds that the Ancients and their legacy are saved.
+
+The Flameborn ends the quest by communing with the Flame at the Mother Flame. The outro that follows, painted illustrations with narrated captions, retells the story from the wanderer's gift to the forging of the Flameborn, and thanks the Flameborn for a sacrifice: "Your sacrifice rekindles us; makes us rise from the ashes." It does not say the Flameborn dies. Its last lines say Embervale is freed of the Wanderer's grasp, "yet, his grin adorns many a familiar face".
+
+The wanderer who started it all speaks on the floating isles, and at the very end he appears. His voice follows the Flameborn through the final quest (one guide places its start in the Gardens of Earthly Delights). He calls the Flameborn "little Flame", says "We are the Wanderer", taunts it that it is running out of time and should "entertain us", calls all life "fodder" for either the Mother Flame or the Shroud, and asks what the Flameborn will be without its fire: "Yet another discarded, mortal shell". One line sums him up: "We are the Shroud. The Shroud is us." In the last battle he shows himself: when the Flameborn has beaten Vorgoth (*Vorgoth, Champion of the Shroud*), the Wanderer appears, revives him and changes him into a Shroud being, the second form, *Vorgoth, the Wanderer's Vessel* (user, from playing). The game never says what becomes of the wanderer himself after the Vessel falls.
 
 ##### In conversation: The Flame
 

@@ -133,7 +133,7 @@ So she went. Not because the voice had said to, or not only that. It was the nex
 - **The tallies.** Days counted by whoever stayed outside the vessels (bible §6): neat at first, then shaky, stopping mid-group. No numbers: nothing in the story pays a count off.
 - **The crooked bluejay** is the first appearance of the motif that ends the book with a straight flight.
 - **The farmstead** with its well, visible from the vault door, becomes the base. *(Superseded: the base is now Longkeep, the village below the vault, with a working well; see bible §9.)*
-- **The stone shell with a lid, the boots and wool clothes** in the sample above. *(Superseded: an upright bronze vessel with a door; barefoot, sleeveless shirt, torn trousers; the jacket lies folded at the vessel's foot. See bible §1 and §6, screenshot 10.)*
+- **The stone shell with a lid, the boots and wool clothes** in the sample above. *(Superseded: an upright bronze vessel with a door; barefoot, short sleeveless top, trousers cut off below the knee; the jacket lies folded at the vessel's foot. See bible §1 and §6, screenshot 10.)*
 
 **Ada's look and family (proposed)**
 The sample shows only her clothes; her face comes in Ch. 2, when she sees it in rainwater outside Oswald's vault. Proposal:

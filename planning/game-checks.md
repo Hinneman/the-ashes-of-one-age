@@ -7,6 +7,12 @@ Everything the sources don't settle that is still open, one section per chapter.
 - **Written** chapters: the text already says something, shown as "Now:". If the game agrees, nothing changes.
 - **Coming** chapters: the answer is needed before the chapter is drafted.
 
+## Written chapters
+
+### Ch. 1, 9, 11 (and 32): Arkwright's ring
+
+- [ ] **Q115.** 📷 Where is the Sigil Ring of the Elder Guard (engraved "Captain Arkwright") found? A player's YouTube video, "The full story of Enshrouded" (at 0:04:14), kills a Fell in the Shroud under the Braelyn Bridge and gets a ring from it, and takes the Fell to be Arkwright. A second video, Embr's "Enshrouded 1.0: The Story So Far" (at 0:32:44), agrees: "If you head down into the shroud from Longkeep, you can loot Captain Arkwright's ring from what remains of him." Is it that ring, does it always drop there, and does that Fell look like a soldier? Now: the ring is on the hand of the dead guard sitting at the vault door (Ch. 1, 9; Ch. 32 buries him), and Arkwright's fate is left open (Ch. 11: "Where he and his soldiers had gone, the page did not say").
+
 ## Coming chapters
 
 ### Ch. 7–17: the gear plan (bible §11, "Gear and growth plan")
@@ -21,7 +27,11 @@ Needed before the paragraphs marked "add" are written into the drafted chapters,
 
 ### Ch. 18: Soot
 
-- [ ] **Q84b.** Fanning Ranch: the room where Rochelle's bedding and *My Backup Plan* lie (`18-soot/Nomad Highlands - Fanning Ranch/…185756`, `…204436`, `…204448`): which building is it in? Inside the long barn, in the shed before it fell, or another one? Her note says she moved her bedding into the shed, but the shed in the game is the heap of rubble.
+Drafted (`chapters/18-soot.md`); these settle details the text now guesses at.
+
+- [ ] **Q111.** 📷 Rochelle's Smithing Tools in the Jasper Isles: where do they lie, and what do they look like? Now: "under a broken arch near the river"; the wrapping falls apart; "a smith's tools, hammers and tongs and more she had no names for"; heavy (the clerk's wagon). Her letter lies under them.
+- [ ] **Q112.** Blazing Rock: is anyone there (Scavengers, beasts), and where do the clerk's note (*Conway Brothers*) and the traveller's *Vukah Encounter* lie? Now: "nobody left to ask"; the clerk's note "still pinned up" in the trade post, the Vukah account "on the same wall".
+- [ ] **Q113.** Umber Hollow: what is at the Conways' camp, and how far is it from the Elixir Well? Is there a building with a roof near it? Now: the camp with the brothers' two pages beside it; an Elixir Well in the hollow with fog climbing out of it (she cuts its root, one paragraph); she sleeps "under a roof above the hollow".
 
 ### Ch. 20: Rattlebleak
 
@@ -68,3 +78,4 @@ Needed before the paragraphs marked "add" are written into the drafted chapters,
 - [ ] **Q101.** 📷 Cinder's Cradle: Cinder's Ascent and the gate, a beacon, the greenhouses, and the Proto Vessel bays.
 - [ ] **Q102.** 📷 The moon tower.
 - [ ] **Q103.** 📷 The Citadel, the Mother Flame, and Vorgoth in the last fight. How does he move and attack?
+- [ ] **Q117a.** 📷 The Wanderer in the last battle (his look is settled, Q117): where does he come from and where does he go, what does the change of Vorgoth into *the Wanderer's Vessel* look like, and does the Wanderer say anything there? What does the Vessel look like?

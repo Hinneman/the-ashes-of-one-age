@@ -40,7 +40,7 @@ Along the far wall, each in an alcove of its own, stood more vessels like hers, 
 
 One foot out, onto the floor. The other. The weakness of someone who has lain a long time should have come now, the trembling, and it didn't. The legs were ready. She stood.
 
-A sleeveless shirt of grey cloth. Dark trousers, the right leg torn away below the knee, and under the tear, a strip of old linen bound round her shin. She unwound a turn of it. The skin beneath was whole. She wound it back again. A belt with an empty sheath. No boots. The floor was cold under her bare feet, and that was the first thing in the world she minded.
+A short top of dark grey cloth, without sleeves, that stopped well above her waist and left her middle bare. Trousers of the same cloth, loose, cut off a little below the knee and gathered there at the hem. A belt with an empty sheath. No boots. The floor was cold under her bare feet, and that was the first thing in the world she minded.
 
 The row, then. Some of the vessels stood open, and she looked into each of those: empty, and not even dust in them. The rest were shut. No light showed round their doors, as it had shown round hers. She laid a hand on one, and the metal was only cold, and nothing in it answered. The hand came away, and she did not try another.
 
@@ -158,7 +158,7 @@ The blue in the valley below lay exactly where it had lain before. It hadn't mov
 
 Hunger made the rest of the afternoon simple.
 
-Berry bushes had gone wild behind the houses, heavy with small purple berries, and she ate them in handfuls, standing in the bushes, until her fingers were stained. There were hophares on the slope below the village, brown and quick and not in the least afraid, which meant nothing had hunted them in a long time. She had no knife, only the linen on her shin, and a strip torn from the end of it was enough. Her fingers tied a noose and set it in a gap in a garden wall at the edge of the village, where the grass was worn flat by small feet.
+Berry bushes had gone wild behind the houses, heavy with small purple berries, and she ate them in handfuls, standing in the bushes, until her fingers were stained. There were hophares on the slope below the village, brown and quick and not in the least afraid, which meant nothing had hunted them in a long time. She had no knife and no string, but the grass behind the houses grew long and tough, and her fingers had twisted three stems of it into a cord before she thought to try. They tied a noose and set it in a gap in a garden wall at the edge of the village, where the grass was worn flat by small feet.
 
 Then she filled the dented pot at the well and walked the lanes while the light lasted, looking into doorways. In some of the houses the pale, creeping stuff on the fallen timbers had got inside, in fine threads across the floor, and the air in those rooms was cold. At each of them the Flame said *not yet*, sharp in her chest, and she stepped back out into the lane. It was never once wrong about where the cold began. Some doors would not open at all, swollen shut or blocked behind with fallen roof. She left those.
 
