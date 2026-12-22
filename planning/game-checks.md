@@ -12,6 +12,7 @@ Everything the sources don't settle that is still open, one section per chapter.
 ### Ch. 1, 9, 11 (and 32): Arkwright's ring
 
 - [ ] **Q115.** 📷 Where is the Sigil Ring of the Elder Guard (engraved "Captain Arkwright") found? A player's YouTube video, "The full story of Enshrouded" (at 0:04:14), kills a Fell in the Shroud under the Braelyn Bridge and gets a ring from it, and takes the Fell to be Arkwright. A second video, Embr's "Enshrouded 1.0: The Story So Far" (at 0:32:44), agrees: "If you head down into the shroud from Longkeep, you can loot Captain Arkwright's ring from what remains of him." Is it that ring, does it always drop there, and does that Fell look like a soldier? Now: the ring is on the hand of the dead guard sitting at the vault door (Ch. 1, 9; Ch. 32 buries him), and Arkwright's fate is left open (Ch. 11: "Where he and his soldiers had gone, the page did not say").
+Answer: you get it from a random Fell under the bridge, Fell don't look like soldiers
 
 ## Coming chapters
 
@@ -19,19 +20,12 @@ Everything the sources don't settle that is still open, one section per chapter.
 
 Needed before the paragraphs marked "add" are written into the drafted chapters, and before Ch. 17.
 
-- [ ] **Q106.** Oswald's early enhancing (Ch. 7): what does enhancing a weapon at the Blacksmith look like, and how early in the game is it open? What does salvaging give (runes: what do they look like)?
-- [ ] **Q107.** 📷 Emily's early food (Ch. 11): which dishes can she make before the cooking station, and what do they do (health, stamina, both)? What does the food look like?
-- [ ] **Q108.** 📷 Cade's improved glider (Ch. 12): how early can it be made, from what, and how does it look and fly next to the first one?
 - [ ] **Q109.** 📷 Athalan's hand spindle and the armour it gives (Ch. 12, 16): where in the Revelwood is the abandoned hunter's camp (is it the hunter's cabin of Ch. 12?), what does the spindle look like, and which armour set does the Hunter make with it? Its looks.
-- [ ] **Q110.** 📷 The first smelter pieces (Ch. 17): which weapons and armour does Oswald make once the smelter stands (copper, bronze)? Their looks.
+- [ ] **Q110.** 📷 The first smelter pieces (Ch. 17): which **weapons** does Oswald make once the smelter stands (copper, bronze)? Their looks. (The armour is answered under Q106: the Tank and Adventurer sets.)
 
 ### Ch. 18: Soot
 
-Drafted (`chapters/18-soot.md`); these settle details the text now guesses at.
-
-- [ ] **Q111.** 📷 Rochelle's Smithing Tools in the Jasper Isles: where do they lie, and what do they look like? Now: "under a broken arch near the river"; the wrapping falls apart; "a smith's tools, hammers and tongs and more she had no names for"; heavy (the clerk's wagon). Her letter lies under them.
-- [ ] **Q112.** Blazing Rock: is anyone there (Scavengers, beasts), and where do the clerk's note (*Conway Brothers*) and the traveller's *Vukah Encounter* lie? Now: "nobody left to ask"; the clerk's note "still pinned up" in the trade post, the Vukah account "on the same wall".
-- [ ] **Q113.** Umber Hollow: what is at the Conways' camp, and how far is it from the Elixir Well? Is there a building with a roof near it? Now: the camp with the brothers' two pages beside it; an Elixir Well in the hollow with fog climbing out of it (she cuts its root, one paragraph); she sleeps "under a roof above the hollow".
+Drafted (`chapters/18-soot.md`). All answered (Q111–Q114); the text still has to be brought in line (see the answers).
 
 ### Ch. 20: Rattlebleak
 
