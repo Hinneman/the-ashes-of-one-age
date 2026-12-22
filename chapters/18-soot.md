@@ -4,7 +4,7 @@
 
 Emily said it was Yearfall. She could tell by the light on the long house in the morning, and by the cold that came up out of the well bucket. Ada had stopped counting days somewhere in the Blackmire, and had never found a place to start again.
 
-The village was loud now in the evenings. Ramone read aloud by the fire from whatever he had written that day, and people argued with him about it. Only the forge stayed quiet. Oswald was in it most nights after supper, with the fire banked low and nothing on the anvil.
+The village was loud now in the evenings. Ramone read aloud by the fire from whatever he had written that day, and people argued with him about it. Only the forge stayed quiet. Oswald was in it most nights after supper, with the fire kept low and nothing on the anvil.
 
 He was there when she came to say goodnight. He held out a letter without a word.
 
@@ -24,7 +24,7 @@ He said it as a joke. He did not look as if it was one.
 
 She climbed the Spire at the edge of the Highlands. From its top she saw red rock laid out in steps, flat-topped towers of stone, and bridges of rock that nobody had built. Below them ran a river valley so full of fog that no water showed. Then she flew down into the dry country and walked the rest of that day.
 
-At Blazing Rock there was nobody left to ask. The traders were gone, and Scavengers held the old castle now, behind a fence of sharpened stakes, with torches at the gate and big shaggy dogs lying in the dry grass. Ada lay awake in the low bushes below the walls that night and watched the torches. At first light, while the dogs slept, she went over a broken stretch of wall where nobody was keeping watch.
+At Blazing Rock there was nobody left to ask. The traders were gone, and Scavengers held the old castle now, behind a stake fence, with torches at the gate and big shaggy dogs lying in the dry grass. Below the walls the hollow lay deep in fog, so Ada spent that night awake among the rocks along the rim and watched the torches. At first light, while the dogs slept, she went over a broken stretch of wall where nobody was keeping watch.
 
 In a dim passage inside, a clerk's note was still pinned to a little roofed board, angry even now. A skeleton sat on the bench beside it with a jug at its side, as if it had come to read the note and stayed. The clerk had waited all day for a parcel for Oswald Anders, and had readied a wagon because it was meant to be heavy. He had told the Conway brothers not to take the short way through Umber Hollow. *It might be their last,* he had written, and underlined it. In another room, rolled up on a table beside a candle, lay a traveller's account of the beasts in these hills: tusked and furred, and walking upright like men. They had come out of the rain and torn a man's head off, and the traveller still heard their roar at night.
 
@@ -32,21 +32,21 @@ She went out the way she had come. Behind her one of the dogs barked once, and t
 
 Ada took the short way. The Conways had.
 
-In Umber Hollow she found their camp. It lay down in the fog on a shelf of rock, two big tents of dark canvas among dead brush, and her breath began to count as soon as she stepped under it. The pages they had left were inside, on plank tables, among scrolls and books that nobody had come back for. Mathew Conway's was a confession, written as if somebody might punish him for it. Hank had overslept, they were late, and so they had taken the shortcut, and camped at dusk in the Jasper Isles. Hank slept through his watch, and "shrouded folk" came out of the dark. The brothers ran, back up to the hollow, and the parcel stayed behind. *No matter,* Mathew had written. *We'll write our own letter.*
+In Umber Hollow she found their camp. It lay on a shelf of rock down in the fog, two big tents of dark canvas among dead brush, and her count had begun before she got there. The pages they had left were inside, on plank tables, among scrolls and books that nobody had come back for. Mathew Conway's was a confession, written as if somebody might punish him for it. Hank had overslept, they were late, and so they had taken the shortcut, and camped at dusk in the Jasper Isles. Hank slept through his watch, and "shrouded folk" came out of the dark. The brothers ran, back up to the hollow, and the parcel stayed behind. *No matter,* Mathew had written. *We'll write our own letter.*
 
 Hank's page, in the other tent, was worse spelled and better. He had been given the forged letter to sign, and had found that he could not remember the lady's name. *Rachel? Reagan?*
 
 Ada laughed out loud, alone in the fog, and it cost her breath. Then she stopped. Rachel, Reagan. Hank had remembered something that began with an R.
 
-There was an Elixir Well in the hollow too, with the fog climbing out of it. She would not walk past a root now. She went down, fought her way through the Fell at the bottom, and cut it. Its heat went into her and gathered low in her back, and stayed there. That night she climbed out of the hollow and slept under a roof up on its rim, with the door wedged shut, and in the morning she woke hungry in a way that bread did not seem to reach.
+There was an Elixir Well in the hollow too, with the fog climbing out of it. A root was not a thing to walk past any more. Ada went down, killed the Fell that waited at the bottom, and cut it. Its heat went into her and gathered low in her back, and stayed there. That night she climbed out of the hollow and slept under a roof up on its rim, with the door wedged shut, and in the morning she woke hungry in a way that bread did not seem to reach.
 
 ---
 
 The Jasper Isles were in the Shroud. She went in with her breath counting.
 
-They had been a town once, built on rocks in a river that ran red now. Grey-blue fog sat between houses of greenish-grey stone, grown over with pale threads of fungus, and green light shone out of cracks in the rock. One door had been boarded up from the outside. Two blue flames burned on dark pillars beside the water, and nobody tended them.
+They had been a town once, built on rocks in a river. There was no water in it now. Molten rock ran slow and red where the river had been. Grey-blue fog sat between houses of greenish-grey stone, grown over with pale threads of fungus, and green light shone out of cracks in the rock. One door had been boarded up from the outside. Two blue flames burned on dark pillars beside the old riverbed, and nobody tended them.
 
-The parcel had ended in a cellar off the ruins, down a few broken steps, with the red of the river glowing close outside. Whatever had wrapped it was long gone. A rack of dark iron lay tipped over in the rubble, with hammers and tongs still hanging from its top bar, and more she had no names for. Ada set it upright and lifted it, and understood the clerk's wagon. In the tray along the bottom, flat under the dust, there was a letter.
+The parcel had ended in a cellar off the ruins, down a few broken steps, with the heat of the riverbed coming in at the door. Whatever had wrapped it was long gone. A rack of dark iron lay tipped over in the rubble, with hammers and tongs still hanging from its top bar, and more she had no names for. Ada set it upright and lifted it, and understood the clerk's wagon. In the tray along the bottom, flat under the dust, there was a letter.
 
 *To Father,* it said, and at the bottom, *— Rochelle.*
 
@@ -58,7 +58,7 @@ The writer said she was bad with words, and knew it. The letter said that when s
 
 After that the letter kept starting and stopping. *I wanted to apologi—* No. *You'll always be my fath—* No. *Oh, I don't know. Forget it.* At the bottom she gave up and said goodbye, and wrote that she was a true Anders and bad at goodbyes.
 
-*Taught my girl that trick. She was eight, she —* Oswald had said once, on the walk home from his vault.
+"Taught my girl that trick. She was eight, she —" Oswald had said once, on the walk home from his vault.
 
 Ada folded the letter and slid it inside her shirt. She tied the rack onto her pack, and the weight of it pulled her shoulders back. Then the Flame spoke.
 
@@ -98,7 +98,7 @@ Nobody had seen. There was nobody out here to see.
 
 "That isn't what I asked."
 
-The Flame was quiet in her, and pleased, and it was the pleased part that frightened her. She cleaned the axe on the grass, took up her pack and went on. For the rest of the day she kept her hands where she could see them.
+Inside her the Flame settled, pleased, and it was the pleased part that frightened her. She cleaned the axe on the grass, took up her pack and went on. For the rest of the day she kept her hands where she could see them.
 
 ---
 
@@ -116,7 +116,7 @@ Inside was one long space under a low plank ceiling. At the end nearest the shed
 
 On the fur there was a page.
 
-*I thought taking on some work here would be easy enough,* it began. *Fixing up the old shed with my smithing tools.* The farmer, Fanning, made the writer's skin crawl. He had offered, then insisted, that she sleep in his room until the work was done. The shed was in worse condition than promised. She should have stayed with the hunting party in the Kindlewastes, she wrote, but she needed the coin for a ride home, and she could blame nobody but herself.
+*I thought taking on some work here would be easy enough,* it began. *Fixing up the old shed with my smithing tools.* The farmer, Fanning, made the writer's skin crawl. He had offered her his own room until the work was done, and then he had insisted. The shed was in worse condition than promised. She should have stayed with the hunting party in the Kindlewastes, she wrote, but she needed the coin for a ride home, and she could blame nobody but herself.
 
 *Will Dad even want to look at me, even if I reach him? Who knows.*
 
@@ -128,7 +128,7 @@ She went back out and climbed up onto the heap. The echo was loudest near the to
 
 *Give her thy hand,* said the Flame.
 
-Ada knelt on the broken boards and laid her hand on the bones. The small warmth came up through her palm and found its place beside the Flame, and stayed there. It weighed nothing. She could feel exactly where it was.
+Ada knelt on the broken boards and laid her hand on the bones. The small warmth came up through her palm and found its place beside the Flame, and stayed there. It weighed nothing, and she knew exactly where in her it sat.
 
 She slept in the farmhouse that night with the chair wedged under the latch. Fanning was long dead, whatever he had done. She wedged it anyway.
 
@@ -138,21 +138,17 @@ Home was three days away. The tools pulled at her shoulders the whole way, and t
 
 She came up into Longkeep in the late afternoon. The forge was open and Oswald was at the anvil. He saw the tools on her back long before she reached him, and set his hammer down.
 
-She unstrapped the rack and set it down beside him, and put the letter into his hand.
+She unstrapped the rack and set it down beside him, and put the letter into his hand. "This was meant for you," she said. "The couriers lost it on the way and wrote you a letter of their own. The one who signed it couldn't remember who it was from. He thought the name began with an R."
 
-He read it with his lips moving, like a man spelling out a word.
+Oswald made a sound that was not a laugh. Then he read the letter with his lips moving, like a man spelling out a word.
 
 "Rochelle," he said. "That's my daughter's name." He looked up. "I thought she was dead. They told me the fire—" He stopped.
 
-"The couriers lost her parcel and wrote you a letter of their own," Ada said. "The one who signed it couldn't remember her name. He thought it began with an R."
-
-Oswald made a sound that was not a laugh. He looked down at the tools, and touched the tongs, and took his hand away again.
-
 "She is dead," Ada said. "But the Flame heard her. I've brought her."
 
-He did not say anything. He held the letter in both hands and looked at it, and Ada walked over to the altar alone.
+He did not say anything. He looked down at the tools, and touched the tongs, and took his hand away again. Then he stood looking at the letter, and Ada walked over to the altar alone.
 
-She knelt by the stones and rested her hand on them. The warmth she had carried home for three days slid down her arm into the fire, and she could no longer feel where it was.
+She knelt by the stones and rested her hand on them. The warmth she had carried home for three days slid down her arm into the fire, and she could no longer tell where it had sat.
 
 Then there was a woman on the stones, curled on her side. She came awake all at once, rolled onto her knees and dragged at the air, coughing, with both hands over her face.
 
