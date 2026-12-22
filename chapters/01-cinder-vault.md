@@ -16,7 +16,7 @@ No panic came. Later that would puzzle her: whether it had been courage, or only
 
 *Wake.*
 
-The word did not come through the ears. It came from where the heat was, and it sounded less like a voice than a hearth deciding to speak.
+The word did not come through the ears. It came from where the heat was, and it sounded less like a voice than like a hearth.
 
 *Wake, child of the Flame. Thou hast slept too long.*
 
@@ -24,7 +24,7 @@ The word did not come through the ears. It came from where the heat was, and it 
 
 *We are here.*
 
-That was not an answer. But the heat swelled when the voice spoke, and some part of her with no name leaned toward it, the way a cold hand leans toward a stove before the mind has an opinion.
+That was not an answer. But the heat swelled when the voice spoke, and some part of her with no name leaned toward it, the way a cold hand leans toward a stove.
 
 Thin lines of light had come up around the door, a dull orange, the colour of coals seen through a grate. Both palms flat against the metal, and push. For a moment nothing. Then something gave with a long sigh, the door swung outward on hinges she couldn't see, and the cold came in.
 
@@ -38,7 +38,7 @@ Beyond it was a long hall, built of a dark stone that drank the light, and bande
 
 Along the far wall, each in an alcove of its own, stood more vessels like hers, a row of them going away into the dimness. It did not surprise her.
 
-One foot out, onto the floor. The other. The weakness of someone who has lain a long time should have come now, the trembling, and it didn't. The legs were ready. She stood.
+One foot out, onto the floor. The other. The weakness of someone who has lain a long time should have come now, the trembling, and it didn't. She stood.
 
 A short top of dark grey cloth, without sleeves, that stopped well above her waist and left her middle bare. Trousers of the same cloth, loose, cut off a little below the knee and gathered there at the hem. A belt with an empty sheath. No boots. The floor was cold under her bare feet, and that was the first thing in the world she minded.
 
@@ -46,7 +46,7 @@ The row, then. Some of the vessels stood open, and she looked into each of those
 
 At the foot of the vessel lay a jacket, folded small and square by someone who had taken the time to do it carefully. Padded, quilted, stained at the cuffs. It was too broad in the shoulders, and there was nothing else to wear, so she put it on. Over the heart there was a patch of darker cloth where a badge had been sewn on and then cut away. Her thumb found it. It meant nothing.
 
-Reaching back past the heat and the dark, for whoever had folded the jacket, for anything at all, found nothing. It met something smooth, like a wall where a door had been bricked up and plastered over.
+Reaching back past the heat and the dark, for whoever had folded the jacket, for anything at all, she found nothing. Only something smooth, like a wall where a door had been bricked up and plastered over.
 
 "How long?"
 
@@ -62,11 +62,11 @@ He had been sitting there a long time. Propped against the wall, legs out in fro
 
 He was facing the doorway. Not the hall, not the vessels. The way in.
 
-For a while she only looked at him. Fear didn't come, and sadness didn't either, not exactly. It was more like walking into a barn and finding the work already done.
+For a while she only looked at him. Fear didn't come, and sadness didn't either, not exactly.
 
 On the wall beside him, at the height of a seated man's reach, someone had scratched marks into the stone: tallies in groups of five, four strokes and a stroke across. The first ones were neat and deep. Then a gap the width of a hand, and the marks began again, but different, shallow and shaky, the work of a tired hand or a dull blade. They went on along the wall and down toward the floor, row after row, until they stopped in the middle of a group. Three strokes. No fourth.
 
-What the marks meant, there was no telling. She could have asked the voice. She found she didn't want to, and that surprised her.
+What the marks meant, there was no telling. She could have asked the voice. To her surprise, she didn't want to.
 
 Before going out, she bent and closed her hand on the hilt. It came up an inch, and stopped there, and went back down. She straightened the sword across his knees where it had slipped. It was his. He was still using it.
 
@@ -76,11 +76,11 @@ Before going out, she bent and closed her hand on the hilt. It came up an inch, 
 
 Outside, the light was very bright, and the air smelled of wet grass.
 
-The vault opened onto a terrace high in a cliff, with a stone rail along its edge, gone green and furred with ivy. Below, a long way below, the land went down in long folds toward a deep valley, and the folds were green, a soft, unhurried green, crossed by stone walls that no longer enclosed anything. There were trees. Old trees, she thought, and then corrected it: *big* trees. To call them old, she would have to know what had stood there before.
+The vault opened onto a terrace high in a cliff, with a stone rail along its edge, gone green and furred with ivy. Below, a long way below, the land went down in long folds toward a deep valley, and the folds were green, a soft green, crossed by stone walls that no longer enclosed anything. There were trees. Old trees, she thought, and then corrected it: *big* trees. To call them old, she would have to know what had stood there before.
 
 For a long time she stood on the threshold, counting the walls.
 
-It was quiet. That came last, the way a clock is only heard when it stops. No cart on any road, no dog, no smoke, no bell. Down in the valley lay fog, and it was the wrong colour: a faint and beautiful blue, lying thick and still along the floor of it. Looking at it, the heat in her drew in on itself.
+It was quiet. That came last, the way a clock is only heard when it stops. No cart on any road, no dog, no smoke, no bell. Down in the valley lay fog, and it was the wrong colour: a faint and beautiful blue, lying thick and still along the floor of it. When she looked at it, the heat in her drew in on itself.
 
 A bird went over, blue-backed, flying in a crooked line, as if it had forgotten something and kept turning back for it.
 
@@ -92,7 +92,7 @@ The voice was clearer out here, or she was more awake to it. Solemn and old-fash
 
 "Flameborn." The word sat wrong in the mouth, like the jacket on the shoulders. "Is that my name?"
 
-A pause. The first one. It was worth keeping.
+A pause. The first one.
 
 *It is what thou art.*
 
@@ -114,7 +114,7 @@ The path down from the vault went back and forth across the face of the cliff in
 
 *Not yet,* said the Flame. *Go round.*
 
-Going round cost a quarter of an hour and wet feet. She didn't argue. That came later.
+Going round cost a quarter of an hour and wet feet.
 
 Up close the village was smaller than it had looked from the vault, and older. Fieldstone walls, chimneys still standing here and there, roof timbers fallen in and grown over with something pale and creeping. Ivy had the lanes. Some of the houses had been pulled half down on purpose, the stones carried off for some other wall somewhere, by someone who had needed them more.
 
@@ -130,7 +130,7 @@ At the well in the square the winch was stiff and complained the whole way round
 
 *Here we shall burn.*
 
-The square, it meant: the flat ground beside the well, where a village had once drawn its water and traded its eggs and stood about talking. It was above the blue and in sight of the vault, and the houses around it would break the wind. A good place. That was her own opinion, and it arrived on its own, and agreed with the voice. Agreeing felt different from obeying, and she noticed the difference and put it away for later.
+The square, it meant: the flat ground beside the well, where a village had once drawn its water and traded its eggs and stood about talking. It was above the blue and in sight of the vault, and the houses around it would break the wind. A good place. She thought so herself, and the voice agreed. Agreeing felt different from obeying.
 
 *Raise us a hearth of stone, and lay thy hand upon it.*
 
@@ -146,9 +146,9 @@ She laid her palm flat on the top stone.
 
 At first there was only cold stone and the grit of lichen. Then the heat under her ribs moved, just a little, the way a cat shifts on a lap, settling its weight from one side to the other. It went down her arm, slow and warm, through the wrist, into the palm, and out.
 
-The stone took it. A glow came up in the middle of the ring with no wood to burn on, low and steady and a deep orange, and it did not flicker as fire does. Nor did it start small and grow. It was simply there, and had perhaps always been there, and she had only now been allowed to see it.
+The stone took it. A glow came up in the middle of the ring with no wood to burn on, low and a deep orange, and it did not flicker as fire does. Nor did it start small and grow. It was simply there, and had perhaps always been there, and she had only now been allowed to see it.
 
-And something went out of her with it. Her legs were as steady as ever. What went was more like the feeling of setting down a full bucket and finding the arm still braced for the weight.
+And something went out of her with it. There was nothing wrong with her legs. What went was more like the feeling of setting down a full bucket and finding the arm still braced for the weight.
 
 *It is well,* said the Flame, and its voice came from the stone now as well as from her chest, both at once, the same voice in two places. *Here is our first fire in a fallen land. Where it burns, the dark shall not come.*
 
@@ -170,7 +170,7 @@ The cookfire was harder. She held a bundle of dry grass to the altar's glow, and
 
 ---
 
-Night came on slowly, then all at once.
+Then it was night.
 
 There were more stars than seemed reasonable. With no lamp lit for miles in any direction, they came down almost to the hills. She lay on her back on the worn flagstones of the square with the jacket buttoned to the chin and tried to count them, and gave up at a few hundred, and felt foolish, and started again.
 

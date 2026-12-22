@@ -28,7 +28,7 @@ Ada listened, and heard nothing. She thought about the light that drifted past h
 
 "There might be enough," she said slowly, "if there are enough of them."
 
-The Flame did not like that. She could feel it, close and hot behind her ribs. But it did not say no.
+The Flame did not like that. She could feel it, close and hot behind her ribs. It let her words stand.
 
 ---
 
@@ -170,7 +170,7 @@ After that there was nothing. There was no sign of where he had gone. There was 
 
 She sat down on it, beside the stake.
 
-The hollow was very still. Out of the mound, after a time, came a sound so low that at first she took it for her own blood. It was voices, more than she could have counted, all speaking at once and so softly that they made one sound. They did not say *Flameborn*. They did not say *we*, and mean *do this*. They did not tell her anything to do at all.
+The hollow was very still. Out of the mound, after a time, came a sound so low that at first she took it for her own blood. It was voices, more than she could have counted, all speaking at once and so softly that they made one sound. They did not say *Flameborn*, and they gave her no orders.
 
 *Rest,* they said. *Here everything is whole. Here all is one.*
 
@@ -204,7 +204,7 @@ She sat down hard on the soft ground. Behind her, round the bend, the hollow was
 
 She had nothing to say to that, because it was true.
 
-The mound would have taken all of her, and left nothing over. The Flame had left her this: a woman on the ground in a crack in the rock, shaking, so angry that she could hardly see.
+The mound would have taken all of her, and left nothing over. Shaking, so angry that she could hardly see, she sat on the ground in the crack in the rock.
 
 When she got up, she went back once more, as far as the stake and no further. She pulled the page off its nail without looking down, and put it inside her jerkin. Balthazar would want to know where his friend had gone. The page on the bench she left under its stone, where Walker had put it.
 

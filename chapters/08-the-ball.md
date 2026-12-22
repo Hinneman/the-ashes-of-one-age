@@ -58,7 +58,7 @@ The music did not stop for him, but the dancing went ragged. Heads turned toward
 
 The great two-handed sword on his back was the old one. People in Rimgard called it the North Star, for the pale shine of its blade. He had carried it for as long as she could remember.
 
-She watched him cross the floor, and something in her looked at the picture and found it wrong.
+She watched him cross the floor, and the picture was wrong.
 
 It took her a while to see what. He walked the way he always had, straight through the dancers without looking at them, and they got out of his way as they always had. It was only that he did it lightly. He was a big man in a great deal of steel, and his step had always been heavy enough to hear across a room. Tonight nobody heard it. His heels hardly seemed to touch the floor.
 
@@ -140,9 +140,7 @@ She would think about that for the rest of her life: that she said nothing.
 
 ---
 
-By the time the sweets came, Gormander was a different man.
-
-It came on him slowly, and then all at once. First he stopped talking about the gardens. He sat back in his chair, and looked at his hands, and turned them over slowly to look at the palms. A flush came up his neck and into his face, high on the cheekbones. Then he laughed, at nothing, a soft, surprised laugh, and leaned forward with both elbows on the table and looked at Vorgoth as if he had never seen him before.
+The change came on him slowly. First he stopped talking about the gardens. He sat back in his chair, and looked at his hands, and turned them over slowly to look at the palms. A flush came up his neck and into his face, high on the cheekbones. Then he laughed, at nothing, a soft, surprised laugh, and leaned forward with both elbows on the table and looked at Vorgoth as if he had never seen him before.
 
 "What did you say? About the Ancients. About what they have."
 
@@ -194,9 +192,9 @@ She did not see the blow coming. He stood tall in the candlelight, with the empt
 
 Then the side of her face went white.
 
-There was no pain at first. Only white, and a great ringing noise, and the floor coming up. It came up very hard. She lay on it with her cheek against the stone, and the stone was as cold and pale and smooth as alabaster. Along it lay the legs of the table, and the fallen chair, and a single candied plum that had rolled there, and none of it made sense.
+There was no pain at first. Only white, and a great ringing noise, and the floor coming up. It came up very hard. She lay on it with her cheek against the stone, and the stone was cold. Along it lay the legs of the table, and the fallen chair, and a single candied plum that had rolled there, and none of it made sense.
 
-Then the pain came, all down one side of her head, so large that it seemed to be the room. Something warm ran out of her nose and over her lip and into her mouth. She tasted it. Iron, salt. She saw it on the stone in front of her eyes, a little pool of it, spreading, and some part of her that would not stop, not even now, looked at the colour and named it. Not crimson, not rose. Scarlet: the hot, clean red of new paint before it dries, bright against the pale floor.
+Then the pain came, all down one side of her head, so large that there was no room for anything else. Something warm ran out of her nose and over her lip and into her mouth. She tasted it. Iron, salt. She saw it on the stone in front of her eyes, a little pool of it, spreading, and some part of her that would not stop, not even now, looked at the colour and named it. Not crimson, not rose. Scarlet: the hot, clean red of new paint before it dries, bright against the pale floor.
 
 She was weeping. Nobody had decided that; it simply came out of her with the blood.
 
@@ -210,7 +208,7 @@ He had knelt down beside her. Steel creaked. His gauntlet was cold on her skin, 
 
 "Listen," Vorgoth said. "Look at me and listen."
 
-His eyes were very close. Bright. And deep in them, where the black was, she thought she saw the same blue she had seen fall into the wine, moving, the way the Wisps had moved under the ship. Then she was not sure. Then she was.
+His eyes were very close. Bright. And deep in them, where the black was, she thought she saw the same blue she had seen fall into the wine, moving, the way the Wisps had moved under the ship.
 
 "They hid it," he said. "Do you understand? The Ancients *hid* it. From us. From Mother. From her mother, and hers, back to the first fire. They came into our temples and gave us candles and riddles and let us kneel to them, and all the while it was under our feet, and they knew. They are not gods. They are not friends. They are thieves with a long memory, and we have been feeding them."
 
@@ -268,7 +266,7 @@ She stood at the rail while they cast off, with her cloak held up to her face, a
 
 She prayed to Mother. It was not a very good prayer. She did not know what to ask for. In the end she only asked her to watch over Gormander, and then, because Mother would have wanted it, Vorgoth too. She did not ask for anything for herself.
 
-Then she went below, and lay down, and did not sleep, and listened to the water going past the hull, carrying her home, away.
+Then she went below, and lay down, and did not sleep, and listened to the water going past the hull, carrying her home.
 
 ---
 

@@ -16,17 +16,17 @@ It filled the low ground from one wall to the other, a fog lying thick and still
 
 *There is a way round,* said the Flame. *It is a day long.*
 
-She stood at the edge. Close up, the blue was not one colour but many: violet in the deep parts, almost white where it thinned over a ridge of stone, and in places a clear, cold turquoise, the colour of the inside of a shell. It was, there was no other word for it, lovely. Whoever had named it the Shroud had been standing too far away.
+She stood at the edge. Close up, the blue was not one colour but many: violet in the deep parts, almost white where it thinned over a ridge of stone, and in places a clear, cold turquoise, the colour of the inside of a shell. It was lovely. Whoever had named it the Shroud had been standing too far away.
 
 *Thou canst walk in it,* said the Flame, *for a time. We shall hold it from thee. But not for long, and less long the deeper thou goest. When we say turn, thou wilt turn.*
 
 "And if I don't?"
 
-The Flame did not answer that. It was the first question it had refused outright, as opposed to answering sideways, and the refusal said more than an answer would have.
+The Flame did not answer that. It was the first question it had refused outright, as opposed to answering sideways.
 
-A day. A long way round, and nothing to eat on it but what could be snared. Then again, nobody had said the vault would still be there tomorrow, or the man in it. Weighing it took a while.
+A day. A long way round, and nothing to eat on it but what could be snared. Then again, nobody had said the vault would still be there tomorrow, or the man in it.
 
-The wolves took the weighing away.
+She was still weighing it when the wolves came.
 
 There were three of them, grey as the morning, come out of the trees on the slope behind without a sound. Lean, all ribs and patience. Not hurrying. The hophares on the slope below the village hadn't been afraid of anything. Down here, they would have been.
 
@@ -42,7 +42,7 @@ One more step back, and another, and the blue closed around her. If she had hope
 
 Her back met a dead tree. Her hand found a branch hanging off it, grey and dry and as long as her arm, and tore it free. It was lighter than it should have been, and harder, more like horn than wood. When the lead wolf came in low for her legs she brought the branch round two-handed and felt it land, and the wolf yelped and rolled and came up shaking its head. Another she caught across the muzzle. Then the three of them stood off a few lengths away in the blue, panting, and looked at her, and at the branch, and at one another, and decided she was more trouble than she was worth. They went back the way they had come, and the fog took them.
 
-Her hands were shaking. The branch was not. She kept it.
+Her hands were shaking, but they held on to the branch.
 
 ---
 
@@ -62,13 +62,13 @@ Then, ahead of her in the blue, a light came on.
 
 There had been nothing there to see. Now there was a glow, small and warm and orange, the colour of the altar, hanging a little higher than her own head, twenty paces up the road. In the same moment she felt something leave her: a spark, quick and bright, jumping from her chest out into the fog. Only when she came closer did the glow grow a shape around it: a lantern of dark metal, hung from a leaning post. Further on, another bloomed out of the fog before she could see what it hung from, and another spark leapt from her to meet it, and then another. Looking back, there was a line of them lit along the old road behind her, the only warm things in the whole blue valley.
 
-She had not asked them to. Nobody had asked her.
+She had not asked them to.
 
-The cold had moved. It had crept round the heat and wrapped it. Breathing took thought. Each breath was a little smaller than the last, and each time the heat gave a little more ground. There was no clock to watch and no need of one. The body kept its own count.
+The cold had moved. It had crept round the heat and wrapped it. Breathing took thought. Each breath was a little smaller than the last, and each time the heat gave a little more ground. There was no clock to watch and no need of one.
 
 Ahead, among the dead trees and the wrecked carts, people were crouching.
 
-Five, six of them, spaced out between the trunks. Her chest lifted, as it would lift at any human shape in an empty land, and then fell again. They had been people. Their skin had gone dark and ridged, blue-grey, grown through and over with fungus, as if they had crouched there so long the rot had taken them for wood. They were thin past starving, all knuckle and spine, and their arms were too long. Rust-eaten blades lay in the dirt beside their hands. In each face, where the eyes had been, burned two small points of blue, steady and cold.
+Five, six of them, spaced out between the trunks. Her chest lifted, as it would lift at any human shape in an empty land, and then fell again. They had been people. Their skin had gone dark and ridged, blue-grey, grown through and over with fungus, as if they had crouched there so long the rot had taken them for wood. They were thin past starving, all knuckle and spine, and their arms were too long. Rust-eaten blades lay in the dirt beside their hands. In each face, where the eyes had been, burned two small, cold points of blue.
 
 Some of them still wore scraps of what they had worn: a strap, a buckle, on one a high stiff collar gone black with rot. The collar was northern. She could not say how she knew it, but the body was sure of it, and went cold under the jacket, a cold that had nothing to do with the Shroud. Old cold. Something to do with a gate, and a long wait, and a smell of smoke. It was gone before it could be caught.
 
@@ -86,7 +86,7 @@ The lights she could not help lighting had been telling them where she was all a
 
 Left was a bank, and up was a scramble through roots and wet stones, lungs burning, the cold squeezing her ribs, and behind her a dry scraping, like dead branches dragged over stone. Near the top her hand closed on a dead trunk for a grip, right over the glowing growth that branched across its roots, cold and faintly slick, and she snatched the hand away and climbed without it. Then the blue thinned and broke apart around her, and she was out, on her knees on a grassy shelf above the valley, coughing and spitting out the taste of it.
 
-The heat surged back into the space the cold had left, the way water fills a footprint. It hurt. It was the best thing she had ever felt, which was a phrase she was going to have to stop using.
+The heat surged back into the space the cold had left, the way water fills a footprint. It hurt. It was the best thing she had ever felt.
 
 *Well done,* said the Flame, gentler. *We are past it.*
 
@@ -134,7 +134,7 @@ It was a stranger's face, and not a bad one, and she drank through it and went i
 
 A passage ran in under the cliff between carved walls to a second doorway, set between two great round discs of bronze. Beyond it, lanterns hung from the roof along a second passage. They lit as she came, one after another, and each took its small spark out of her, as the ones on the road had.
 
-It ended in a square room, smaller than her own vault and in worse repair. The roof had come down in places, and fallen stone lay heaped against the walls between the pillars, over the same bronze loops and curves as in hers. No row of vessels here. One, the same dark bronze vessel as hers, stood at the top of a flight of broad steps, its door shut and its rings dull, and a violet glow hung about it, faint and steady. A second lay toppled on its side in the rubble below the steps. She looked in at its door. Empty. Beside the steps, round bronze bins with domed lids stood stacked against the wall. Dust on everything. No guard, no tallies. Whoever had left him here had left him and gone.
+It ended in a square room, smaller than her own vault and in worse repair. The roof had come down in places, and fallen stone lay heaped against the walls between the pillars, over the same bronze loops and curves as in hers. No row of vessels here. One, the same dark bronze vessel as hers, stood at the top of a flight of broad steps, its door shut and its rings dull, and a faint violet glow hung about it. A second lay toppled on its side in the rubble below the steps. She looked in at its door. Empty. Beside the steps, round bronze bins with domed lids stood stacked against the wall. Dust on everything. No guard, no tallies. Whoever had left him here had left him and gone.
 
 Papers, though, pinned to the wall beside the steps with iron tacks gone brown. The paper had yellowed to the colour of old teeth, but the ink held. Quick, slanted writing, full of crossings-out. A scholar's hand. How she knew what a scholar's hand looked like was another thing with no answer.
 
@@ -172,7 +172,7 @@ He kept looking. Long enough for her to wonder what he was seeing: the bad hairc
 
 "You think so." He stepped down out of the vessel, stooping under its rim. His legs were short and thick, and they held. "Took you long enough to find me. And you look like a kid to me. A tough one," he added, granting the point, "but a kid. Got a name, kid?"
 
-The question went in, and stayed there.
+That took some thought.
 
 "The Flame calls me Flameborn."
 
@@ -186,7 +186,7 @@ He tested his weight, and winced. "Where's my chest?"
 
 "Your chest?"
 
-"My chest. Big one, oak, iron corners, all my tools in it. It was here when I went to sleep." He turned a full circle, scowling at the vault, and at the round bins by the steps. "Somebody's had it. Somebody walked in here while I was lying in that damn pod and walked out with my tools, and when I find out who —" He stopped. Something had changed in his face. "How long?" he said, quieter.
+"My chest. Big one, oak, iron corners, all my tools in it. It was here when I went to sleep." He turned a full circle, scowling at the vault, and at the round bins by the steps. "Somebody's had it. Somebody walked in here while I was lying in that damn pod and walked out with my tools, and when I find out who —" He stopped. The scowl went. "How long?" he said, quieter.
 
 "Too long," she said, and heard as she said it that it was the Flame's answer and not her own. She didn't have a better one.
 
@@ -240,13 +240,13 @@ He bent and peered at it, close, a smith checking a seam. "Badge. Sewn on proper
 
 There were no soldiers. She put her thumb over the patch and walked on.
 
-When they came up the last slope at dusk the next day and he saw the village under its cliff, and the square, and the steady glow in its ring of stone, he stopped.
+When they came up the last slope at dusk the next day and he saw the village under its cliff, and the square, and the glow in its ring of stone, he stopped.
 
 "That's it?"
 
 "That's it."
 
-"Hm." He walked into the square and stood looking at the altar, and the glow looked back at him, and something passed between them that she wasn't party to. Then he turned around and looked at the sky, which was thinking about rain.
+"Hm." He walked into the square and stood looking at the altar for some time. Then he turned around and looked at the sky, where rain was coming.
 
 "Well, I'm not working in the open," he said. She showed him the ivy cottage, and he stood in its doorway and looked up at the sky where its roof should have been. "Walls," he said. "Good. I won't forge a blade in the rain, though, and I won't sleep in it either. Find me a roof, kid. A roof first. Then we'll talk about swords."
 

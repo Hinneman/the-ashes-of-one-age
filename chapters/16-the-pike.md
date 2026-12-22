@@ -212,7 +212,7 @@ When he could speak, he looked up at them all. He was nothing like his letters, 
 
 "Then you've handled it," said Ramone, "which is more than the king ever did."
 
-Oswald studied him, and then something under his moustache moved that might have been a smile.
+Oswald studied him, and then his moustache moved. It might have been a smile.
 
 Ada gave Ramone his letter, the last one, from his knee in the cellar. He read it, and folded it, and did not say anything for a while.
 

@@ -38,11 +38,11 @@ Hank's page, in the other tent, was worse spelled and better. He had been given 
 
 Ada laughed out loud, alone in the fog, and it cost her breath. Then she stopped. Rachel, Reagan. Hank had remembered something that began with an R.
 
-There was an Elixir Well in the hollow too, with the fog climbing out of it. A root was not a thing to walk past any more. Ada went down, killed the Fell that waited at the bottom, and cut it. Its heat went into her and gathered low in her back, and stayed there. That night she climbed out of the hollow and slept under a roof up on its rim, with the door wedged shut, and in the morning she woke hungry in a way that bread did not seem to reach.
+There was an Elixir Well in the hollow too, with the fog climbing out of it. A root was not a thing to walk past any more. Ada went down, killed the Fell that waited at the bottom, and cut it. Its heat went into her and gathered low in her back, and stayed there. That night she climbed out of the hollow and slept under a roof up on its rim, with the door wedged shut, and in the morning she ate all the bread she had, and was still hungry.
 
 ---
 
-The Jasper Isles were in the Shroud. She went in with her breath counting.
+The Jasper Isles were in the Shroud. She went in, counting her breath.
 
 They had been a town once, built on rocks in a river. There was no water in it now. Molten rock ran slow and red where the river had been. Grey-blue fog sat between houses of greenish-grey stone, grown over with pale threads of fungus, and green light shone out of cracks in the rock. One door had been boarded up from the outside. Two blue flames burned on dark pillars beside the old riverbed, and nobody tended them.
 
@@ -88,7 +88,7 @@ She was standing further down the path than she had been. Her chest was heaving.
 
 Red light was going out of her hands. It lay on them like the glow on iron that has just come out of the fire, and she watched it fade from her knuckles, then her wrists. It was on her hip too, under her belt, warm as a hand. Then it was gone.
 
-She did not remember any of it. Not one blow. Ten breaths, and she had been somewhere else for all of them, and her body had not.
+She did not remember any of it. Not one blow. For ten breaths her body had fought, and she had not been there.
 
 Nobody had seen. There was nobody out here to see.
 
@@ -98,7 +98,7 @@ Nobody had seen. There was nobody out here to see.
 
 "That isn't what I asked."
 
-Inside her the Flame settled, pleased, and it was the pleased part that frightened her. She cleaned the axe on the grass, took up her pack and went on. For the rest of the day she kept her hands where she could see them.
+Inside her the Flame settled. It was pleased. She cleaned the axe on the grass, took up her pack and went on. For the rest of the day she kept her hands where she could see them.
 
 ---
 
@@ -156,7 +156,7 @@ Then there was a woman on the stones, curled on her side. She came awake all at 
 
 "There's no fire," said Ada. "You're safe."
 
-"In," the woman said, to herself. "And out. In, out. Be calm, Rochelle." She breathed until the coughing stopped. Then she sat back on her heels. She was tall even kneeling, brown-skinned, with her dark hair cropped close at the sides and pushed back under a band. She wore a quilted tunic of grey-blue, set with round metal studs. "No smoke," she said. "No dust. Clean air." She laughed, shakily. "I don't know how you did it, stranger. Thank you."
+"In," the woman said, to herself. "And out. In, out. Be calm, Rochelle." She breathed until the coughing stopped. Then she sat back on her heels. She was tall even kneeling, brown-skinned, with her dark hair cropped close at the sides and pushed back under a band. Her tunic was quilted, grey-blue, set with round metal studs. "No smoke," she said. "No dust. Clean air." She laughed, shakily. "I don't know how you did it, stranger. Thank you."
 
 "My name's Ada."
 

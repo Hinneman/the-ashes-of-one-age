@@ -410,8 +410,8 @@ Ideas parked:
 Close third person routes every action through the viewpoint character, and with an unnamed Ada in Ch. 1–10 that means "she" wears thin fast. The same discipline applies to every viewpoint.
 
 - **No two sentences in a row start with the viewpoint pronoun**, and at most about one paragraph in three opens with it.
-- **Cut filter verbs.** Not "she noticed it was quiet", but "It was quiet." Not "she saw the door", but "A door." Close narration already tells the reader whose perception it is. Keep a filter verb only when the act of noticing is the point ("A pause. The first one. It was worth keeping.").
-- **Let the world and the body act.** "The door gave with a long sigh." "The legs were ready." "Her thumb found it."
+- **Cut filter verbs.** Not "she noticed it was quiet", but "It was quiet." Not "she saw the door", but "A door." Close narration already tells the reader whose perception it is. Keep a filter verb only when the act of noticing is the point.
+- **Let the world and the body act.** "The door gave with a long sigh." "Her thumb found it." But **at most one thing with a mind of its own per chapter** (a hand, a fire, the sky or a piece of metal that decides, forgets, notices or has opinions).
 - **Vary openings:** a place, a time, an object, a sound. Fragments are allowed for moments of sensation and shock, sparingly.
 - **No substitute labels** such as "the girl", "the sleeper" or "the young woman" to dodge the pronoun. "Flameborn" is used only by the Flame and by others who address her.
 - Mid-sentence "she" and "her" are fine; the rule is about openings and stacking.

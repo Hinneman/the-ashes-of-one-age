@@ -34,7 +34,7 @@ She sat down next to him.
 
 "Ah," said Balthazar. He put his hand over his eyes. "Not today, my friend. I will tell you, I swear it. Only let me be awake for one day first."
 
-His voice shook. She let him have the day, and kept the question.
+His voice shook. She let him have the day.
 
 On the way home he talked about everything he saw, and above all about what was in the air. He knew each bird by its call, and stopped in the road to listen to it. She let him do it four times before she asked.
 
@@ -96,7 +96,7 @@ Planks had been laid over some of the gaps. Over the worst of them there was onl
 
 On the next piece of the road lay a cart without its wheels, and a wall of sandbags, and a row of sharpened stakes, all leaning north. She would have set them a little further back. The stakes were well behind her before she wondered who had taught her that.
 
-The other gaps took her until noon. Then there was grass under her boots, and the Spire in front of her. The tower she had seen from the arch of rock was broken, but this one was whole. It went straight up, and her eyes kept climbing and did not arrive.
+The other gaps took her until noon. Then there was grass under her boots, and the Spire in front of her. The tower she had seen from the arch of rock was broken, but this one was whole. It went straight up, so high that she had to tip her head back to find the top.
 
 The road climbed toward it, and the Scavengers had built a camp right across the road. There were rows of stakes, and torches burning in daylight, and a black flag with something white and sharp painted on it. High on the rocks, above all that, stood a platform of old planks, with another of the iron handles at its edge.
 
@@ -282,7 +282,7 @@ The next day there was a bow on the bench, plain and grey, cut from a limb that 
 
 "It isn't now," said Athalan.
 
-It was light and strange to hold, and her hands had nothing to say about it. That had not happened before. They had built a wall and tied a snare and killed a man. Each of those things had been waiting in her fingers, put there by somebody she could not remember being. The bow was not one of them. The string slapped her wrist. Her first arrow went over the lane, and her second went into the midden. If she ever learned to do it, it would be hers.
+It was light and strange to hold, and her hands did not know it. That had not happened before. They had built a wall and tied a snare and killed a man. Each of those things had been waiting in her fingers, put there by somebody she could not remember being. The bow was not one of them. The string slapped her wrist. Her first arrow went over the lane, and her second went into the midden. If she ever learned to do it, it would be hers.
 
 "Again," said Athalan. "You are smiling. Stop that. Again."
 
@@ -394,7 +394,7 @@ She had brought a stick, as the rest of them had. Now she stood in front of the 
 
 "I haven't got anybody," she said.
 
-Emily came round the fire. She did not say that it was all right. She put her own warm hand round the fingers that held the stick, and closed them tight.
+Emily came round the fire. She did not say that it was all right. Her own warm hand went round the fingers that held the stick, and closed them tight.
 
 "Then don't burn it," she said. "Keep it till you know who it's for."
 

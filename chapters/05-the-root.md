@@ -24,7 +24,7 @@ She told him, sitting on the rim of the well with a cup of water. The clearing a
 
 The hammer had stopped somewhere in the middle. When she finished, he did not pick it up again at once.
 
-"Fade," he said. He looked across the square at the altar, burning its small steady orange in the dusk. "And that's what your Flame thinks, is it."
+"Fade," he said. He looked across the square at the altar, burning its small orange in the dusk. "And that's what your Flame thinks, is it."
 
 "It said it's what was written."
 
@@ -60,7 +60,7 @@ He did not sleep that night. Half the pelts came down off the frames, and the fo
 
 In the morning there were clothes laid out on the bench under the roof.
 
-A jerkin of leather, dark and supple, cut close, with fur standing up thick at the collar against the wind, and over the chest a row of iron plates riveted on in overlapping scales. They had been other things once, and had not quite forgotten it: one still had the knuckle of a hinge at its edge, another the long curve of a ploughshare. Trousers of plain brown leather. A pair of bracers, fur at the wrist. A cap, close-fitting, leather, with a rim of fur round it like a collar for the head. And last, set side by side at the end of the bench, a pair of boots, short, the leather new and stiff and the cuffs turned down in fur.
+A jerkin of leather, dark and supple, cut close, with fur standing up thick at the collar against the wind, and over the chest a row of iron plates riveted on in overlapping scales. They had been other things once, and it still showed: one still had the knuckle of a hinge at its edge, another the long curve of a ploughshare. Trousers of plain brown leather. A pair of bracers, fur at the wrist. A cap, close-fitting, leather, with a rim of fur round it like a collar for the head. And last, set side by side at the end of the bench, a pair of boots, short, the leather new and stiff and the cuffs turned down in fur.
 
 "Put them on," Oswald said, "before I think of something to fix."
 
@@ -114,19 +114,19 @@ She went down into it.
 
 At the bottom of the hollow, ruins. Someone had paved a great floor here once and walled it, and the walls had fallen, and the floor was furred over with the pale threads and the low blue branching growth, so that she walked on it as on moss. A wheel of timber taller than a house stood over it all, still, its spokes going up into the fog. And on a plinth among the stones, a thing she stopped for: a round brazier of bronze, squat as a pot, pierced all over with holes, and in its mouth a fire. A real one. Orange, with sparks going up off it, and the holes glowing yellow, in the middle of all that blue. No one had fed it in a long time, and it had not noticed. The Flame said nothing about it, and she did not ask. The count was running.
 
-Past the brazier, someone had made a camp. Crates stood stacked on a platform of planks, and a chest with its lid thrown back and nothing in it, and barrels, and a fence of sharpened stakes leaning outward against nothing she could see. Torches stood about it on tall holders that curved over at the top like a shepherd's crook, and they burned too, but not orange. Their flames were a pale, washed blue, the colour of the fog, as if the fog had caught fire and found it did not much care for it. Whoever had built the camp had not come back for their things.
+Past the brazier, someone had made a camp. Crates stood stacked on a platform of planks, and a chest with its lid thrown back and nothing in it, and barrels, and a fence of sharpened stakes leaning outward against nothing she could see. Torches stood about it on tall holders that curved over at the top like a shepherd's crook, and they burned too, but not orange. Their flames were a pale, washed blue, the colour of the fog, as if the fog had caught fire. Whoever had built the camp had not come back for their things.
 
-Among the stakes stood one of the Fell, its back to her. It did not move. They never moved until they did.
+Among the stakes stood one of the Fell, its back to her. It did not move.
 
 She went round it, low, along the edge of the planks, one foot set down and then the other, and the new leather did not creak.
 
 In the middle of the ruins was the shaft.
 
-It went straight down, square, lined with timber gone black and soft, and down one side of it someone had built a lattice of crossed poles, lashed at every crossing, a ladder for people who did not trust ladders. Below, a long way below, there was light, and the light was blue. She hung the axe across her back and went over the edge, and climbed down, hand under hand, the poles slick under her palms, the cold in her chest ticking. The square of daylight above her shrank to a coin.
+It went straight down, square, lined with timber gone black and soft, and down one side of it someone had built a lattice of crossed poles, lashed at every crossing. Below, a long way below, there was light, and the light was blue. She hung the axe across her back and went over the edge, and climbed down, hand under hand, the poles slick under her palms, the cold in her chest ticking. The square of daylight above her shrank to a coin.
 
 At the bottom, halls.
 
-Down here, under the hills, somebody had built halls, and built them well: arches, and stairs going down between square pillars, and walls of cut stone in long courses, full to the arches with blue. The light came from the growth that crusted every ledge and from the fog itself, and it moved, slowly, as light moves at the bottom of a deep pool. Stairs led her down, and then more stairs, and her own feet on them sounded like an intrusion.
+Down here, under the hills, somebody had built halls, and built them well: arches, and stairs going down between square pillars, and walls of cut stone in long courses, full to the arches with blue. The light came from the growth that crusted every ledge and from the fog itself, and it moved, slowly, as light moves at the bottom of a deep pool. Stairs led her down, and then more stairs, and her own steps on them were much too loud.
 
 On a landing the blue growth lay thick along the foot of the wall, glowing. *Wells have things in 'em.* She took the pick off her belt, broke off a few lumps of it, and put them in the pack. It might be good for something. Oswald would know, or would say he did.
 
@@ -158,9 +158,9 @@ She went in. Past the great arm, under the horns, and the sword in both hands, a
 
 After that it was the same thing, again and again, and each time it was a little slower to turn. She never remembered all of it. The smell of it, like a cellar where something has died. Grass seed in her mouth. One blow she did not get clear of, that turned on the scrap plates over her chest and threw her down in the dead grass, the hinge-knuckle of the top plate bent in and the breath knocked out of her, the count going faster for it. In the old jacket it would have opened her. She got up. By then it was down on one knee, the blade dragging, and she did not wait for it to rise.
 
-When it was over she was kneeling beside it, and the sword was running with something that was not blood, and the blue in its chest still glowed, small and hard, as if it had not been told.
+When it was over she was kneeling beside it, and the sword was running with something that was not blood, and the blue in its chest still glowed, small and hard.
 
-Her hands were steady. That frightened her more than the thing had.
+Her hands were steady. She did not like that.
 
 ---
 
@@ -178,7 +178,7 @@ The first blow went in a hand's depth and stuck. She wrenched the axe free. The 
 
 The root parted.
 
-For a moment nothing happened. Then the root faded, trunk and arms and red light together, all in one go, and where it had stood there was nothing. Down in the rock, the listening stopped. It had not ended. It had stopped, like a dog hearing its name from very far away, lifting its head, and waiting.
+For a moment nothing happened. Then the root faded, trunk and arms and red light together, all in one go, and where it had stood there was nothing. Down in the rock, the listening changed. It was like a dog that has heard its name from very far away, and lifts its head, and waits.
 
 Then the fog went.
 
@@ -194,7 +194,7 @@ Of the lights left in the cavern, one was colder than the rest. It came from the
 
 *Take it,* said the Flame.
 
-She would not have touched it otherwise. She knelt and put her hand in where the light was, and drew it out. It was a ball of blue light, nearly white in the middle, with pale threads that curled off it like hair under water. It was the size of a heart and heavy as a stone, and cold, and it did not beat. The heat in her chest drew away from it and would not come near.
+Otherwise she would not have touched it. She knelt and put her hand in where the light was, and drew it out. It was a ball of blue light, nearly white in the middle, with pale threads that curled off it like hair under water. It was the size of a heart and heavy as a stone, and cold, and it did not beat. The heat in her chest drew away from it and would not come near.
 
 *The head also.*
 
@@ -208,7 +208,7 @@ Then the body went.
 
 It went as the one on the slope had gone, only slowly, as a big fire is slower to die than a small one. The blue came up off it like steam off hot iron dropped in water, and the clean air took it, and took the body with it, the long arms and all, until there was nothing in the grass but a heap of rust and old leather, and the long blade gone dull, and in among the rust, an axe.
 
-It was a fighting axe, not a woodsman's, made for one hand, with a square head of grey steel and a square hole cut clean through the middle of the blade, and the haft wound tight with leather. She had not seen the brute carry it. Her hand closed on it anyway, and lifted it, and the weight was so exactly right that she stood there a moment with it raised, not sure whose idea that had been.
+It was a fighting axe, not a woodsman's, made for one hand, with a square head of grey steel and a square hole cut clean through the middle of the blade, and the haft wound tight with leather. She had not seen the brute carry it. Her hand closed on it anyway, and lifted it, and the weight was so exactly right that she stood there a moment with it raised.
 
 She looked from it to the sword at her hip. The sword was scrap, honest scrap, patched dark and grey, and it had done what she asked of it, but it had taken her a dozen cuts at the backs of those knees. This was steel, and all its weight sat in the head, where it would land. It would bite deeper than the sword ever had.
 
@@ -254,7 +254,7 @@ She gave him the axe. He turned it over in his hands, as he turned everything, a
 
 "To make it lighter?"
 
-"To make it look clever." He weighed it. He ran his thumb, carefully, along the edge, and his face did something it did not want to do. "Good steel, though," he said, as if it had been got out of him with pincers, and gave it back. "Wasted on whoever had it. Go eat something. You look like death warmed up, and not much warmed. And whatever's in that pack, it's not staying by my anvil."
+"To make it look clever." He weighed it. He ran his thumb, carefully, along the edge, and he almost smiled. "Good steel, though," he said, as if it had been got out of him with pincers, and gave it back. "Wasted on whoever had it. Go eat something. You look like death warmed up, and not much warmed. And whatever's in that pack, it's not staying by my anvil."
 
 He fished in it anyway, past the head without looking at it, and came out with one of the blue lumps from the well. He held it up to the forge light and turned it over, frowning.
 
@@ -274,13 +274,13 @@ The blue went out of the cold thing like water into sand, and the head went afte
 
 The hammer came down. "Room's good. I'll want a proper workshop."
 
-Then she went across the square to the house with the notches and, with the corner of the sword's square end, cut one short mark into the doorframe, low down, below the child's. Counting things twice was a habit. Counting them at all was a beginning.
+Then she went across the square to the house with the notches and, with the corner of the sword's square end, cut one short mark into the doorframe, low down, below the child's.
 
 The rain came at last, as the sky had been promising for days, and drummed on the roof, and the forge hissed and grumbled under it, and Oswald worked, and talked to the metal, and sometimes to her, and sometimes to nobody in particular. About charcoal. About the capital. About the right way to quench a blade and the wrong way and the ways in between. About boots.
 
 Her back against the dry wall under the roof, the new axe and the sword across her knees, she listened.
 
-It was a long while before she noticed that the Flame had not said anything in hours. It had not needed to. There was another voice now, an outside one, with gravel in it, complaining about the bellows. The warmth in her chest was still there, steady as ever. But it had company.
+It was a long while before she noticed that the Flame had not said anything in hours. It had not needed to. There was another voice now, an outside one, with gravel in it, complaining about the bellows. The warmth in her chest was still there. But it had company.
 
 She fell asleep to the sound of the hammer, and for the first time, did not face the door.
 

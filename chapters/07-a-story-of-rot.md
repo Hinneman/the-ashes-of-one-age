@@ -70,7 +70,7 @@ The Fell on the slope had been things of the fog, and so had the brute in the we
 
 She looked at her hands.
 
-They were steady. They had been steady in the well, and that had frightened her. This was worse. It was not that they were steady. It was that they had known how. The axe had gone where it went the way a needle goes where the hand sends it, because the hand had done this before. More than once. Many times, maybe. Somewhere, in a time she could not remember, with people whose faces she would never be able to give back.
+They were steady. They had been steady in the well, and that had frightened her. This was worse, because they had known how. The axe had gone where it went the way a needle goes where the hand sends it, because the hand had done this before. More than once. Many times, maybe. Somewhere, in a time she could not remember, with people whose faces she would never be able to give back.
 
 Who they had been, she did not know. Whether they had deserved it. Whether she had.
 
@@ -166,13 +166,11 @@ A long pause.
 
 "Which one's true?"
 
-The Flame did not answer. In the Sanctum it had not wanted to; now it could not. This was the silence of something that did not know, and had not expected to be asked, and did not like finding out that it did not know.
-
-She waited. Then she stopped waiting.
+The Flame did not answer. In the Sanctum it had not wanted to. This time, she thought, it did not know.
 
 "Then I'll keep this one," she said.
 
-She did not know where that had come from. It was not the Flame's; she could feel the Flame very still and very careful, as it had been in the hall in the cliff. It was not the body's. The body knew winch handles, and axes, and how to close a dead man's eyes. It did not know this. This was her own, made up standing in a meadow beside the fog, out of two stones and two dead men and a queen's sunset and a woman who was not surprised. Whether she was allowed, she was not sure. She did it anyway.
+She did not know where that had come from. It was not the Flame's, and it was not the body's. Whether she was allowed, she was not sure. She did it anyway.
 
 The Flame said nothing. But it did not say no.
 

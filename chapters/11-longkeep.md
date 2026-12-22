@@ -48,7 +48,7 @@ The rest of the page was short. One of the Ancients had come, the first that the
 
 After that page there were only the stubs of others, cut out close to the spine.
 
-On the wall behind the chair hung a sheet of stiff paper, held by four nails. It was in the same steady hand. At the head of it was drawn a shape that she had seen on a dead man's ring, and that Athalan's finger had followed round the empty holes on her jacket. Under the shape stood a list of names. Beside each name was the number of a bed.
+On the wall behind the chair hung a sheet of stiff paper, held by four nails. It was in the same hand. At the head of it was drawn a shape that she had seen on a dead man's ring, and that Athalan's finger had followed round the empty holes on her jacket. Under the shape stood a list of names. Beside each name was the number of a bed.
 
 Some of them had a small cross in the margin. There were only a handful of them.
 
@@ -56,7 +56,7 @@ She began to read them aloud, from the top, because they had waited a long time 
 
 "First bed, Tom Arrow. Second bed," she read, "Ada Hale."
 
-She had said it before her eye got to the end of it. And it had not come out like the others. The others she had read. This one had been called across a yard, at dusk, by somebody with flour on their hands, a thousand times. There was no face. There was not even a voice. There was only the way it was said, with the weight on the front of it, and her own mouth had known how.
+She had said it before her eye got to the end of it. And it had not come out like the others. The others she had read. This one had been called across a yard, at dusk, over the creak of a well rope, a thousand times. There was no face. There was not even a voice. There was only the way it was said, with the weight on the front of it, and her own mouth had known how.
 
 There was a cross next to it.
 
@@ -260,7 +260,7 @@ She remembered. It was dark, and she was sitting inside the vault, with cold sto
 
 "And that's our bread," said somebody else.
 
-That was all. But it was hers. It was the first real memory she had, and it was of this bridge. She had sat in the vault with her company and listened while the captain blew it up.
+It was the first real memory she had, and it was of this bridge. She had sat in the vault with her company and listened while the captain blew it up.
 
 Then the road moved under her, and she was back.
 

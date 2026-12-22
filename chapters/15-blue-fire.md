@@ -56,7 +56,7 @@ The older man set his cup down on the hearthstone, very carefully, and said noth
 
 "Not that I saw." The young one turned back to the fire. "Not that I waited to see."
 
-The bowl was empty. She put two coins beside it, more than the soup was worth and less than she owed, and stood up.
+The bowl was empty. She put two coins beside it, more than the soup was worth, and stood up.
 
 "There's a room," said Martha. "A bed, at least. I can give you that. You'll not want to be out there, with all this."
 
@@ -114,7 +114,7 @@ A woman knelt in front of the gate with her hands together, asking the Ancients 
 
 The outer gate went next. It was out of sight from her roof, but she heard it. There was no crash. There were chains, the long rattle of a winch turning, the sound she had woken to every morning of her first week here, when the gate went up for the carts. Halfway, the rattle stopped. Nobody had broken the gate. Somebody had opened it. The crowd heard it too. It broke and ran for the side streets, and the woman at the gate stayed on her knees. Then came a sound Athalan knew from parade grounds and muddy roads. Boots, hundreds of them, in step.
 
-They came up the road into the square like water through a broken dam. The street was full of steel from one row of houses to the other, and it kept coming, and none of them shouted. That was the worst of it. The North she had marched with had always shouted, going in. These men came on with no sound but their boots, and under the rims of their helmets their eyes were blue.
+The street was full of steel from one row of houses to the other, and it kept coming, and none of them shouted. That was the worst of it. The North she had marched with had always shouted, going in. These men came on with no sound but their boots, and under the rims of their helmets their eyes were blue.
 
 Most of the crowd had reached the side streets. She did not look at the rest.
 
@@ -122,7 +122,7 @@ Then the ranks opened in the middle of the square, and a man walked into the spa
 
 She had seen Lord Vorgoth once, six years ago, at a review, from the back of the ranks. Even without that, she would have known him now. Nobody stood near him. The soldiers had left a ring of bare cobbles round him, much wider than respect needed. None of them looked at him, and the ring did not grow smaller.
 
-Sixty paces, she judged, a shot from above, with no wind to speak of. She had made harder shots for smaller reasons. But a walking man was a poor mark, so she waited for him to stand still.
+Sixty paces, she judged, a shot from above, with no wind to speak of. She had made harder shots. But a walking man was a poor mark, so she waited for him to stand still.
 
 He stopped in the middle of the ring and began to speak. She could hear it under the boots, low and steady, in no tongue she had ever heard. Over the square the haze from the fires drew together into a veil. Strips of blue light moved in it, and went out, and came again somewhere else.
 
@@ -158,7 +158,7 @@ When she looked again, blue fog was pouring up out of the crack. Something dark 
 
 The tall commander turned to his men and lifted a hand, and walked into the fog. They followed him without a sound. They believed him, because he went first. Behind them the next company went in, and the next. Where the fog thinned, she saw the ranks part round the crack and close again beyond it. On the far side of the square she saw them come out of the fog, still in step, and go on down the street toward the harbour.
 
-The roof shook under her. Somewhere below the square something made a long, low sound, deeper than the boots, deeper than anything she had a name for. A tile slid past her and went over the edge.
+The roof shook under her. Somewhere below the square something made a long, low sound, deeper than the boots. A tile slid past her and went over the edge.
 
 She gathered the arrows and left by the second way, over the roofs.
 
@@ -169,9 +169,6 @@ She never knew whether it had been him.
 She had sworn on her brother's honour, and she had let the Lord go for her brother's sake. Whether that made it better or worse, she did not know.
 
 In her book, inside the back cover, lay a letter that nobody would carry, to a man she had not shot. The one to her brother lay under a stone above a valley of fog, where he had never come.
-
-The shot she had not taken she carried out of the city, while it burned blue behind her. Years later, she carried it into the vault.
-
 ---
 
 [← 14. The Spiral](14-the-spiral.md) · [Contents](README.md) · [16. The Pike →](16-the-pike.md)

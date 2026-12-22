@@ -4,9 +4,9 @@
 
 West was the way the shadows pointed in the morning, so she went the way the shadows pointed.
 
-For the first mile her hand kept going to the sword. Not to draw it; only to see if it was still there, the way a tongue goes to a chipped tooth. It was always still there. After a while the hand stopped asking and rested on the pommel instead, and the walk changed under it: a longer stride, the shoulders squared against the weight on the hip. The body had worn a sword before. It had opinions about how.
+For the first mile her hand kept going to the sword. Not to draw it; only to see if it was still there, the way a tongue goes to a chipped tooth. It was always still there. After a while the hand stopped asking and rested on the pommel instead, and the walk changed under it: a longer stride, the shoulders squared against the weight on the hip. The body had worn a sword before.
 
-The feet had fewer opinions, and more complaints. The track along the foot of the cliff was stony, and twice she trod on something that made her stop and stand on one leg and say a word she had heard Oswald use about the bellows.
+The feet were not happy. The track along the foot of the cliff was stony, and twice she trod on something that made her stop and stand on one leg and say a word she had heard Oswald use about the bellows.
 
 The land west of the village was kinder than the land east. There was no gorge of blue this side. The fog was far off to the left, a pale band along the low ground where the valley ran down toward the south, and up here the cliffs came down in long grey steps furred with green, and between them the ground ran broad and grassy under trees as big as houses, all in full leaf. Bees worked in the clover. It was hard, in a place like that, to keep remembering to be careful, and she kept remembering anyway.
 
@@ -28,7 +28,7 @@ The first she met with a short chop, and that was all it took. The second went p
 
 She wiped the blade on a rag of curtain. Her sword's first blood, and it was rat. Oswald would have something to say about that.
 
-Light came down through a hole in the roof onto the table. She stood in the kitchen among the fallen plaster while her eyes went round the walls on their own, low down, at about the height of a child, looking for something. They did not find it. There were no notches on this doorframe. She went out again and left the question in the kitchen.
+Light came down through a hole in the roof onto the table. She stood in the kitchen among the fallen plaster while her eyes went round the walls on their own, low down, at about the height of a child, looking for something. They did not find it. There were no notches on this doorframe. She went out again.
 
 ---
 
@@ -50,7 +50,7 @@ She did not stop. Nor did she look away. Her heart was going hard.
 
 He laughed, and turned back to the fire, and she was past the gate, and past the end of the stakes, and the track bent away round the next shoulder of rock, and the singing dropped behind her and was gone.
 
-Only then did her hands start to shake. She let them. They had earned it.
+Only then did her hands start to shake.
 
 ---
 
@@ -68,7 +68,7 @@ She stood at the rail and looked at the place where it had landed, and then down
 
 Not wings. A frame, though. Hide, on a frame, as a sail sits on a mast. If the air would hold a bird —
 
-It was a mad thought, and it stayed with her all the way back along the cliff and all the way down the steps, and it was still there, quiet, at the bottom. She kept it.
+It was a mad thought, and it stayed with her all the way back along the cliff and all the way down the steps, and it was still there, quiet, at the bottom.
 
 ---
 
@@ -126,7 +126,7 @@ She stood where she was for a while.
 
 "Is that what you think? Of us?"
 
-The heat in her chest went still. It had been asked a question it did not expect, by someone it had not expected to ask it.
+The heat in her chest went still.
 
 *It is what was written,* it said finally.
 
@@ -134,7 +134,7 @@ She let it go, because something else was happening.
 
 It began behind her eyes as an ache, and became a picture, and then something closer than a picture, like knowing where her own hands were in the dark. The land was in her: this side of it, the valleys she had walked and the ones she had not, folded and laid out. And in the land, here and there, there were points of warmth.
 
-One to the north, high up, among rocks. Two to the west, beyond the wood, close together. One far to the south, very faint. Others, further off, at the very edge of where she could feel. Places where fire still burned. Small, old, steady, like the altar's glow, and like the altar's glow they burned without eating anything, and they were waiting.
+One to the north, high up, among rocks. Two to the west, beyond the wood, close together. One far to the south, very faint. Others, further off, at the very edge of where she could feel. Places where fire still burned. Small and old, like the altar's glow, and like the altar's glow they burned without eating anything, and they were waiting.
 
 *Shrines,* said the Flame, in its own voice again, the near one. *Sanctums. Where our kin once kept the fire, and where some of it is kept yet. Thou knowest them now. Thou shalt have need of them.*
 
@@ -156,7 +156,7 @@ Vettel was not using his boots. He had walked them as far as they would go for h
 
 "I'm sorry," she said, and did not know if it was for the boots or for the stone.
 
-They came off him easier than she wanted. Her feet went into them with a stiffness that would ease, and she stood and walked a few steps across the clearing and back, and the ground under her stopped being an enemy. She laced them crossways up the shin.
+They came off him easier than she wanted. Her feet went into them with a stiffness that would ease, and she stood and walked a few steps across the clearing and back, and the stones no longer hurt. She laced them crossways up the shin.
 
 Then she gathered stones from the edge of the clearing, as many as she could carry, and laid them over him one by one, as her hands had laid the stones of the altar. It took longer than she could spare. When she had finished there was a low cairn along the foot of the platform, and the book under the top stone where the rain would not get at it, and the dark slab standing over all of it.
 
@@ -168,7 +168,7 @@ The steps were worse going up than coming down, and the boots better than she ha
 
 The sun went down behind her while she was still on the cliff track. Far off to the right, in the low ground, the fog began to shine. She lengthened her stride.
 
-The Flame was quiet. But behind her eyes, steady, the points of warmth sat where they had been put: north, and west and west, and far south, and the faint ones at the edge.
+The Flame was quiet. But behind her eyes the points of warmth sat where they had been put: north, and west and west, and far south, and the faint ones at the edge.
 
 And one more, ahead of her now, low down at the foot of a cliff. Small and steady and orange, with a well beside it, and a forge going under a crooked roof.
 

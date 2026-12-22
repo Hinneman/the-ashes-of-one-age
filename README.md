@@ -40,3 +40,13 @@ After numerous iterations (check the git history), I found the chapters to work 
 | [source/chronicle-of-embervale.md](source/chronicle-of-embervale.md) | *Chronicle of Embervale*, a retelling of the game's lore that the novel draws on. |
 
 Spoilers: the planning documents and the chronicle cover the whole story, including the ending.
+
+## Printing the booklet at home
+
+`the-ashes-of-one-age-booklet.pdf` puts the A5 pages two to each A4 side, in the order needed for folding.
+
+1. **Print** on A4, double-sided, **flipped on the short edge** (some printers call it short-edge binding or "flip up"), at **actual size**: turn off "Fit to page" and "Shrink to fit". Print the first four sheets as a test; if the backs come out upside down, switch to the other flip edge.
+2. **Fold in groups.** Take the printed sheets four at a time, in the order they came out, and fold each group of four in half together, so the sheets sit inside one another like a small magazine. Each group makes 16 pages in order. The last group may be thinner.
+3. **Stack the groups** one behind the other, not inside each other, with all the folds on the same side.
+4. **Bind** along the folds: glue, sew or clamp them.
+5. **Cover:** measure the thickness of the stacked groups, build the A3 cover with that spine width (`python book/build_cover.py --a3 --spine-mm <mm>`), print it one-sided on A3 landscape at actual size, cut it out at the crop marks, and wrap it round the book.

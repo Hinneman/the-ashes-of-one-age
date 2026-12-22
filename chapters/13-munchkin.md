@@ -202,7 +202,7 @@ She knew Corso.
 
 "I know." He said it simply. "That's why I have to be there."
 
-She had an answer to that, kept ready since the day the proclamation came. When she opened her mouth to give it, she found that it was the answer of someone who had no forty men.
+She had an answer to that, kept ready since the day the proclamation came. When she opened her mouth to give it, she found that it would only do for someone who did not have forty men.
 
 "I read papers," she said instead. "I'm good at it."
 

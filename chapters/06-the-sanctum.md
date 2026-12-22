@@ -4,7 +4,7 @@
 
 The rain had gone in the night, and taken the dust with it, and in the morning the whole square smelled of wet stone and charcoal. Oswald was already out in it, pacing.
 
-He paced from the corner of the lean-to to the last house on the lane, and counted under his breath, and turned, and paced back, and every so often stopped to drive a stick into the turf and look at it as if it had said something rude. There were six sticks by the time she had drawn the first bucket. They stood in a ragged square out on the slope, well beyond where the altar's glow had reached two days ago, and well inside where it reached now.
+He paced from the corner of the lean-to to the last house on the lane, and counted under his breath, and turned, and paced back, and every so often stopped to drive a stick into the turf and frown at it. There were six sticks by the time she had drawn the first bucket. They stood in a ragged square out on the slope, well beyond where the altar's glow had reached two days ago, and well inside where it reached now.
 
 "Workshop," he said, before she could ask. "Proper one. Walls, a door, a chimney that draws. I'm not hammering under a lean-to for the rest of my life, kid. You said there was room."
 
@@ -16,7 +16,7 @@ She did not answer that, because the heat behind her breastbone had shifted its 
 
 *Flameborn.*
 
-She set the bucket down on the rim of the well. Across the square the altar burned as it always did, small and steady and orange in the wet morning, eating nothing.
+She set the bucket down on the rim of the well. Across the square the altar burned as it always did, small and orange in the wet morning, eating nothing.
 
 *We would be more.*
 
@@ -28,7 +28,7 @@ She set the bucket down on the rim of the well. Across the square the altar burn
 
 *There are sparks yet in the land. In the places where our kin kept the fire, some of it was kept so well that it burneth still, and in it, sparks. Bring us one.*
 
-She did not have to ask where. West, past the last house and the end of the lane and the long fall of the cliffs, they were there behind her eyes as they had been since the afternoon at the stone: the warm points, small and old and steady. Two of them in the west, beyond the wood, close together.
+She did not have to ask where. West, past the last house and the end of the lane and the long fall of the cliffs, they were there behind her eyes as they had been since the afternoon at the stone: the warm points, small and old. Two of them in the west, beyond the wood, close together.
 
 *Thou knowest them,* said the Flame, and it sounded, if anything, pleased.
 
@@ -50,7 +50,7 @@ The bones were the easy part. There had been hophare for supper eleven nights ou
 
 "Whose?"
 
-"Mine. Someday." He watched her take five of the pelts down, the best five, and his face did several things in turn. "There's a winter coming, you know. There's always a winter coming."
+"Mine. Someday." He watched her take five of the pelts down, the best five, and did not look happy about any of them. "There's a winter coming, you know. There's always a winter coming."
 
 "I'll snare more."
 
@@ -68,7 +68,7 @@ The stone stood where it had stood, and its face was blank. No signs. Nothing gl
 
 "I'm going to see where they lived," she told it. "The ones who wrote it."
 
-The cairn said nothing. Neither did the Flame. But the heat in her chest had gone quiet and careful, as it had the first time she stood here, and she understood that it did not like her talking to the dead man about its kin. She took her hand away without apologising. That was new, and she noticed it, and walked on.
+The cairn said nothing. Neither did the Flame. But the heat in her chest had gone quiet and careful, as it had the first time she stood here, and she understood that it did not like her talking to the dead man about its kin. She took her hand away without apologising, and walked on.
 
 Beyond the wood the land closed in again. A cleft opened in the cliffs, narrow, the track running up the floor of it between walls of grey rock hung with green, so high on either side that the sky was a strip. Up at the top of the cleft the evening sun lay gold along the rock; down at the bottom it was already dusk. The warm point was ahead of her now, close, near enough to feel, like a hearth across a room with your eyes shut. She did not stop. The dark was coming, and the Fell came out with the dark, and the warmth ahead was nearer than any roof behind her.
 
@@ -100,7 +100,7 @@ She looked at the axe. There was nothing on it to speak of; it had gone through 
 
 The doors gave under her good hand, heavier than they looked, and swung in without a sound.
 
-Inside, it was warm. That was the first thing, before her eyes had come round from the dusk outside: a warmth like the altar's, steady and dry, that did not come and go with a draught. Then the light. Bronze lamps hung on chains from the walls all round, and in every one of them a fire was burning, a real one, orange and alive, and nobody had lit them, and nobody had fed them, and they burned.
+Inside, it was warm. That was the first thing, before her eyes had come round from the dusk outside: a warmth like the altar's, dry, that did not come and go with a draught. Then the light. Bronze lamps hung on chains from the walls all round, and in every one of them a fire was burning, a real one, orange and alive, and nobody had lit them, and nobody had fed them, and they burned.
 
 It was one great hall. The walls went up and up into the cliff, dark stone banded with bronze, and on the stone, inlaid in bronze so that they caught the lamplight, were circles: hundreds of them, large and small, overlapping, crossing each other, spreading over the walls like rings on a pond in the rain. Round the edges of the floor the stone came down in steps, broad and low, as if for people to sit on, and on the steps stood urns of bronze with their lids on, and lattices of dark wood fitted into the walls behind them, and in the lattices more small fires, guttering pinkish in the corners. The floor was paved in great square slabs. Her boots on it were the only sound.
 
@@ -168,7 +168,7 @@ The hall was very quiet. The lamps burned on their chains. Behind her the violet
 
 "Is that what I am?" she said. "Some of it?"
 
-The Flame did not answer. She had asked it something it did not want to answer, and it knew she knew.
+The Flame did not answer.
 
 She closed her hand, gently, the way you would close it on a moth, and the light lay warm against her fingers and did not mind. Then she put it into the pack and closed the flap over it.
 
@@ -188,7 +188,7 @@ The rest the Flame wanted, she gathered on the way home, and none of it was hard
 
 The last thing was the liquor of the fog.
 
-She found the edge of the blue in the late afternoon, below the cliffs, where the land fell away into a long valley and the Shroud lay in the bottom of it like milk in a dish. Where it met the grass, things grew that did not grow anywhere else: great round balls of dark grey fungus, each one bigger than a barrel, crowded together in clumps, on a floor of pale threads and the low blue growth. She went in among them a few steps. The count started behind her breastbone, cold and familiar. She cut into the nearest ball with the edge of the new axe, and it was soft as rotten wood under the skin, and what came out of it was thick and wet and smelled of copper and cellars. She put it in the pack with the rest, and was reaching for the next ball when she heard it.
+She found the edge of the blue in the late afternoon, below the cliffs, where the land fell away into a long valley and the Shroud lay in the bottom of it like milk in a dish. Where it met the grass, things grew that did not grow anywhere else: great round balls of dark grey fungus, each one bigger than a barrel, crowded together in clumps, on a floor of pale threads and the low blue growth. She went in among them a few steps. The count started behind her breastbone, cold and familiar. She cut into the nearest ball with the edge of the new axe, and it was soft as rotten wood under the skin, and what came out of it was thick and wet and smelled of copper and cellars. Into the pack it went with the rest. She was reaching for the next ball when she heard it.
 
 It was far off, down in the valley, deep in the blue. A scrape, like a blade drawn along stone, and then no more.
 
@@ -236,7 +236,7 @@ And something went into her.
 
 It came as the warmth had come in the well, but more, and from everywhere at once. Into her chest first, where the Flame lived, and it was as if a room in there had been opened up that she had not known was shut. Then out along her arms, into her back, into her legs. She took a breath and it went on going in, deeper than breath had ever gone, and when she let it out she knew without trying that she could hold the next one longer. In the blue, it would last. The knowledge was simply there, as the count was.
 
-Then the motes were thinning, and the flame was settling, and the altar was burning as it had before: small, steady, orange.
+Then the motes were thinning, and the flame was settling, and the altar was burning as it had before, small and orange.
 
 But not quite as it had before. There was a pink in it now, low down at the heart, that had never been there.
 
@@ -258,7 +258,7 @@ He went back to his pot. She stayed.
 
 *It is home,* said the Flame. Its voice had changed again. It was fuller, and nearer, and there was more of it, as if it had grown into a bigger room and was still finding the corners. *It is us. We are more.*
 
-She stood with her hands at her sides and listened to it, and did not know whether it sounded glad, or whether glad was even a word for it.
+She stood with her hands at her sides and listened to it, and did not know whether it sounded glad.
 
 Then she went to the well and drew a bucket for the morning, and it came up so fast and light that it swung on the rope and slopped over her boots, and she stood looking at it.
 

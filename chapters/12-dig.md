@@ -36,7 +36,7 @@ The Flame did not answer at once.
 
 Wooden stairs went down the sides of the shaft in square turns, from one platform to the next. At the bottom the Fell were waiting, as they had waited at the other two.
 
-She had noticed something at the second well. When one of the Fell died, down there in the blue, it burst into light as they always did, and the light drifted past her. And each time the cold in her chest drew back a little. It was one breath, no more than that. But it was a whole breath, and it was hers.
+She had noticed something at the second well. When one of the Fell died, down there in the blue, it burst into light as they always did, and the light drifted past her. And each time the cold in her chest drew back a little. It was one breath, no more than that.
 
 So now she did not go round them.
 
@@ -68,13 +68,13 @@ Her breath was nearly finished, and nothing else down here was near enough to ta
 
 She stepped out again. This time she did not look at the eyes, or at the hands that were opening. She looked only at the blue light in the middle, and let the arrow go, and then, because there was no time to hide, another one.
 
-The smoke went out from under it, and it came down, slowly at first, and then all at once. Ada was there before it could get up. The axe knew where to go.
+The smoke went out from under it, and it came down. Ada was there before it could get up. The axe knew where to go.
 
 Then the light came. It was not one breath. It was all of them. It came up round her, blue and gold together, and went on and on, and filled her down to the soles of her feet. She stood in it with her eyes shut, and her arms had opened by themselves.
 
 When it was over, her face was wet. She wiped it, and did not think about why.
 
-Where it had fallen lay a red stone, as big as the top of her thumb, in a ring of dark metal. It was still warm. She did not know what it was. She put it in her pocket anyway.
+Where it had fallen lay a red stone, as big as the top of her thumb, in a ring of dark metal. It was still warm. She did not know what it was, but she put it in her pocket anyway.
 
 She cut the root with the felling axe, and it faded, and the grass came up green.
 

@@ -46,7 +46,7 @@ He had been watching it on and off for three days, she realised, the way a man w
 
 "It's true a lot."
 
-He grunted, and something in the grunt was almost a laugh. "Well, whatever it is, it won't move metal. And wood won't do either, not for a forge. Burns too cool and too dirty. Charcoal, kid. We want charcoal, and plenty of it."
+He grunted, and the grunt was almost a laugh. "Well, whatever it is, it won't move metal. And wood won't do either, not for a forge. Burns too cool and too dirty. Charcoal, kid. We want charcoal, and plenty of it."
 
 So before the forge there was a kiln, and the kiln took the next day. They built it at the edge of the square, out of the wind: a dome of fieldstone as tall as she was, plastered thick and smooth with clay from the slope until no stone showed, with an arched door at the bottom, a slab to close it, and a few small holes pierced near the top. Into it went the wreck of the village, stood on end as Oswald showed her: roof boards too rotten to build with, broken shutters, the one-legged table from the house with the notches. It filled a third of the dome.
 
@@ -102,7 +102,7 @@ On the second night he spoke out of the dark without lifting his hand from the c
 
 "Swung at something that meant it." The kiln ticked as one side of it cooled. "Most folk, first time, they shut their eyes. Or they swing at where a thing was. You swung at where it was going to be."
 
-She went back over it: the branch, the jar in her shoulder, the feet in the grass. She had not thought about any of it at the time.
+She went back over it: the branch, the jar in her shoulder, the feet in the grass. At the time she had not thought about any of it.
 
 "I don't know."
 
@@ -136,7 +136,7 @@ On the third morning he pulled the slab away and raked out what was inside: blac
 
 The forge took more. Stone again: a hearth of fieldstone at waist height under the lean-to, with one broad flat slab on top and a hollow in the slab for the coals. But the hollow wanted an iron grate, and Oswald wanted tongs, and those came out of the scrap pile, which he watched go down with the face of a man paying a debt. Then timber from the fallen beams, for a trestle to set the bellows on beside the hearth, and last of all the charcoal. By dusk it was lit, and the coals went from black to red to a yellow that hurt to look at. Then he put the metal scraps into the fire, and the old metal went red, then orange, then a clean bright yellow, and he forgot about her entirely.
 
-She worked the bellows. He worked the scrap. By the third heat her arms had the rhythm before he called for it, and he stopped calling. The hammer went up and came down, up and down, a sound like a heartbeat that had decided to be heard, and the yellow metal moved under it into the shape he was giving it. Sparks went up past the edge of the roof into the dark and did not come down.
+She worked the bellows. He worked the scrap. By the third heat her arms had the rhythm before he called for it, and he stopped calling. The hammer went up and came down, up and down, a sound like a heartbeat, and the yellow metal moved under it into the shape he was giving it. Sparks went up past the edge of the roof into the dark and did not come down.
 
 By midnight there was an axe: a felling axe, the head heavy and plain and very sharp, on a haft cut from the grey branch she had carried out of the Shroud. Oswald had weighed that in his hands too, frowning. "Hard as horn," he had said. "Won't rot, I'll wager. Wish I didn't know why." Beside it lay a pick, narrow in the head and plain as the axe, on a haft of the grey limb from the fog's edge. "For stone," Oswald said, "and for whatever's in the stone. A smith who has to beg for his metal is no smith." By dawn there was something else.
 
