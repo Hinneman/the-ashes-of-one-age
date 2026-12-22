@@ -77,4 +77,11 @@ jobs:
         if: github.ref_type == 'tag'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "$GITHUB_REF_NAME" dist/*.pdf --title "$GITHUB_REF_NAME" --generate-notes
+        # A release made by hand also creates the tag, which starts this run:
+        # leave that release and its files as they are.
+        run: |
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            echo "Release $GITHUB_REF_NAME already exists; nothing attached."
+          else
+            gh release create "$GITHUB_REF_NAME" dist/*.pdf --title "$GITHUB_REF_NAME" --generate-notes
+          fi

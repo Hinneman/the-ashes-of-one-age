@@ -8,7 +8,7 @@ Ada stood at the top of the Blackmire's Spire and got her breath back. It had be
 
 "Below which roots?"
 
-All she could see was trees. She had thought that the trees of the Revelwood were big, but these stood over them as a house stands over its fence. Their crowns made a roof over the whole valley. Here and there it had a hole, and at the bottom something black shone.
+All she could see was trees. She had thought that the trees of the Revelwood were big, but these stood over them as a house stands over its fence. Their crowns made a roof over the whole valley. Here and there it had a gap, and at the bottom something black shone.
 
 *A soft voice,* said the Flame. *It soundeth like wind chimes. There is a city of ours that went down into the mire, and she is under it, and she singeth.* It listened. *Go and let her out.*
 
@@ -30,7 +30,7 @@ She tightened the strap at her side. The breastplate was the first thing to come
 
 "Then it'll go green slower."
 
-She went to the edge, opened the glider, and went down through one of the holes in the roof.
+She went to one of the openings, opened the glider, and went down through a gap in the treetops.
 
 ---
 
