@@ -9,11 +9,6 @@ Everything the sources don't settle that is still open, one section per chapter.
 
 ## Written chapters
 
-### Ch. 1, 9, 11 (and 32): Arkwright's ring
-
-- [ ] **Q115.** 📷 Where is the Sigil Ring of the Elder Guard (engraved "Captain Arkwright") found? A player's YouTube video, "The full story of Enshrouded" (at 0:04:14), kills a Fell in the Shroud under the Braelyn Bridge and gets a ring from it, and takes the Fell to be Arkwright. A second video, Embr's "Enshrouded 1.0: The Story So Far" (at 0:32:44), agrees: "If you head down into the shroud from Longkeep, you can loot Captain Arkwright's ring from what remains of him." Is it that ring, does it always drop there, and does that Fell look like a soldier? Now: the ring is on the hand of the dead guard sitting at the vault door (Ch. 1, 9; Ch. 32 buries him), and Arkwright's fate is left open (Ch. 11: "Where he and his soldiers had gone, the page did not say").
-Answer: you get it from a random Fell under the bridge, Fell don't look like soldiers
-
 ## Coming chapters
 
 ### Ch. 7–17: the gear plan (bible §11, "Gear and growth plan")

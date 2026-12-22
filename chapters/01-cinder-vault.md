@@ -58,7 +58,7 @@ At the end of the hall a passage led out between two great round discs of bronze
 
 The guard was sitting beside the doorway.
 
-He had been sitting there a long time. Propped against the wall, legs out in front of him, in a breastplate gone green at the rivets, and what was left inside the armour was bone and leather and little else. His sword lay across his knees. One gauntlet had fallen away, and the hand inside was only bones, with a heavy signet still on one finger, dark with tarnish.
+He had been sitting there a long time. Propped against the wall, legs out in front of him, in a breastplate gone green at the rivets, and what was left inside the armour was bone and leather and little else. His sword lay across his knees. One gauntlet had fallen away, and the hand inside was only bones.
 
 He was facing the doorway. Not the hall, not the vessels. The way in.
 

@@ -68,7 +68,7 @@ Across the room stood the door, a slab of the same dark stone, half open. Grey d
 
 The guard was sitting beside it.
 
-He had been sitting there a long time. Propped against the wall, legs out in front of him, in a breastplate gone green at the rivets, and what was left inside the armour was bone and leather and little else. His sword lay across his knees. One gauntlet had fallen away, and the hand inside was only bones, with a heavy signet still on one finger, dark with tarnish.
+He had been sitting there a long time. Propped against the wall, legs out in front of him, in a breastplate gone green at the rivets, and what was left inside the armour was bone and leather and little else. His sword lay across his knees. One gauntlet had fallen away, and the hand inside was only bones.
 
 He was facing the door. Not the room, not the shell. The door.
 
@@ -129,7 +129,7 @@ So she went. Not because the voice had said to, or not only that. It was the nex
 
 **Seeds planted for later**
 - **The cut-away badge** belongs to Arkwright's Elder Guard. Athalan names the sigil in Ch. 9, the roster confirms it in Ch. 11, and Ch. 29 shows Arkwright cutting it off.
-- **The guard at the door,** with his signet ring and his face to the door, stays ambiguous (outline, open items). Ada buries him in Ch. 32. "Held, then" is Arkwright's order coming back to her without her knowing it.
+- **The guard at the door,** with his face to the door (no ring: Q115), stays ambiguous (outline, open items). Ada buries him in Ch. 32. "Held, then" is Arkwright's order coming back to her without her knowing it.
 - **The tallies.** Days counted by whoever stayed outside the vessels (bible §6): neat at first, then shaky, stopping mid-group. No numbers: nothing in the story pays a count off.
 - **The crooked bluejay** is the first appearance of the motif that ends the book with a straight flight.
 - **The farmstead** with its well, visible from the vault door, becomes the base. *(Superseded: the base is now Longkeep, the village below the vault, with a working well; see bible §9.)*
