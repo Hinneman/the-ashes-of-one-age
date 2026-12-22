@@ -9,6 +9,13 @@ Everything the sources don't settle that is still open, one section per chapter.
 
 ## Written chapters
 
+### Ch. 17: A Signal to the Worthy
+
+- [ ] **Q118.** 📷 What does Valory look like (hair, skin, clothes, her instrument)? Now: only "broad and sturdy, with a farmer's hands", from her own notes.
+- [ ] **Q119.** 📷 What does Braelyn look like? Now: nothing is said, apart from a leather coat on her bones.
+- [ ] **Q120.** Is the blue mist in Braelyn's temple Shroud (does the time run down in it)? Now: Ada doesn't know, and keeps out of it.
+- [ ] **Q121.** 📷 Emily's cooking station with the kettle. Now: "a real hearth, waist-high and built of stone, and the kettle hung over it".
+
 ## Coming chapters
 
 ### Ch. 7–17: the gear plan (bible §11, "Gear and growth plan")
@@ -16,7 +23,7 @@ Everything the sources don't settle that is still open, one section per chapter.
 Needed before the paragraphs marked "add" are written into the drafted chapters, and before Ch. 17.
 
 - [ ] **Q109.** 📷 Athalan's hand spindle and the armour it gives (Ch. 12, 16): where in the Revelwood is the abandoned hunter's camp (is it the hunter's cabin of Ch. 12?), what does the spindle look like, and which armour set does the Hunter make with it? Its looks.
-- [ ] **Q110.** 📷 The first smelter pieces (Ch. 17): which **weapons** does Oswald make once the smelter stands (copper, bronze)? Their looks. (The armour is answered under Q106: the Tank and Adventurer sets.)
+- [ ] **Q110.** 📷 The first smelter pieces (left out of Ch. 17; for a later chapter): which **weapons** does Oswald make once the smelter stands (copper, bronze)? Their looks. (The armour is answered under Q106: the Tank and Adventurer sets.)
 
 ### Ch. 18: Soot
 

@@ -208,4 +208,4 @@ Before bed Ada took a knife to the doorframe of the house with the notches, and 
 
 ---
 
-[← Hands](16b-hands.md) · [Contents](README.md)
+[← 17. A Signal to the Worthy](17-a-signal-to-the-worthy.md) · [Contents](README.md)

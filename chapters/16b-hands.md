@@ -55,4 +55,4 @@ I do not need to
 
 ---
 
-[← 16. The Pike](16-the-pike.md) · [Contents](README.md)
+[← 16. The Pike](16-the-pike.md) · [Contents](README.md) · [17. A Signal to the Worthy →](17-a-signal-to-the-worthy.md)

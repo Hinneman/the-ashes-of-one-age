@@ -24,7 +24,7 @@ A novel set in Embervale. A woman with no memory wakes in a Cinder Vault with an
 15. [Blue Fire](15-blue-fire.md)
 16. [The Pike](16-the-pike.md)
     - [Hands](16b-hands.md)
-17. *A Signal to the Worthy* (not yet drafted)
+17. [A Signal to the Worthy](17-a-signal-to-the-worthy.md) (WIP)
 18. [Soot](18-soot.md) (WIP)
 
 *The novel is being written; more chapters will follow.*
